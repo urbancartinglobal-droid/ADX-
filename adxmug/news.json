@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI Eases Daily CRR Requirement to 90% as Liquidity Tightens - Elets BFSI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nc0VpNTJmRXBxTmJpaFNoZnpaQ3c2MzBYdmtzaVZPUU1vUEhyME92QmRUb2ptODRtSjBDZUgyUmw2NnFVY0hKT3ppQmluYl8wVG10UkMwQ3VySE5iUlFPNFEzejQtUQ?oc=5",
+      "published": "Sun, 29 Nov 2026 07:04:25 GMT",
+      "source": "Elets BFSI",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 3.2
+    },
+    {
+      "title": "Govt approves tariffs for Payra, Rampal power plants, clears 4.40 lakh tonnes of US wheat imports - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWRtaFFCVURWZFVFVDNDYlRxcVRGZG92b1hOUWUtd1VHaFFZcFNFeERnVVR3UjRZWGtfLVB6ZDBZbHZxcHJGMWtERTMwbWltaVZFS0p2TGozcDI0NHNNLVVQTVJndmNSdnNQVXE5UUg2ODYtY0hVdnZXcGxFTk1QcXJFS2VjX1piRkpLSzhpNWZXQzdVLWxVWVJjc0F5QXd5TV8tUVR1RUdna1RPNmZVR1JOMVN0UDBKYl9samZUMThPc29aRTFHZ2Fqamd4eGVnNXZ1ZA?oc=5",
+      "published": "Sat, 28 Nov 2026 19:40:35 GMT",
+      "source": "The Daily Star",
+      "sector": "Power & Grid",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
+      "freshness_hours": 14.6
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -286,5 +315,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-11-29T10:14:32.306581+00:00"
 }
