@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Government spending pushes banking system liquidity back into surplus after brief deficit - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRkxxMjZxVGNMQzI2T19WMjZEUTZfQlFEaElabll5R2phaUt6RTFOQ1RmUmMyRWZqT0s4NUhOSkU1VE9KOElCb1FOSVBzVUN2X2JrOHZDYVd2Y3ZkeXM4UjY3bW9MYkRPTjlMSDBGSWtuTHpsLU0tUE9vRnFBc0JEeHBjbHdyZTkzeGxRRnBLa2FrQ2RvT3lFNEJKcWRaRmlxVTNMT1dxM1BKOEsyUWhUdXV1ejY3clgxZEVsM2ZrVkMxUkQ0TDFOTXFLa1d3aVhwUVByd3dhME5tY054bHFmNXZhckxZY03SAewBQVVfeXFMT1FCR1UyanJpal9WS2NmOE9EZ0pUNG9rVTBXUEFvTlZiX3pBZHZ4ZTVackhtRC1ld29yZHY3NGstVDJqdUdJeGtLSlp5NnY5aW5oeUU0U3hEb09rTFFRSUFYbzJtbkZzQkJ2dFJtVm9MVHg1aWQ0emlYaTB3QkcyMzl1YU50Y0kwU3RNdWdHYXFkZEV6SkF3dERaRzlSdTdDbFhmOXBBLUhpZGVubWFraF9xQy1ucTA2MXk5eW4wNWlBSEFlZnlsLU5ZTnkzZVh3d1RETC1HVVM1WnFkZ1ZJQzNmVklScGJrX2c3cjk?oc=5",
+      "published": "Tue, 01 Dec 2026 11:55:21 GMT",
+      "source": "Moneycontrol.com",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 7.2
+    },
+    {
+      "title": "Spain's S2Grupo Signs Cyber Defence Pact with Airbus Defence and Space for Military Aircraft - Envanter Medya",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjN3MFkxWnhuUWF5U3NfeGkwbEFMeEdCNDNmNE1vbWx1anJwUndDTmRvS3BfcDdzMUNKVnh4UklodmROSGlxb2RrUnhFTlhFdzdzS3RQV3VBWVQzZGRCUmxWbWROQkRoR2p6LU1KUzBvZDNHRE93YmhpZ1ZPZk1LNDZvMlBQb0tKV1JoRUhtWWNwQXhPWmhHZ1pEQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 21:47:32 GMT",
+      "source": "Envanter Medya",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 21.3
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -337,5 +366,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-01T19:06:44.579639+00:00"
 }
