@@ -6,10 +6,24 @@
   "articles": [],
   "landed": [
     {
-      "title": "Ruto Announces Kenya Will Begin Blending Petrol With Sugarcane Ethanol From January 2027 - Uzalendo News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1B6UG8tNGlTNXU3bmM2U3VOMHdJc0pyQXh4bEMzaWhfWV9DY0JwZWNzTlg4WDNRckJvcnRHc2R4TEFLS0d6SlVDTUE1TlpCNllTWTFsVjZpcU0zc0FUb3BFS0hpTHVBQi1WcW9qMGdZbFZ5WVByREc0ejlZOHF3TUNCQWh2M1dCdWNzZkhZVHkwVmFGek9idHY0Z0xBekpzOHZRVG5KZ1IyV0k1ZzVPbmxVUk1UZw?oc=5",
-      "published": "Mon, 30 Nov 2026 10:46:11 GMT",
-      "source": "Uzalendo News",
+      "title": "Spain's S2Grupo Signs Cyber Defence Pact with Airbus Defence and Space for Military Aircraft - Envanter Medya",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjN3MFkxWnhuUWF5U3NfeGkwbEFMeEdCNDNmNE1vbWx1anJwUndDTmRvS3BfcDdzMUNKVnh4UklodmROSGlxb2RrUnhFTlhFdzdzS3RQV3VBWVQzZGRCUmxWbWROQkRoR2p6LU1KUzBvZDNHRE93YmhpZ1ZPZk1LNDZvMlBQb0tKV1JoRUhtWWNwQXhPWmhHZ1pEQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 21:47:32 GMT",
+      "source": "Envanter Medya",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 4.1
+    },
+    {
+      "title": "Ruto announces ethanol-blended petrol plan using sugarcane - Sacco Review",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXdtZkM4Mm9jWlRLOEM3dnduZ1M1U1hJM3BCNXJuVVMxRXRHTnFsOFBYWWE1dUpCU0xYUElpcjJQNUN0RU85VHdyNmFfbjdwUW0zUUNzc2RuNFBUQ0M3NlRHcnlOdEN0Y09JNXUydFFmb3ZZR3dSZjN0LU0tcXdLNExnMUtHRmE2eUZBbmR3?oc=5",
+      "published": "Mon, 30 Nov 2026 14:01:40 GMT",
+      "source": "Sacco Review",
       "sector": "Sugar & Ethanol",
       "triggers": [
         "MATERIAL CHANGE"
@@ -17,21 +31,7 @@
       "label": "MACRO",
       "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 0.7
-    },
-    {
-      "title": "Wet Process Equipment Market To 2035: Semiconductor Fab Expansion and Green Manufacturing Drive Growth - News and Statistics - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMUlzXy1EbThzalRIczBYbkl6cF9TdG4zSU5IUHVobld4aGNsUENwRFNqTjgtbjdaX3RFb0pQcHNMdkhidGs4TjZEUVFXS29Jcko0SUpQam81ODhwaUwtTzZ5eXVuRnlBMWpYSHpNVmlGaWdfdTRPb2N0TU9jZGV5MVNLVjZoc1Q4Z2JtV2FSbFRla3hLYmNLVUFpbFNGcElSTEFqSjZEM05kaU5QRGJmYXdtTVdjSlJXZEpMTzJOMHotSjB4VTExRGJGQVUwNnZqalJOWE9ZVQ?oc=5",
-      "published": "Mon, 30 Nov 2026 10:11:04 GMT",
-      "source": "IndexBox",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 1.3
+      "freshness_hours": 11.8
     }
   ],
   "opportunities": [
@@ -323,5 +323,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-11-30T11:28:24.417548+00:00"
+  "landed_updated_utc": "2026-12-01T01:50:48.681100+00:00"
 }
