@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Senores Pharmaceuticals USFDA EIR: Apnar Pharma Clears Inspection - Kalkine India",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYW1IYmVLY3FYaHJSOFF2NzkyT3hYT3UwbHNYVWI5dVZlTENoUmdYRUlVQVNweDFVU1dQS2NHWHpDSUI2d21DTS1sMVY0Z0tNblFxaFNyLXcyZEFuSzBnMzV0bGRSREVnXzlEbHpCZWZVcVBIUHg1OWZUbkJVck5VQ241QlVaMEFyNDZZZXpQaWNjSGtlV3p5NENUbTR6M1RLRWRxd3Z4Vm5aa29jbWY2MnhvYUxSS0FnVjI0dUQ5cGNXa2xxblhLdEd3?oc=5",
+      "published": "Wed, 02 Dec 2026 06:36:00 GMT",
+      "source": "Kalkine India",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 9.0
+    },
+    {
+      "title": "Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market - ChemAnalyst",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ25RR2ZXTUN0cVd3ZkZiNHc4T091cTNnel9WTjY1dXN2WkxkMUIybV96b3liT0JkeUNfLVYtc2lTOWlRYlh2MjFVbkU2RnRHVXk2aldxc21VMDBxbHVwRk9Ua3hhWWVqWXpyNkp5SW00clowdWpzNkpNU3ZSLVNic1J6TkptOTFraWZ0SkpMckRnQ05NUWp2UmxreHhXdTRVSS1IWktTQzVZUUJ3OFRjLWhValRnbG1I?oc=5",
+      "published": "Wed, 02 Dec 2026 14:24:55 GMT",
+      "source": "ChemAnalyst",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 1.2
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -283,5 +312,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-02T15:36:54.118011+00:00"
 }
