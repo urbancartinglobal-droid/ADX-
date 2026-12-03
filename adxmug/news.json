@@ -19,7 +19,50 @@
       "signal_score": 28.0
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Wafer Cleaning Equipment Market: USD 9.32 Billion Opportunity by 2034 as AI Chips and Advanced Packaging Redefine Semiconductor Manufacturing, reports Maximize Market Research - Fidelity Investments",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRlBUaEVndjQwSTU2LUpOcVhpSUhGU2p4ejFmYmhWLURldlVabGNHWjMxNDRUekR5bzl1bmM5ZE5CQ05YY3RMbG1XSzNZa1VlMGk1V2pmVkwzTy16QXhlRmFTc1h0LXJMbWJiUGpsWnBNbDI2dk5TbFlsOUJLd2YtSVdwUTJKWGxlSWljNkxB?oc=5",
+      "published": "Thu, 03 Dec 2026 16:15:45 GMT",
+      "source": "Fidelity Investments",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 1.8
+    },
+    {
+      "title": "Piramal Pharma’s UK facility clears USFDA inspection - India Business Trade",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5",
+      "published": "Thu, 03 Dec 2026 13:12:15 GMT",
+      "source": "India Business Trade",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 4.9
+    },
+    {
+      "title": "MPC meeting: RBI may announce FX swaps, liquidity measures as durable surplus shrinks - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbURlQWY3UUNnS3UtQllVOEU2bXNYTXMzQjZqTmV3bXdxZm9zY0x1dWpOQXJHSFNoMFUxcXBIM040QmdOR1Etd2hyWjdaOEZfMkF5bC00VmxPOWE1YTEwM3hzOFl6c3hCZU1ldGdGekVXQ1ROLXhrY01aaGNIUzAteWtwanpfS2ZRMGNUTFcyWHMxVnFnaWkzekI0RU9sWmQyQ1RkX1JmcThqQ1l6UVBSazNmbGh4STJvTHNWWkd4d3A3SVJPNXRMQXlzSTVZRkczSHVhektYZWNKX29GNHQ00gHkAUFVX3lxTE1pdWhhY2k4YnE5bzQ2T2oxdVliUWpjUVJqRHFtcTJJd2VFZXpCcmwzbXV4dUxITlczV2t2Y0FLVXNfRVQ0WnNTXzRPU1FtTW5oMWM1ZDUzbDlEazNDYjc3d3lKaXk0ZFhrZHB1WEllc0FKdC1ZVnE3TDQ4VVFoUTZLVHUwcUFCZjI0dGM3LVRoMVNpaVRFQ29kd09hQllVXzBya3B5UVFiX3QtbDVuSmFiUkZGeDN6QnRWSVlIMV93NVBIMmxXNk9ZTy1nVFNrT0FqVDRvQktLZ1gxQWJFLVdaY1FyQQ?oc=5",
+      "published": "Thu, 03 Dec 2026 05:54:39 GMT",
+      "source": "Moneycontrol.com",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 12.2
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -375,5 +418,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-03T18:03:45.982770+00:00"
 }
