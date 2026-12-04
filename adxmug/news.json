@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments - TelecomLead",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmNSM01TRFE0dld4TG1VYTNkWGFYcl9SUXoxQXlKcFAxd3llZ1ViMlYyWnlfVUE0UmNhZFBxSldGdjA2RVpvS2l4SHpEVEhSVHpERzhsSWhuN0c3VlVDcTJ4MzI3Ml84NzZQWUtkbDZJdzJ1cXZZRDhGSXJXQnozVk9YVTY1cVJiMzZ0NWwzdUVXV0V5Mk1HZjFwS000d25wX1o4WmUtQi1NV0tiY2FwVTVIanhLMXVPalNTdVR4Z0RlWEt3eHBRT2cyLXBsQnFjTXdxQldma9IB3wFBVV95cUxPMTVycXQtMTFwNl9aVWpsV2M4R3B2WGlrUFNXS2dDQVZpOXI1QV9PTFE3UmxKYjQ4cEtLZFZ0bENfcHhqWjBIdkxYVy1veEs4SHJRb3FoRTZqRllod1VnM3pTR1JaV09qRm1IWjRXVkF0TEYxcU5YNVZtR0lUdHBqeHk5cGYzT0F3QnFWWGZIbmNjQ2JVVF9DT2xJVWtnbWFyTjdtdHV2QXVVa1llSGxGY3BjRDZKWEdab1MyaWZGUTRWZUdSeU10OUh6WjVpQmhPbDNuVS1RSkFNMFJrSTdV?oc=5",
+      "published": "Thu, 03 Dec 2026 11:04:35 GMT",
+      "source": "TelecomLead",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 22.6
+    },
+    {
+      "title": "RBI allows limit-free corporate debt access for FPIs, NRIs, OCIs - ET Government",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeWdrVEZhTHZEMVpHUUVzNzJpX1Q2UjljWlJONnYwWGpJeUx0UDlkU2EtQ3kzYUlpb2t4aFF2YWxhWWdYVHpEaFZIODZFc3NFOXJLTFE5OFpZRF9rSmg1Z3NaTk1JVjFzcW9kQzdObDh6SEV4cGx6QktWcFdPMWJtZmtQRUZaek1paV9yOFVUNXFxbEJBSXpPT0Z6VFpoaDNlckVCeU1QSXBmekRxa3gzU2VuUWVYOEoxcUdZNThaQjRHeno5QWtpX0dOMmYtUdIB0wFBVV95cUxNR0tSMUliNk5NaUZacG5WUk9uTk5GQTBrSHJ4V282YzVBWWU4RGExYmVKbUxmQk9TOWFHajlaVElPWTNiUW15dUlUWG9IdFROeThLUVE3TlZRZTNyUTRFZTJScVJ6OEhqcDZmSWRURWhVX2t5OGJ6bzFoWE4zZVpLNkZsbGMxZjY0c1NUQTBOUjF1MXNrakhBVU5ScVhmUUNMOGF3amdvU0JoWXU3bDJBX1lfekc3OFlMV09taDc0aWk5Q1RMX204U01XaTlOS3JaRGVR?oc=5",
+      "published": "Fri, 04 Dec 2026 08:28:40 GMT",
+      "source": "ET Government",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 1.2
+    },
+    {
+      "title": "U.S. FDA Approves Deciphera and Ono Pharma’s VELEXBRU™ (tirabrutinib) for the Treatment of Primary Central Nervous System Lymphoma (PCNSL) - BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPemlPeXB2QkxwZ00wbTdFX0RkVUE1Q1FmcUVpMjdDSlJZWnpNOWJReVNaNUhpbXRjdk5kaHBQQzB1d1NrT2dNM082Z0Y5bUV4MjZJRWV4UnI2VmI0MExyaGxqYXpUbGdTc0lNYk03dGI3cWFwTlY3UnFlSTI4RnVVdUczQlpFVW9OV19sNllRU0pXSTlPR1lGcnJleFRJV0MyX3JzTHlKY0g5ZlBVUklZc2F1U1p1U3lIV2h5X2UzSURrUjN1dFNIemphOWhKUVZLSVEyc3dxQXRGZHlxdE9tYmZHSlY0U1h4MDV2Skx0a1Q3cXdVTnJzWVRlaHV1SEQ2?oc=5",
+      "published": "Fri, 04 Dec 2026 02:32:40 GMT",
+      "source": "BioSpace",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 7.1
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -279,5 +322,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-04T09:38:08.326607+00:00"
 }
