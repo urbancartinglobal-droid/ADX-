@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T07:49:05.529160+00:00",
+  "updated_utc": "2026-12-05T20:31:04.572928+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
@@ -20,136 +20,43 @@
   ],
   "landed": [
     {
-      "title": "T&T Infra–Univastu JV awarded ₹229.97 crore Civil Contract for Pune Metro Rail Project - Metro Rail Today",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGxYRFhtaktka0Z3WW9hckVFSDlud3JwSmZVNGZfNGNhNGNXcnZVdVlkRlYyQ1F1dmZjM2VSYnJHVkUzWXBSNkhBNEhXcWVMQUdPZ0RmSG0wR1FJRWdQenlic3AxaFFJSzVRM3J0UmVBUktlRXhuZWJkRHNnTXYxaFRuSEtIWDhSc3ZsUjcycFZqYWRsX1lZUTlBVHJoNFFxRXp3Y0tYZkFNSWFiVlhDSWp3d0M?oc=5",
-      "published": "Sat, 05 Dec 2026 09:50:00 GMT",
-      "source": "Metro Rail Today",
-      "sector": "Rail & Infrastructure",
+      "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+      "published": "Fri, 04 Dec 2026 15:30:00 GMT",
+      "source": "PR Newswire",
+      "sector": "Power & Grid",
       "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
-      "freshness_hours": 9.4
-    },
-    {
-      "title": "USFDA Approves Dr Reddy's Denosumab Biosimilars SYBDENSI, FIDONCY for Prolia, Xgeva - Medical Dialogues",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMU1zdWQ5VmtFV0hzbGItUGJFMThTckxzMW5uQzZjSE8wRGEweDNKUTdiVEswenFtUkFBWmhSU1RzT0pxTndmOVU3YjJTeUVfdVpkeTNpVWRBTlpJbVZzVlZIUDc3N0ZvXzdLMmVOeVowZzA5ZmhfT2FIUGVId0xIOGRZNTBWNVdKZEhhcENJalc5UEc1U0pmNzVIS0tEQ0R0NlJDUWNQbG0wSVRXel84U3oyMHIwVy1wTXNUb2xhTVFlVXo0OFNvY2N3Q016TmY1bERqcGFMb9IB1wFBVV95cUxOMU1zdWQ5VmtFV0hzbGItUGJFMThTckxzMW5uQzZjSE8wRGEweDNKUTdiVEswenFtUkFBWmhSU1RzT0pxTndmOVU3YjJTeUVfdVpkeTNpVWRBTlpJbVZzVlZIUDc3N0ZvXzdLMmVOeVowZzA5ZmhfT2FIUGVId0xIOGRZNTBWNVdKZEhhcENJalc5UEc1U0pmNzVIS0tEQ0R0NlJDUWNQbG0wSVRXel84U3oyMHIwVy1wTXNUb2xhTVFlVXo0OFNvY2N3Q016TmY1bERqcGFMbw?oc=5",
-      "published": "Sat, 05 Dec 2026 15:35:18 GMT",
-      "source": "Medical Dialogues",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 3.6
-    },
-    {
-      "title": "CMV360 Weekly: LNG Trucks, Nov Sales, EVs, New Launches, Safety & Tractor Trends - FlipItMoney",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3FLNU0yYkV0MXFyc0VGZ1ctVUEtSnJHd0c1QjVwTjgwaWxaRm9yQUp3ZFZWaXNaRUlJT2xRNEtRRXBxU1ptQ2l0ZXQ1UDhybXFOWlJjUnltaDV5Z1h0SW1sWUxuLTZmcDllVUltUkl2d2lIcFRqcndsczNxcFpZaXZiR2JHZ2d5OG9kN0VieldKdXFUdVJBVWxfSm9CVHhVc2c?oc=5",
-      "published": "Sat, 05 Dec 2026 09:49:59 GMT",
-      "source": "FlipItMoney",
-      "sector": "Auto & Components",
-      "triggers": [
-        "MATERIAL CHANGE"
+        "PRICING"
       ],
       "label": "GIGA+",
-      "why": "Fresh Auto & Components signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Auto & Components operating conditions → company-level research candidate.",
-      "freshness_hours": 9.4
+      "why": "Fresh sector-specific change signal with an identifiable trigger; promoted for investigation, not because of a predicted price move.",
+      "impact": "Hidden connection: Repeated sector-specific change evidence warrants company-level verification.",
+      "freshness_hours": 29.0
     }
   ],
   "opportunities": [
     {
-      "industry": "Sugar & Ethanol",
-      "score": 66,
-      "article_count": 10,
-      "trigger_count": 17,
-      "triggers": [
-        "POLICY",
-        "PRICING",
-        "TRADE"
-      ],
-      "evidence": [
-        {
-          "title": "Sugar prices may ease after India allows duty-free raw sugar imports: Ind-Ra - ChiniMandi",
-          "source": "ChiniMandi",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWNUd3ZCVHIxWmxiYTVqZkg2QVZNZTkycXVObXFldGxtMDNjZnZXb3I2RUdhUnZ3ckhZMDVlUTBTMU1wMWdXZWFyQnEtZkhwaWU1Y2F2d2Nua2VqNkpkVjNOeV9yUjJuMmcwX1ZTRE9lLUpPNldzY2JKUUJwczZGVWN0NW93ZmhvT29pUVhfeHNlTW1KOWlwb01OVkFNMjRCRWJVUzdR?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE",
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Government Prohibits Sugar Exports Till September 30, 2026; DGFT Revises Export Policy from “Restricted” to “Prohibited” to Safeguard Domestic Availability and Food Security, While Allowing Exemptions for EU-USA Quotas, Advance Authorization Scheme - A2Z Taxcorp LLP",
-          "source": "A2Z Taxcorp LLP",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRDNYcGNCcDZ0c1ViX29sZXZoTDZFZzR2TFVkbk91OHhsOXVZSE5oaXlTb2w4am42b1RrOThDUDJJY2tGYjB1WE9GclZMOGNFSmpUZ2dTSkxpSTdwcElaczJXd2d2LU56OEFYUnhmT2FaX0J4TzNQVThUUEVDZVQzbVVaNTJkZUxKUFFpaTBQUk9pMUNacGYwYUszZVJpSHduNTZJVEtMX1VUWk9VVFl0SURfWGlxSHdyaFZobUNrSXRQcHAtanVra2xjNHRQZXpfaHhKOEF3akZPZlpLWHptbmV5R243SnpZb0NnYnA3RjNpeExNNElvUUpzakFRZGtvRnlaUVE1OTRrWEpxNFpIQVgtdk0?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India eases raw sugar import rules as it cracks down on hoarding - The Economic Times",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMTg5ZWxnR200OFk2V2FZOUdpai1rbmZwa0l6bEwzcjVKakQwUnl5YVNlTjF3Yy1WUnJqZXR4clJ3aUhicldNQUQ3MGlYa2phNHdzTU5pQTR0QlNVS3RqLTZ3TW45NWlQOC1NZm9kdFNlWlA3Q0cxLUUxazhRNG8wWWh2VkhvM0xlLXh1VGktc3k3cFdiMF8xVHkxQU9WTkxjelBTYjFoRXpMdUhIeUdSQ2JoejNvTHIzOGdBTHJFY1Rpajc5WEZ2NE12ejV2bXlNWjlPa1N4a3ZKb1VwTGJLQi1MaEw1dWhGa0xNONIB8gFBVV95cUxNdWZ5ZUpzZHJJdGxQWUNTcEZtMUN4RGQ5R1R1djYxSDRwWHBhbkJoSTlTRVFFV2R5Sk5lTW1sdHc3YkFwNV8zdWZVeENFNUtOX2NTSG1oNUJYNUtMNzZCa3F2Y3d3VmFBa0JTc3pSMzRHZ21xS0dCcHU1QnVXWkUzejhtR0RzR3pILVB3QXBDTnVxX25pZ0h1Ui1QS2tXUmN5TUhMSHI5T29odXBST1I4cGFSZjd2S0VfcDh6M25yVkZJYWhNcHp0c0tTLWNvVkdhRUNqMkE1YXFZVnFjeDhTNGRqeTRGd1lhM3hNYjZFTlhYUQ?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India bans sugar exports till Sept 30 - News Arena India",
-          "source": "News Arena India",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOTNtU3VXek1Gb0ZLMzAtbzBTdS1ReTBUa2QzbTlldzFWSlZvTjdjTkQyV25PUnJtMnluMUE1aUYxME44QWxza3J5MGUwVjBGSllGejZDcEhMSlBSUnBqTXNWOFZ0WGpncW9fcHllWUxJaVhaRVUtRjFLdXBwUXQtd0xybzM?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India may import 1 million tonnes of raw sugar duty-free as domestic prices surge - ChiniMandi",
-          "source": "ChiniMandi",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZk9LR3Jnc3pnMWZtMHhqWmdTSm9rNWdvT0pydU13UThRMVl6ajJWN2dDUjNSa19sQThmakZUdDNZWjkyamJSbjdPVGVyVERkTGxhbkVtUHRzSldxQlFYaGlqd0E5Y2o5cGpxOUduNTRIRExOenMzQVgzRmdYZ2lPVnNXVVRDMXU5MEhGRmxXMTdpaUtDdEgyVzJyYXdNYzlFQzRXakZOWEw0Q3JRb2c?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE",
-            "PRICING"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "high",
-      "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING, TRADE; 10 distinct story clusters; 7 independent sources; mixed positive/negative evidence.",
-      "source_count": 7,
-      "story_clusters": 10,
-      "companies": [],
-      "connections": [
-        "Policy + trade can change domestic supply, import/export flows and realisations.",
-        "Policy + pricing can change inventory economics, margins or the supply-demand balance.",
-        "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Banking & Financials",
-      "score": 56,
-      "article_count": 4,
-      "trigger_count": 6,
+      "score": 71,
+      "article_count": 5,
+      "trigger_count": 7,
       "triggers": [
         "POLICY",
         "PRICING"
       ],
       "evidence": [
+        {
+          "title": "Bank of Baroda and Axis Bank Face Funding Pressure as RBI Tightens Liquidity - Thekanal",
+          "source": "Thekanal",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnVDcWZBSXBjTUhZN2Y3ZUZiZGxmOW8wYkVtZ3oxNGNCV2pSNzNpSGVlQ0M0SEpDNzhoSndqeEZZNnFMRjZYeTNoc2RqeVVEWEc1S3ZVRXhSb18wbHNCcjV0aE1oeWd0LW40a1VocFA1b2ZWMTl0d3hlenpNUnBSREVWeERpNnpNMHVDdHBvaUo4T3FETlJlRkw4cTdlcWFrTll0c0JxY2JWR0xCWDR0YU9FaXlGejg?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": [
+            "axis bank",
+            "bank of baroda"
+          ]
+        },
         {
           "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
           "source": "bfsi.economictimes.indiatimes.com",
@@ -189,14 +96,78 @@
           "companies": []
         }
       ],
+      "confidence": "high",
+      "watch": "MONITOR",
+      "reason": "Cross-signal POLICY, PRICING; 5 distinct story clusters; 4 independent sources.",
+      "source_count": 4,
+      "story_clusters": 5,
+      "companies": [
+        "axis bank",
+        "bank of baroda"
+      ],
+      "connections": [
+        "Policy + pricing can change inventory economics, margins or the supply-demand balance."
+      ],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Sugar & Ethanol",
+      "score": 57,
+      "article_count": 4,
+      "trigger_count": 7,
+      "triggers": [
+        "POLICY",
+        "TRADE"
+      ],
+      "evidence": [
+        {
+          "title": "Government Prohibits Sugar Exports Till September 30, 2026; DGFT Revises Export Policy from “Restricted” to “Prohibited” to Safeguard Domestic Availability and Food Security, While Allowing Exemptions for EU-USA Quotas, Advance Authorization Scheme - A2Z Taxcorp LLP",
+          "source": "A2Z Taxcorp LLP",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRDNYcGNCcDZ0c1ViX29sZXZoTDZFZzR2TFVkbk91OHhsOXVZSE5oaXlTb2w4am42b1RrOThDUDJJY2tGYjB1WE9GclZMOGNFSmpUZ2dTSkxpSTdwcElaczJXd2d2LU56OEFYUnhmT2FaX0J4TzNQVThUUEVDZVQzbVVaNTJkZUxKUFFpaTBQUk9pMUNacGYwYUszZVJpSHduNTZJVEtMX1VUWk9VVFl0SURfWGlxSHdyaFZobUNrSXRQcHAtanVra2xjNHRQZXpfaHhKOEF3akZPZlpLWHptbmV5R243SnpZb0NnYnA3RjNpeExNNElvUUpzakFRZGtvRnlaUVE1OTRrWEpxNFpIQVgtdk0?oc=5",
+          "triggers": [
+            "POLICY",
+            "TRADE"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India eases raw sugar import rules as it cracks down on hoarding - The Economic Times",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMTg5ZWxnR200OFk2V2FZOUdpai1rbmZwa0l6bEwzcjVKakQwUnl5YVNlTjF3Yy1WUnJqZXR4clJ3aUhicldNQUQ3MGlYa2phNHdzTU5pQTR0QlNVS3RqLTZ3TW45NWlQOC1NZm9kdFNlWlA3Q0cxLUUxazhRNG8wWWh2VkhvM0xlLXh1VGktc3k3cFdiMF8xVHkxQU9WTkxjelBTYjFoRXpMdUhIeUdSQ2JoejNvTHIzOGdBTHJFY1Rpajc5WEZ2NE12ejV2bXlNWjlPa1N4a3ZKb1VwTGJLQi1MaEw1dWhGa0xNONIB8gFBVV95cUxNdWZ5ZUpzZHJJdGxQWUNTcEZtMUN4RGQ5R1R1djYxSDRwWHBhbkJoSTlTRVFFV2R5Sk5lTW1sdHc3YkFwNV8zdWZVeENFNUtOX2NTSG1oNUJYNUtMNzZCa3F2Y3d3VmFBa0JTc3pSMzRHZ21xS0dCcHU1QnVXWkUzejhtR0RzR3pILVB3QXBDTnVxX25pZ0h1Ui1QS2tXUmN5TUhMSHI5T29odXBST1I4cGFSZjd2S0VfcDh6M25yVkZJYWhNcHp0c0tTLWNvVkdhRUNqMkE1YXFZVnFjeDhTNGRqeTRGd1lhM3hNYjZFTlhYUQ?oc=5",
+          "triggers": [
+            "POLICY",
+            "TRADE"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India bans sugar exports till Sept 30 - News Arena India",
+          "source": "News Arena India",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOTNtU3VXek1Gb0ZLMzAtbzBTdS1ReTBUa2QzbTlldzFWSlZvTjdjTkQyV25PUnJtMnluMUE1aUYxME44QWxza3J5MGUwVjBGSllGejZDcEhMSlBSUnBqTXNWOFZ0WGpncW9fcHllWUxJaVhaRVUtRjFLdXBwUXQtd0xybzM?oc=5",
+          "triggers": [
+            "POLICY",
+            "TRADE"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India prohibits raw, white & refined sugar export till Sept 30 - The Economic Times",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVFhzbmRvOXN0cWduZjVRQkN4S3dIZjJ0XzBfaHdxZ2N0RW9WeWJEQkZScEhXb0tZbmV1S20xaFhQTUNzWjVJakhzZFRkVVVDQ2F3QlFiM1c2cnpNR0ZfSmpQQ0hjT3A2THVNUVBhTzd1TUtTelFBMzV6cGFTeHRfMExSYkJnRlliZkFPNXNqXzFOcHllOXJJazVKT0NVSWFpYUU1RjN0eTMya3lqajhKWC1jMnRIT0I1bjRyMTZjcXVWOWRSVGk0YXd2UjdveE9RX2dmeEZ6N01aRUZOSzk5Q9IB5gFBVV95cUxOUlBYUVNuXy1KRGZqalBIMjkwQ3ZaU1RYZEFUQVFCMGZIaEtDcU9mVC15X3hSZEVXaUxMWXlGVlEyeGtBVTR2M19aZkVFajJNYW5lRGpKcU9NSUxnNU9ubVJxMmxON3hLNkNiRzJTam5SWlprS2RNVl9uZEVFcWJfM3R6Qnc5Q1FTcWs2cHVKbUtiNnFYOHhfbGZxNGFVYTkwZGRRV19kcTFFUGNqV3BfOU90NS1WSXcyb0JNSmphakIwU3B3NFZVOE5DOEVZRDBPS1pyZFMzV2cxWjVETWMxWVlqcXdRQQ?oc=5",
+          "triggers": [
+            "TRADE"
+          ],
+          "companies": []
+        }
+      ],
       "confidence": "medium",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING; 4 distinct story clusters; 3 independent sources.",
+      "reason": "Cross-signal POLICY, TRADE; 4 distinct story clusters; 3 independent sources.",
       "source_count": 3,
       "story_clusters": 4,
       "companies": [],
       "connections": [
-        "Policy + pricing can change inventory economics, margins or the supply-demand balance."
+        "Policy + trade can change domestic supply, import/export flows and realisations."
       ],
       "fresh_count": 0
     },
@@ -312,49 +283,6 @@
       "fresh_count": 0
     },
     {
-      "industry": "Auto & Components",
-      "score": 22,
-      "article_count": 2,
-      "trigger_count": 2,
-      "triggers": [
-        "POLICY"
-      ],
-      "evidence": [
-        {
-          "title": "Weekly News Wrap: Indigenous Magnets in 2 Years, CV Safety Mandate, JSW Motors Launch Delay, Mahindra Doubles Tractor Growth Forecast - Autocar Professional",
-          "source": "Autocar Professional",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbDc2U1FhcUdveXJVQWYwakNtbXZBTVdUdGtpejBsZVg3aWo1TldGWkZ2alFSQW9XNmFOZmdZZWtPb1lHcWhxMUQtS19xdTZzdTJvd0lDbXN6a0NtVG5KQVdXOWZsbW9ISzFlMmxDMTEtTk9wYzkwUXc5Vmhwc0pDRW9HNnRUUXU5V2ZNUE1jRmlhalQ4X3Bqbmd3THVHRGh6bWUyZFdUTXZhS1pMeV9HYTZRaTlPenZDVUVWZFpYVGpLX2M1ZTNJb1VNYlZiVUhydWFLNF9SckxzVDNEWlFKdG1vSkhTOGRaV0J1djBKcHdSbFo4Qm5jSmt6WdIBgwJBVV95cUxPbUlMWGxnNWJWbllNcDFZQXZlMXExQXhBTWVSWGtjeGNqMWEtNVRCVlNhekJWVmRPcnhzeWxqbFNrQTZrNkZvcUV4eV9IeEd4SFdlMXNkZWdPX1Z4NWxTeU96ME9LSmVFWExLWU1SNmw1UU14bE5uNnhPNUNYVUJPc2w1czZleklEdUJ2RHZJTmVxLXE4NEZIYzVFRHRaRFhiaF9rVGRtQVZwX3NyV2JseGZVeXBqS3V1VUVna1psbGxaUFRoZExubWZMandwdGVxa2hFc0xLRVJvWVNZYUlsblROY3ZEaUVhN0FFUjBZRTVobHppVEtLeDBLbFpNUDE3b3Qw?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": [
-            "mahindra"
-          ]
-        },
-        {
-          "title": "Full List of Approvals Released: PLI Scheme for Automobile and Auto Components Industry - India Briefing",
-          "source": "India Briefing",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEZqRXlMSEtSSTMwbWpIRjcxMEJ3cW11XzFlZ1R1c0FUVTVHRi1YalpCQlFiMVVQOU5XcDRoT2pINmdfSnJybTZUZHE2MDJIY2wzY1VQaGU3TjNXMDJXbWM4RmQxRG1tZ0xJZFJFcDM5MGo4X2xRTkpBa1VmcVNOOTZMbEp0bTM5OG81cmVLdm9rLWl1ZDVSWXdNOV9EcVlIb0FsdTJMT1QyWXNFVl9XUk12WWlrenpGOXdNTmctMHJJaGRuOXFReVhGNWNTeVN0Y0t6T09Ecw?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal POLICY; 2 distinct story clusters; 2 independent sources; mixed positive/negative evidence.",
-      "source_count": 2,
-      "story_clusters": 2,
-      "companies": [
-        "mahindra"
-      ],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Pharma & Healthcare",
       "score": 18,
       "article_count": 1,
@@ -415,7 +343,22 @@
       "companies": [],
       "connections": [],
       "fresh_count": 0
+    },
+    {
+      "industry": "Auto & Components",
+      "score": 0,
+      "article_count": 0,
+      "trigger_count": 0,
+      "triggers": [],
+      "evidence": [],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
+      "source_count": 0,
+      "story_clusters": 0,
+      "companies": [],
+      "connections": [],
+      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-05T19:12:45.706998+00:00"
+  ]
 }
