@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "New grid substation, transmission line launched in Jhenaidah - Jagonews24",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RVV6dEUwMi1rckZLdnYyblk5N01XVm1BTTNsTVVXcURENW5BaFY3dHUxcFZSVVFPX3hMSGJIV3JUTmdkMzlpdkZQeVgtY3FMeHBMcjlxSnVRVmpIQ3c?oc=5",
+      "published": "Mon, 07 Dec 2026 11:02:44 GMT",
+      "source": "Jagonews24",
+      "sector": "Power & Grid",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
+      "freshness_hours": 0.4
+    },
+    {
+      "title": "Indian Railways Records Progressive Push, Nov Registers Huge 3.63% Rise in Freight Loading - Metro Rail News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EX29qSFN1RlZQMW1WR21NTWYyUXprQWRZcVM5Q09XaEc0a0VIdGJDQUF2NDI1dm02ZVlyekFfSnZFYTdLdkFYXzdlbDdNbURQT0FiaGdjd3lFd3NTTW1iaXVLemdnQmtHOFVfUlBiNWlRT3VCNkZzb2prQ1VZUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 10:57:12 GMT",
+      "source": "Metro Rail News",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 0.5
+    },
+    {
+      "title": "Malaysia to diversify investment sources amid potential US chip curbs, says economy minister - Asia News Network",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkt3eEZPX1R5blBsUENNX1UtZnBrUlVfd09hZzZqbXk4dDdwX01peENicFVRZTJ2T3d5VkxGT2lRSzJrUDF1TnkwRXF6clhOQlU5ZmhKTmlQSlc5MHRVNm1uTjZUR2h3RmpvOE5jRV9VcE1YbGtBTEhQVndSbkZHdXZidHNLTWFWb3VsUkMwOFlLaklPMno5eDQ2aTlpdENWNTdnZlRTQ0RDLVlXRmQ3MDZ4WGdGWW9u?oc=5",
+      "published": "Mon, 07 Dec 2026 01:27:37 GMT",
+      "source": "Asia News Network",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 10.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -306,5 +349,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-07T11:26:20.759674+00:00"
 }
