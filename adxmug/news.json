@@ -1,59 +1,105 @@
 {
-  "updated_utc": "2026-12-08T02:01:34.316469+00:00",
+  "updated_utc": "2026-12-08T18:29:48.810577+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
-  "articles": [],
-  "landed": [
+  "articles": [
     {
-      "title": "Coal India Approves Rs 3,508 Crore Corporate Guarantee for Talcher Fertilizers' Coal-to-Ammonia-Urea Project - Indian Masterminds",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODNOUW9RN0o3LUU2a3dLdmxCdl9QWHVSM1kyLWY0SFZYU1ZqcW50a1NBdlBzM3N0LWNOdllueHBpTWN6bFRnOVFzVGhDRnplWDRLM3pKQk5WTDFuWWUzM2p4U2Z0UmM3V3B0YWJuVDd0dWNIYU82VmFjb3NvcTNuZmJaV19Xa0Y1REVJRm1QWVNOa2xqc3lkNE96eXUzY3E1cEk1QkQ5RDdtZmwteXhTRkh0QWY3dw?oc=5",
-      "published": "Tue, 08 Dec 2026 09:31:21 GMT",
-      "source": "Indian Masterminds",
-      "sector": "Chemicals & Materials",
+      "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+      "published": "Fri, 04 Dec 2026 15:30:00 GMT",
+      "source": "PR Newswire",
+      "feed": "Power & Grid",
+      "description": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research PR Newswire",
+      "sector": "Power & Grid",
       "triggers": [
-        "MATERIAL CHANGE"
+        "PRICING"
       ],
-      "label": "GLOBAL",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 3.6
-    },
-    {
-      "title": "DFPD clarifies: Ethanol only from C-heavy molasses in ESY 2026-27, no B-heavy diversion allowed - ChiniMandi",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGEtaGY5QTRnUTVTclBucGlXZmlzQVFKVVlBQXhlVWJYZDJlUGQ2MDc5UmdhUExmWGlqV3I1VWNEWkFjNnpuUzZsQXlXeVVLWEo3NlV4RXBhaTRkYnkzSFVLd0loVHlENjZ5dnE4bl8tejZoYXRVTVlJNi1mYThHdVBNcWlVSWNVY3ZvTVdvNTc1NEJPakpaTkNILUw2YW4wcU1qVmFOQVNQYnJzVzFQUUR1T2xVU1VXVWZFN093?oc=5",
-      "published": "Tue, 08 Dec 2026 09:50:47 GMT",
-      "source": "ChiniMandi",
-      "sector": "Sugar & Ethanol",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 3.3
-    },
-    {
-      "title": "India Expands Semiconductor Industry and Trains Engineers for Chipmaking - bsinews.id",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XRjR5azg5VWM3WmNsQ0ZPUlNvLVE2N2dTLUJFLVF0bUgtV2d5MlRQUXhwN2R1UXhnRFEwLTVOWXZfaVFjTWV3eGpJalczYlhyVHJYdTF6RVhpV0c5NHAzSmhqcHhsWk1BSDNZSURsSEo?oc=5",
-      "published": "Tue, 08 Dec 2026 08:29:24 GMT",
-      "source": "bsinews.id",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 4.6
+      "signal_score": 12.9
     }
   ],
+  "landed": [],
   "opportunities": [
+    {
+      "industry": "Banking & Financials",
+      "score": 71,
+      "article_count": 5,
+      "trigger_count": 7,
+      "triggers": [
+        "POLICY",
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "Bank of Baroda and Axis Bank Face Funding Pressure as RBI Tightens Liquidity - Thekanal",
+          "source": "Thekanal",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnVDcWZBSXBjTUhZN2Y3ZUZiZGxmOW8wYkVtZ3oxNGNCV2pSNzNpSGVlQ0M0SEpDNzhoSndqeEZZNnFMRjZYeTNoc2RqeVVEWEc1S3ZVRXhSb18wbHNCcjV0aE1oeWd0LW40a1VocFA1b2ZWMTl0d3hlenpNUnBSREVWeERpNnpNMHVDdHBvaUo4T3FETlJlRkw4cTdlcWFrTll0c0JxY2JWR0xCWDR0YU9FaXlGejg?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": [
+            "axis bank",
+            "bank of baroda"
+          ]
+        },
+        {
+          "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEg4ZklOUEswSWU5MVkyX3ZnSGdHb3h3VEF5WC1pZi1BWWR4Wl9Xa1JJN294QkRxcVRnOHBTZEQtQkpyZHprWnhVaHVTc2ZLc2xpQm5wM2lsSkh1NTZzOTQ1bUN6eVNDaGNPNDNYR09ULThUVXNqZTFMYVpPbFYzM3hMZHdmNjA1Y0RlV1RYNmU0OGs4TDB0YWFwSUgzZE4yR3ZfRGtqRDhvWXFJbC1EejVXQzBuSUtkMllENGh4anVJQVNmRjVzRjFUSjY2MUo5UkZUS9IB2gFBVV95cUxNRFE1OXN3RnhKSGdNQ2dPVFNEQ201Ui1GRzg1aExxTldxeUZLNnJVS1Z0YlBoZnJLcEh5eGU4bHpYV2hWUU5BUXpJNUxSV0ZsZE96YVo5TUpNZzV0R0gxT01wcXMwREpxMDlsbnNfbTJtenJobWt2bGxCb0dVYkZ3Zy1PeEdXdzBzM1c3TDl5eGJIVy1xWkRybXBxRHdVV1J0eDlUYzhpMVNCMmhtZ2k2LXhvRWQtWTQ2U1NjWmw0QnlILS1GNGZjMGpFYW1aN0J6OEd5S01NaXJmUQ?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": []
+        },
+        {
+          "title": "RBI Tightens Bank Liquidity Requirements - Bankersadda",
+          "source": "Bankersadda",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaV0RjTE5qNmpKUUk3dkVvTUdVWmEwTzk4dFdwbTRseEd4NTBXY2dlQ3JqNHJ5ajJnRkttRko5dUdFUG43LTB3ZGs1aVR3Y3RucmdJbHRBeFZ6MFBfd0FoWHdfcUprMFo2YkE5WkcwRnZDNXl1QzR4YQ?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Banking liquidity surplus stays over ₹5 trillion for fifth straight day - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamI2azJaaDAxZGc4UVJzWXRsZlV2VlVNQzAwN3MwOG0tVm13ZS1OUkpUdkhDLXZPSlJOQjE0SzhxeGlDSXl3QXpuNzRpV0FaRlJQYTFZVjFmSmNGNF9jTjdtVk9OaGNzeHBodlJKdkJKbnB0aVNvaDJjZkFfd0FJTkpBZUlsU1BrMFduM3l0OGx0SkU3WmRKa3I0dDFxcDUzRGRjck1WaVFobGljc2JIR1doUGItVmdGSWRTSmNwZUxnWmh2N0pfQzVYTUJaVmVlNHfSAdcBQVVfeXFMTjl5RjYyQ2t6RWY3eDBlRl81cVFZR2Nsc3ZmdmYzWWk2R2ltaHZ5QW1LUThsMUVnQmlPSWM0S3Bzc3NablNCTmpxb0lCRXE4X3MzRE9jOGZKeHdLeDA5aUFOVDVzLXJiM1BFRTBSZndENWJnRkNXTVdwWV9TTDFsb3NROUVaaldtTEdZRy1xTnZ3Vkg5cFZzN0EwVjdvSEVnQ1VuY2dpTFhPZ25rOHc0VG5jT0hSc09hMjFVR0txck55MU1qSHFKTzdqZ2wzbk4ySGVCR2Rld0k?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India's liquidity surplus hides deeper funding stress in banking system - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGRVeXdLM0ZpNVBucWRJLXJKbldsZkxKV2xnQUI3NzNCMVIyQjU1cWZicnl0YTUzT0ZCUGpxeXVVWEJBZ3NBQUEzT2lTckNPbHctc3lzSVF3dkhQMXd5NW5UQWJrZTN6Q0NDRzNlRFlSYnVHUmRPYXFaZzJsYU9hZkpTcEpCZHd1Skk0NkcyR2tUdm15Q1NDbHZfcVhIZjJYcW9qSVZqZUdVeFk1VWlOcHRvWE1sMEgzSGZnaVVmc3FET19YczN3dE9NNjBOTnc5QmZhN0RkdTNhQdIB3wFBVV95cUxQandXSVlWelFaT0I0em1VbTlFamNZVXBuYlpxVzlIeFRiNkJPQmRIMjNwU0p5T0ZDeXVCWDl0ZHB6OG8zSUZrM2dvcGpYakFmMnd1Q2llaUgxdXA4bmtaUGo2UzBmZ0UwWGhqTUtXY25ha0R0X3kxVG0wV0hOV3RhYkk1Ync1V0hvZ3pWM1BhdUFucExnc1FaTVo2SndOZ0ZPTk5JX3puMExCOXM4Z1hPVnFCaUR1ZjlaQXNUVjZHQ0p4Vlk0WFFOYVduOGkwY0xTSVFWVWkxb1QzVV9tdVdn?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "high",
+      "watch": "MONITOR",
+      "reason": "Cross-signal POLICY, PRICING; 5 distinct story clusters; 4 independent sources.",
+      "source_count": 4,
+      "story_clusters": 5,
+      "companies": [
+        "axis bank",
+        "bank of baroda"
+      ],
+      "connections": [
+        "Policy + pricing can change inventory economics, margins or the supply-demand balance."
+      ],
+      "fresh_count": 0
+    },
     {
       "industry": "Sugar & Ethanol",
       "score": 66,
-      "article_count": 11,
-      "trigger_count": 18,
+      "article_count": 10,
+      "trigger_count": 17,
       "triggers": [
         "POLICY",
         "PRICING",
@@ -115,74 +161,14 @@
       ],
       "confidence": "high",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING, TRADE; 11 distinct story clusters; 8 independent sources; mixed positive/negative evidence.",
-      "source_count": 8,
-      "story_clusters": 11,
+      "reason": "Cross-signal POLICY, PRICING, TRADE; 10 distinct story clusters; 7 independent sources; mixed positive/negative evidence.",
+      "source_count": 7,
+      "story_clusters": 10,
       "companies": [],
       "connections": [
         "Policy + trade can change domestic supply, import/export flows and realisations.",
         "Policy + pricing can change inventory economics, margins or the supply-demand balance.",
         "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
-      ],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Banking & Financials",
-      "score": 56,
-      "article_count": 4,
-      "trigger_count": 6,
-      "triggers": [
-        "POLICY",
-        "PRICING"
-      ],
-      "evidence": [
-        {
-          "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEg4ZklOUEswSWU5MVkyX3ZnSGdHb3h3VEF5WC1pZi1BWWR4Wl9Xa1JJN294QkRxcVRnOHBTZEQtQkpyZHprWnhVaHVTc2ZLc2xpQm5wM2lsSkh1NTZzOTQ1bUN6eVNDaGNPNDNYR09ULThUVXNqZTFMYVpPbFYzM3hMZHdmNjA1Y0RlV1RYNmU0OGs4TDB0YWFwSUgzZE4yR3ZfRGtqRDhvWXFJbC1EejVXQzBuSUtkMllENGh4anVJQVNmRjVzRjFUSjY2MUo5UkZUS9IB2gFBVV95cUxNRFE1OXN3RnhKSGdNQ2dPVFNEQ201Ui1GRzg1aExxTldxeUZLNnJVS1Z0YlBoZnJLcEh5eGU4bHpYV2hWUU5BUXpJNUxSV0ZsZE96YVo5TUpNZzV0R0gxT01wcXMwREpxMDlsbnNfbTJtenJobWt2bGxCb0dVYkZ3Zy1PeEdXdzBzM1c3TDl5eGJIVy1xWkRybXBxRHdVV1J0eDlUYzhpMVNCMmhtZ2k2LXhvRWQtWTQ2U1NjWmw0QnlILS1GNGZjMGpFYW1aN0J6OEd5S01NaXJmUQ?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": []
-        },
-        {
-          "title": "RBI Tightens Bank Liquidity Requirements - Bankersadda",
-          "source": "Bankersadda",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaV0RjTE5qNmpKUUk3dkVvTUdVWmEwTzk4dFdwbTRseEd4NTBXY2dlQ3JqNHJ5ajJnRkttRko5dUdFUG43LTB3ZGs1aVR3Y3RucmdJbHRBeFZ6MFBfd0FoWHdfcUprMFo2YkE5WkcwRnZDNXl1QzR4YQ?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Banking liquidity surplus stays over ₹5 trillion for fifth straight day - Business Standard",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamI2azJaaDAxZGc4UVJzWXRsZlV2VlVNQzAwN3MwOG0tVm13ZS1OUkpUdkhDLXZPSlJOQjE0SzhxeGlDSXl3QXpuNzRpV0FaRlJQYTFZVjFmSmNGNF9jTjdtVk9OaGNzeHBodlJKdkJKbnB0aVNvaDJjZkFfd0FJTkpBZUlsU1BrMFduM3l0OGx0SkU3WmRKa3I0dDFxcDUzRGRjck1WaVFobGljc2JIR1doUGItVmdGSWRTSmNwZUxnWmh2N0pfQzVYTUJaVmVlNHfSAdcBQVVfeXFMTjl5RjYyQ2t6RWY3eDBlRl81cVFZR2Nsc3ZmdmYzWWk2R2ltaHZ5QW1LUThsMUVnQmlPSWM0S3Bzc3NablNCTmpxb0lCRXE4X3MzRE9jOGZKeHdLeDA5aUFOVDVzLXJiM1BFRTBSZndENWJnRkNXTVdwWV9TTDFsb3NROUVaaldtTEdZRy1xTnZ3Vkg5cFZzN0EwVjdvSEVnQ1VuY2dpTFhPZ25rOHc0VG5jT0hSc09hMjFVR0txck55MU1qSHFKTzdqZ2wzbk4ySGVCR2Rld0k?oc=5",
-          "triggers": [
-            "POLICY",
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India's liquidity surplus hides deeper funding stress in banking system - Business Standard",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGRVeXdLM0ZpNVBucWRJLXJKbldsZkxKV2xnQUI3NzNCMVIyQjU1cWZicnl0YTUzT0ZCUGpxeXVVWEJBZ3NBQUEzT2lTckNPbHctc3lzSVF3dkhQMXd5NW5UQWJrZTN6Q0NDRzNlRFlSYnVHUmRPYXFaZzJsYU9hZkpTcEpCZHd1Skk0NkcyR2tUdm15Q1NDbHZfcVhIZjJYcW9qSVZqZUdVeFk1VWlOcHRvWE1sMEgzSGZnaVVmc3FET19YczN3dE9NNjBOTnc5QmZhN0RkdTNhQdIB3wFBVV95cUxQandXSVlWelFaT0I0em1VbTlFamNZVXBuYlpxVzlIeFRiNkJPQmRIMjNwU0p5T0ZDeXVCWDl0ZHB6OG8zSUZrM2dvcGpYakFmMnd1Q2llaUgxdXA4bmtaUGo2UzBmZ0UwWGhqTUtXY25ha0R0X3kxVG0wV0hOV3RhYkk1Ync1V0hvZ3pWM1BhdUFucExnc1FaTVo2SndOZ0ZPTk5JX3puMExCOXM4Z1hPVnFCaUR1ZjlaQXNUVjZHQ0p4Vlk0WFFOYVduOGkwY0xTSVFWVWkxb1QzVV9tdVdn?oc=5",
-          "triggers": [
-            "POLICY",
-            "PRICING"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING; 4 distinct story clusters; 3 independent sources.",
-      "source_count": 3,
-      "story_clusters": 4,
-      "companies": [],
-      "connections": [
-        "Policy + pricing can change inventory economics, margins or the supply-demand balance."
       ],
       "fresh_count": 0
     },
@@ -228,25 +214,93 @@
       "fresh_count": 0
     },
     {
-      "industry": "Auto & Components",
-      "score": 22,
+      "industry": "Chemicals & Materials",
+      "score": 36,
       "article_count": 2,
       "trigger_count": 2,
+      "triggers": [
+        "CAPEX",
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "IFFCO Paradip grapples with potential ammonia shortage, threatening fertiliser output - ET Chemicals",
+          "source": "ET Chemicals",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT1RIRHdCYnZRQ3Q2QjdscTVOaGQtTUE1Smh4SjlpT0lGN3YtU1dlM1NFME5KSE55dWtVMVVjLWZaOFZlOUJGQWNuQ3NUajBJUXM5Sm12U01McGo1LUprc3hkUi1PNzBDUkd0b3JJRDNpV2lZMVpoY3pqX3kzZUpsYnJESjFHcUZoZlFQUmp6eHlhMWR0NzA2eFJjMnF5a2xlRGpjbnNLdUVmRDNZZERZS2RrYXNUaGVOTmRNSUdLLTlJZUJaV1h2QVNvQlpUcG9BcklXVGhfOFBVaUh3UEZCVE1wOHlrZnB0Qzk5Q3RqRGhVMlRteDM0QTlR0gH_AUFVX3lxTE9SVHh4MS0xSUZITElKTFR0OW9NbzVnMHdqWi1kZ1IyNWNlRHg3ZE5sS1ZFZjA2bTZia3hEVnZLdndYMmdMeWZmdkpZV0lUWXVqVGtMbXJfNTVHbzNRd1BaN3FHai1HUDRKcjFYM0J4NHVNQWVyeXhIVTVaalZjeUdsdkQwdXdLd0xsQmliSFBONU5JNXNmMFlWc2dreDlaVjRTQWJxbEw0TjVZdWNzc2MyWlBub1hTazd0Y0hESkxZOWRKX1FpZDhiN1UtbHoyemJSdkZvWnNoZHN0c212WFNWb3VMN3N5UWdIaUxJWWtTand3dk1pa2Z3RWFrcEppQQ?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "NFL opens new Bio-fertilizers bottling plant in Madhya Pradesh - Indian Chemical News",
+          "source": "Indian Chemical News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVh2cUJJSDAzWkM5aTNhWkRhbnhhZUswYVlma1BPa0V6Nl8xYTIyZThET05WYjVxd0otMTBQNmpsN0lqRll1eUp3NUN5QjllbW1lcWUySndtejFTMmxNUVdvWXdMSEFWbldPZUl4akFDS1lJZzZLZEhpUFpnSkh2TXl3TlBEdFhLU011cWVTRFRuV3lWVVFpYnNkU1ZUZVd4emNMcEo2WllmWHNLcXpUZ9IBtwFBVV95cUxOUFV4VUFKRWtWQ3RUUFdQaUl1aHMyOHBCX2RoVEtSQUlBZTE0V2NPX2dCd0dVSkc2TGMwamM0cHhObkRZY3ZNM0h0ay1udmpxWTk0UWZrZldIWE1fZHdrUWZza0NOd3NKZEZrQ25mLTJtd1drN0Q5cnFDYTNXRjJpSG9WUHYzRWpoUUhtbWphNHd2anRmYjJZT2ZIcDFVdV82WWIzbjMwbmFlcWl6SEQ0bjVydHhra28?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "medium",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX, PRICING; 2 distinct story clusters; 2 independent sources.",
+      "source_count": 2,
+      "story_clusters": 2,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Power & Grid",
+      "score": 30,
+      "article_count": 2,
+      "trigger_count": 2,
+      "triggers": [
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Transformers in 2026: Shortage, Scramble, or Self-Inflicted Crisis? - POWER Magazine",
+          "source": "POWER Magazine",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm55Rl8xTUZKenlHTl95c191TzBMTVhOdHAtZTFaYWctTDdfQ1F4WVA3aUdvWURlcFJMSEZXVlVVdFpLNHhQXzN3T2c3U3hPS0ZHN2VmQUlWTXZhamNBSDF4VDVlS3NiampHaVFYdFlicVBtQTdCZHNyRWRUcFJvN0N4dUlPck1ZQ0xNMFl5SEVrelU?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "medium",
+      "watch": "MONITOR",
+      "reason": "Cross-signal PRICING; 2 distinct story clusters; 2 independent sources.",
+      "source_count": 2,
+      "story_clusters": 2,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Auto & Components",
+      "score": 18,
+      "article_count": 1,
+      "trigger_count": 1,
       "triggers": [
         "POLICY"
       ],
       "evidence": [
-        {
-          "title": "Weekly News Wrap: Indigenous Magnets in 2 Years, CV Safety Mandate, JSW Motors Launch Delay, Mahindra Doubles Tractor Growth Forecast - Autocar Professional",
-          "source": "Autocar Professional",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbDc2U1FhcUdveXJVQWYwakNtbXZBTVdUdGtpejBsZVg3aWo1TldGWkZ2alFSQW9XNmFOZmdZZWtPb1lHcWhxMUQtS19xdTZzdTJvd0lDbXN6a0NtVG5KQVdXOWZsbW9ISzFlMmxDMTEtTk9wYzkwUXc5Vmhwc0pDRW9HNnRUUXU5V2ZNUE1jRmlhalQ4X3Bqbmd3THVHRGh6bWUyZFdUTXZhS1pMeV9HYTZRaTlPenZDVUVWZFpYVGpLX2M1ZTNJb1VNYlZiVUhydWFLNF9SckxzVDNEWlFKdG1vSkhTOGRaV0J1djBKcHdSbFo4Qm5jSmt6WdIBgwJBVV95cUxPbUlMWGxnNWJWbllNcDFZQXZlMXExQXhBTWVSWGtjeGNqMWEtNVRCVlNhekJWVmRPcnhzeWxqbFNrQTZrNkZvcUV4eV9IeEd4SFdlMXNkZWdPX1Z4NWxTeU96ME9LSmVFWExLWU1SNmw1UU14bE5uNnhPNUNYVUJPc2w1czZleklEdUJ2RHZJTmVxLXE4NEZIYzVFRHRaRFhiaF9rVGRtQVZwX3NyV2JseGZVeXBqS3V1VUVna1psbGxaUFRoZExubWZMandwdGVxa2hFc0xLRVJvWVNZYUlsblROY3ZEaUVhN0FFUjBZRTVobHppVEtLeDBLbFpNUDE3b3Qw?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": [
-            "mahindra"
-          ]
-        },
         {
           "title": "Full List of Approvals Released: PLI Scheme for Automobile and Auto Components Industry - India Briefing",
           "source": "India Briefing",
@@ -257,41 +311,9 @@
           "companies": []
         }
       ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal POLICY; 2 distinct story clusters; 2 independent sources; mixed positive/negative evidence.",
-      "source_count": 2,
-      "story_clusters": 2,
-      "companies": [
-        "mahindra"
-      ],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Electronics & Semiconductors",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
-      "triggers": [
-        "CAPEX"
-      ],
-      "evidence": [
-        {
-          "title": "Five approved semiconductor units across India and projects in pipeline - The Economic Times",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYXZIYXNPSWFJVmxlamgxT2ZWamxCRGRwdjNid2RVYUtTNHl6WGRWOXNIaktSN3RtUFdYQWRyOGhyRXFwMWhsSTJaVGx6U1N6cm9ORFltSmpJY25SZWdseVpHckx2U3ZCMFdsM3NvbmpNTTd6SEh1b2RhSEJZb0hqV3RvS19IeU9HVjRlcU4wUlZmZzlLX2UxOU5yaXRGWFdsM3BxNHU2S1d5UkpkNE1iYlVpQmlyN1VKbW55c05sQUQzb0gwZXFkdy0wcmpoaERjamVDWmFUd0PSAd4BQVVfeXFMTXJMenZrNWt6T3dfbkp4WlJ0d2lRSEtIaHpOZW1MbE1vb0xfbDNXWmNPcm9NT0NWRHBWc0tjd2pZVGJLVmU1bXZVVkJ3X1lMTHZEbFF5U3M3RW5fM3JNcWE5ZXJORFI0S3lxZ21oa3JlT3g4bWx1ZDZ4eks0MENMZGs0WDFtN3dnX29ac0cxZ3ZOWDJvSFJUWWVObVIyeUxyOERQazBqMUhoQVdHMjhMM1JXZ0otSVBhVEdUNnhjWjZNQnRfRVBXdlBhaUprejEzcDlMVkRRdk9PSzhaNHNR?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
       "confidence": "low",
       "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
+      "reason": "Cross-signal POLICY; 1 distinct story clusters.",
       "source_count": 1,
       "story_clusters": 1,
       "companies": [],
@@ -347,23 +369,7 @@
       "fresh_count": 0
     },
     {
-      "industry": "Power & Grid",
-      "score": 0,
-      "article_count": 0,
-      "trigger_count": 0,
-      "triggers": [],
-      "evidence": [],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
-      "source_count": 0,
-      "story_clusters": 0,
-      "companies": [],
-      "connections": [],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Chemicals & Materials",
+      "industry": "Electronics & Semiconductors",
       "score": 0,
       "article_count": 0,
       "trigger_count": 0,
@@ -378,6 +384,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-08T13:06:32.836150+00:00"
+  ]
 }
