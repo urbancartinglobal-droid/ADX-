@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Coal India Approves Rs 3,508 Crore Corporate Guarantee for Talcher Fertilizers' Coal-to-Ammonia-Urea Project - Indian Masterminds",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODNOUW9RN0o3LUU2a3dLdmxCdl9QWHVSM1kyLWY0SFZYU1ZqcW50a1NBdlBzM3N0LWNOdllueHBpTWN6bFRnOVFzVGhDRnplWDRLM3pKQk5WTDFuWWUzM2p4U2Z0UmM3V3B0YWJuVDd0dWNIYU82VmFjb3NvcTNuZmJaV19Xa0Y1REVJRm1QWVNOa2xqc3lkNE96eXUzY3E1cEk1QkQ5RDdtZmwteXhTRkh0QWY3dw?oc=5",
+      "published": "Tue, 08 Dec 2026 09:31:21 GMT",
+      "source": "Indian Masterminds",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 3.6
+    },
+    {
+      "title": "DFPD clarifies: Ethanol only from C-heavy molasses in ESY 2026-27, no B-heavy diversion allowed - ChiniMandi",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGEtaGY5QTRnUTVTclBucGlXZmlzQVFKVVlBQXhlVWJYZDJlUGQ2MDc5UmdhUExmWGlqV3I1VWNEWkFjNnpuUzZsQXlXeVVLWEo3NlV4RXBhaTRkYnkzSFVLd0loVHlENjZ5dnE4bl8tejZoYXRVTVlJNi1mYThHdVBNcWlVSWNVY3ZvTVdvNTc1NEJPakpaTkNILUw2YW4wcU1qVmFOQVNQYnJzVzFQUUR1T2xVU1VXVWZFN093?oc=5",
+      "published": "Tue, 08 Dec 2026 09:50:47 GMT",
+      "source": "ChiniMandi",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 3.3
+    },
+    {
+      "title": "India Expands Semiconductor Industry and Trains Engineers for Chipmaking - bsinews.id",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XRjR5azg5VWM3WmNsQ0ZPUlNvLVE2N2dTLUJFLVF0bUgtV2d5MlRQUXhwN2R1UXhnRFEwLTVOWXZfaVFjTWV3eGpJalczYlhyVHJYdTF6RVhpV0c5NHAzSmhqcHhsWk1BSDNZSURsSEo?oc=5",
+      "published": "Tue, 08 Dec 2026 08:29:24 GMT",
+      "source": "bsinews.id",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 4.6
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -335,5 +378,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-08T13:06:32.836150+00:00"
 }
