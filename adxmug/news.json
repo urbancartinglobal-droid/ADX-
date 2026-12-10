@@ -18,7 +18,50 @@
       "signal_score": 11.4
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVNZcS0xQnF6MVpob0Y1SUtGT0dtN2JYTUIzcHEyX3EzQ0t4V0JkZzVoSUoySEdTYXNpTnM2X0lZOG5xXzFRQ0E0TkpFLW1vQUhhXzBhMzNFMDNyOWlhSUo1R0xEMkI5QjI0bDZnSlRXeUx2QmJBVk9RZGU2LWRnbWxOZmdBdk4zaVNLTS1UeE9NTTlMU3hDQWpSNVdzbFBQTUdLdTFMT3QyOUhLQzh1bVVBZlk2UzRzVVVPbWpzclRjeEFkMl9UNWFyQkp4SkxVX25IWlAtWkRFdkEy0gHcAUFVX3lxTFBBU1lxLTFCcXoxWmhvRjVJS0ZPR203YlhNQjNwcTJfcTNDS3hXQmRnNWhJSjJIR1Nhc2lOczZfSVk4bnFfMVFDQTROSkUtbW9BSGFfMGEzM0UwM3I5aWFJSjVHTEQyQjlCMjRsNmdKVFd5THZCYkFWT1FkZTYtZGdtbE5mZ0F2TjNpU0tNLVR4T01NOUxTeENBalI1V3NsUFBNR0t1MUxPdDI5SEtDOHVtVUFmWTZTNHNVVU9tanNyVGN4QWQyX1Q1YXJCSnhKTFVfbkhaUC1aREV2QTI?oc=5",
+      "published": "Wed, 09 Dec 2026 14:12:42 GMT",
+      "source": "The Hindu",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 12.7
+    },
+    {
+      "title": "Vietnam seeks bigger role in arms supply chains as defence fair opens - Free Malaysia Today",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ3REclFBcjhxY3cxRVBLRnB1RE1DZDRRN1p3c3VMLW9CbEtfdTR5ZlMzSFRpS3poMy1IUlRNUENuOGlTdy1qLXhFRWVXZWFSR3B4eDNMLXB1Nk5rTmZLUkZucWlHODAtMC1LZWJSVVJqeGU5N2NfNEUtQ0N6SmhMMkc1ckJIdkh3dndwM29kUWFtS0ItN0xMYmFuSFRoRjZKUVRFTnVEZFhlc284dmdrN19KNlhSMU5QMnl6cy1RWkNzaUV1Z2t4ZTl4M1c?oc=5",
+      "published": "Thu, 10 Dec 2026 01:54:00 GMT",
+      "source": "Free Malaysia Today",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 1.0
+    },
+    {
+      "title": "Brazil Expects to Defeat Proposed US Tariffs on Sugar and Embraer Aircraft - Avi-Go",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cU1pb1FpQnVub21vOWFYWGxlU0NETUR1bnFsbEJNZ0M1NUlSRElYQjBmTUdURG55SWFpYnFkOUlJc3pjOXZLVEdRUGZkOUJlWEJLUUFLQ255aWZBOTczUHVfMUtFWUkxb1FwcUY2ZnZwQjA?oc=5",
+      "published": "Thu, 10 Dec 2026 00:48:24 GMT",
+      "source": "Avi-Go",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 2.1
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -343,5 +386,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-10T02:54:53.729157+00:00"
 }
