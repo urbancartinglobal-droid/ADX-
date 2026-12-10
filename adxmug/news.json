@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09T11:26:00.146903+00:00",
+  "updated_utc": "2026-12-10T03:03:52.298882+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
@@ -15,64 +15,33 @@
       "triggers": [
         "PRICING"
       ],
-      "signal_score": 11.4
+      "signal_score": 9.9
     }
   ],
-  "landed": [
-    {
-      "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVNZcS0xQnF6MVpob0Y1SUtGT0dtN2JYTUIzcHEyX3EzQ0t4V0JkZzVoSUoySEdTYXNpTnM2X0lZOG5xXzFRQ0E0TkpFLW1vQUhhXzBhMzNFMDNyOWlhSUo1R0xEMkI5QjI0bDZnSlRXeUx2QmJBVk9RZGU2LWRnbWxOZmdBdk4zaVNLTS1UeE9NTTlMU3hDQWpSNVdzbFBQTUdLdTFMT3QyOUhLQzh1bVVBZlk2UzRzVVVPbWpzclRjeEFkMl9UNWFyQkp4SkxVX25IWlAtWkRFdkEy0gHcAUFVX3lxTFBBU1lxLTFCcXoxWmhvRjVJS0ZPR203YlhNQjNwcTJfcTNDS3hXQmRnNWhJSjJIR1Nhc2lOczZfSVk4bnFfMVFDQTROSkUtbW9BSGFfMGEzM0UwM3I5aWFJSjVHTEQyQjlCMjRsNmdKVFd5THZCYkFWT1FkZTYtZGdtbE5mZ0F2TjNpU0tNLVR4T01NOUxTeENBalI1V3NsUFBNR0t1MUxPdDI5SEtDOHVtVUFmWTZTNHNVVU9tanNyVGN4QWQyX1Q1YXJCSnhKTFVfbkhaUC1aREV2QTI?oc=5",
-      "published": "Wed, 09 Dec 2026 14:12:42 GMT",
-      "source": "The Hindu",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 12.7
-    },
-    {
-      "title": "Vietnam seeks bigger role in arms supply chains as defence fair opens - Free Malaysia Today",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ3REclFBcjhxY3cxRVBLRnB1RE1DZDRRN1p3c3VMLW9CbEtfdTR5ZlMzSFRpS3poMy1IUlRNUENuOGlTdy1qLXhFRWVXZWFSR3B4eDNMLXB1Nk5rTmZLUkZucWlHODAtMC1LZWJSVVJqeGU5N2NfNEUtQ0N6SmhMMkc1ckJIdkh3dndwM29kUWFtS0ItN0xMYmFuSFRoRjZKUVRFTnVEZFhlc284dmdrN19KNlhSMU5QMnl6cy1RWkNzaUV1Z2t4ZTl4M1c?oc=5",
-      "published": "Thu, 10 Dec 2026 01:54:00 GMT",
-      "source": "Free Malaysia Today",
-      "sector": "Defence & Aerospace",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
-      "freshness_hours": 1.0
-    },
-    {
-      "title": "Brazil Expects to Defeat Proposed US Tariffs on Sugar and Embraer Aircraft - Avi-Go",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cU1pb1FpQnVub21vOWFYWGxlU0NETUR1bnFsbEJNZ0M1NUlSRElYQjBmTUdURG55SWFpYnFkOUlJc3pjOXZLVEdRUGZkOUJlWEJLUUFLQ255aWZBOTczUHVfMUtFWUkxb1FwcUY2ZnZwQjA?oc=5",
-      "published": "Thu, 10 Dec 2026 00:48:24 GMT",
-      "source": "Avi-Go",
-      "sector": "Sugar & Ethanol",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 2.1
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
-      "score": 57,
-      "article_count": 4,
-      "trigger_count": 7,
+      "score": 66,
+      "article_count": 9,
+      "trigger_count": 16,
       "triggers": [
         "POLICY",
+        "PRICING",
         "TRADE"
       ],
       "evidence": [
+        {
+          "title": "Sugar prices may ease after India allows duty-free raw sugar imports: Ind-Ra - ChiniMandi",
+          "source": "ChiniMandi",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWNUd3ZCVHIxWmxiYTVqZkg2QVZNZTkycXVObXFldGxtMDNjZnZXb3I2RUdhUnZ3ckhZMDVlUTBTMU1wMWdXZWFyQnEtZkhwaWU1Y2F2d2Nua2VqNkpkVjNOeV9yUjJuMmcwX1ZTRE9lLUpPNldzY2JKUUJwczZGVWN0NW93ZmhvT29pUVhfeHNlTW1KOWlwb01OVkFNMjRCRWJVUzdR?oc=5",
+          "triggers": [
+            "POLICY",
+            "TRADE",
+            "PRICING"
+          ],
+          "companies": []
+        },
         {
           "title": "Government Prohibits Sugar Exports Till September 30, 2026; DGFT Revises Export Policy from “Restricted” to “Prohibited” to Safeguard Domestic Availability and Food Security, While Allowing Exemptions for EU-USA Quotas, Advance Authorization Scheme - A2Z Taxcorp LLP",
           "source": "A2Z Taxcorp LLP",
@@ -104,23 +73,27 @@
           "companies": []
         },
         {
-          "title": "India prohibits raw, white & refined sugar export till Sept 30 - The Economic Times",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVFhzbmRvOXN0cWduZjVRQkN4S3dIZjJ0XzBfaHdxZ2N0RW9WeWJEQkZScEhXb0tZbmV1S20xaFhQTUNzWjVJakhzZFRkVVVDQ2F3QlFiM1c2cnpNR0ZfSmpQQ0hjT3A2THVNUVBhTzd1TUtTelFBMzV6cGFTeHRfMExSYkJnRlliZkFPNXNqXzFOcHllOXJJazVKT0NVSWFpYUU1RjN0eTMya3lqajhKWC1jMnRIT0I1bjRyMTZjcXVWOWRSVGk0YXd2UjdveE9RX2dmeEZ6N01aRUZOSzk5Q9IB5gFBVV95cUxOUlBYUVNuXy1KRGZqalBIMjkwQ3ZaU1RYZEFUQVFCMGZIaEtDcU9mVC15X3hSZEVXaUxMWXlGVlEyeGtBVTR2M19aZkVFajJNYW5lRGpKcU9NSUxnNU9ubVJxMmxON3hLNkNiRzJTam5SWlprS2RNVl9uZEVFcWJfM3R6Qnc5Q1FTcWs2cHVKbUtiNnFYOHhfbGZxNGFVYTkwZGRRV19kcTFFUGNqV3BfOU90NS1WSXcyb0JNSmphakIwU3B3NFZVOE5DOEVZRDBPS1pyZFMzV2cxWjVETWMxWVlqcXdRQQ?oc=5",
+          "title": "India may import 1 million tonnes of raw sugar duty-free as domestic prices surge - ChiniMandi",
+          "source": "ChiniMandi",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZk9LR3Jnc3pnMWZtMHhqWmdTSm9rNWdvT0pydU13UThRMVl6ajJWN2dDUjNSa19sQThmakZUdDNZWjkyamJSbjdPVGVyVERkTGxhbkVtUHRzSldxQlFYaGlqd0E5Y2o5cGpxOUduNTRIRExOenMzQVgzRmdYZ2lPVnNXVVRDMXU5MEhGRmxXMTdpaUtDdEgyVzJyYXdNYzlFQzRXakZOWEw0Q3JRb2c?oc=5",
           "triggers": [
-            "TRADE"
+            "POLICY",
+            "TRADE",
+            "PRICING"
           ],
           "companies": []
         }
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, TRADE; 4 distinct story clusters; 3 independent sources.",
-      "source_count": 3,
-      "story_clusters": 4,
+      "reason": "Cross-signal POLICY, PRICING, TRADE; 9 distinct story clusters; 6 independent sources; mixed positive/negative evidence.",
+      "source_count": 6,
+      "story_clusters": 9,
       "companies": [],
       "connections": [
-        "Policy + trade can change domestic supply, import/export flows and realisations."
+        "Policy + trade can change domestic supply, import/export flows and realisations.",
+        "Policy + pricing can change inventory economics, margins or the supply-demand balance.",
+        "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
       ],
       "fresh_count": 0
     },
@@ -386,6 +359,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-10T02:54:53.729157+00:00"
+  ]
 }
