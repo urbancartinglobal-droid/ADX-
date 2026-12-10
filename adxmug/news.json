@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T03:03:52.298882+00:00",
+  "updated_utc": "2026-12-10T22:47:15.532074+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
@@ -15,53 +15,10 @@
       "triggers": [
         "PRICING"
       ],
-      "signal_score": 9.9
+      "signal_score": 8.1
     }
   ],
-  "landed": [
-    {
-      "title": "Indian Railways Gets ₹5,451 Cr Boost: Cabinet Approves 59-Km Rail Project Across Bengal and Jharkhand - Metro Rail News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNby1ka21VYzlRQks5dzFuMnB0dWkxbTB2X0t1QlJMQUhPTDNyREI2a2g0LW5NdUZzLUhqU3FaNEttaVdnRWsxcVpBZzM4ZDl0VThncTF5MUlIQkRKanFqS0cybVVGVWtrNGdlMjJXeFhlMXd3NzVPSEhYVWl4OEJabw?oc=5",
-      "published": "Thu, 10 Dec 2026 08:30:30 GMT",
-      "source": "Metro Rail News",
-      "sector": "Rail & Infrastructure",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
-      "freshness_hours": 9.5
-    },
-    {
-      "title": "Kuwait Signs Defense Industry MoU With South Korea as Seoul Courts Saudi GAMI - Envanter Medya",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS29lSVI0djRPVk4yb25mRU5VMTVwNmluZ3VLS2lMYVVkVGJLSldqbmJJVW80VWRnM3ZFUFR0SWVDZGZ6Um5mZnRFNFhINmJ5OTJDbXZJc0o4VW12WkhNQVhZQzlzQXZSY2d5MjRyQWFFMEJFNTMxNk5LR0NVZjVSalJ5bWJmbkVwV0VyNDJ3UQ?oc=5",
-      "published": "Thu, 10 Dec 2026 17:00:00 GMT",
-      "source": "Envanter Medya",
-      "sector": "Defence & Aerospace",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
-      "freshness_hours": 1.0
-    },
-    {
-      "title": "Brazil Expects to Defeat Proposed US Tariffs on Sugar and Embraer Aircraft - Avi-Go",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cU1pb1FpQnVub21vOWFYWGxlU0NETUR1bnFsbEJNZ0M1NUlSRElYQjBmTUdURG55SWFpYnFkOUlJc3pjOXZLVEdRUGZkOUJlWEJLUUFLQ255aWZBOTczUHVfMUtFWUkxb1FwcUY2ZnZwQjA?oc=5",
-      "published": "Thu, 10 Dec 2026 00:48:24 GMT",
-      "source": "Avi-Go",
-      "sector": "Sugar & Ethanol",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 17.2
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -282,13 +239,24 @@
     },
     {
       "industry": "Auto & Components",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
+      "score": 22,
+      "article_count": 2,
+      "trigger_count": 2,
       "triggers": [
         "POLICY"
       ],
       "evidence": [
+        {
+          "title": "Weekly News Wrap: Indigenous Magnets in 2 Years, CV Safety Mandate, JSW Motors Launch Delay, Mahindra Doubles Tractor Growth Forecast - Autocar Professional",
+          "source": "Autocar Professional",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbDc2U1FhcUdveXJVQWYwakNtbXZBTVdUdGtpejBsZVg3aWo1TldGWkZ2alFSQW9XNmFOZmdZZWtPb1lHcWhxMUQtS19xdTZzdTJvd0lDbXN6a0NtVG5KQVdXOWZsbW9ISzFlMmxDMTEtTk9wYzkwUXc5Vmhwc0pDRW9HNnRUUXU5V2ZNUE1jRmlhalQ4X3Bqbmd3THVHRGh6bWUyZFdUTXZhS1pMeV9HYTZRaTlPenZDVUVWZFpYVGpLX2M1ZTNJb1VNYlZiVUhydWFLNF9SckxzVDNEWlFKdG1vSkhTOGRaV0J1djBKcHdSbFo4Qm5jSmt6WdIBgwJBVV95cUxPbUlMWGxnNWJWbllNcDFZQXZlMXExQXhBTWVSWGtjeGNqMWEtNVRCVlNhekJWVmRPcnhzeWxqbFNrQTZrNkZvcUV4eV9IeEd4SFdlMXNkZWdPX1Z4NWxTeU96ME9LSmVFWExLWU1SNmw1UU14bE5uNnhPNUNYVUJPc2w1czZleklEdUJ2RHZJTmVxLXE4NEZIYzVFRHRaRFhiaF9rVGRtQVZwX3NyV2JseGZVeXBqS3V1VUVna1psbGxaUFRoZExubWZMandwdGVxa2hFc0xLRVJvWVNZYUlsblROY3ZEaUVhN0FFUjBZRTVobHppVEtLeDBLbFpNUDE3b3Qw?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": [
+            "mahindra"
+          ]
+        },
         {
           "title": "Full List of Approvals Released: PLI Scheme for Automobile and Auto Components Industry - India Briefing",
           "source": "India Briefing",
@@ -299,12 +267,14 @@
           "companies": []
         }
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY; 1 distinct story clusters.",
-      "source_count": 1,
-      "story_clusters": 1,
-      "companies": [],
+      "reason": "Cross-signal POLICY; 2 distinct story clusters; 2 independent sources; mixed positive/negative evidence.",
+      "source_count": 2,
+      "story_clusters": 2,
+      "companies": [
+        "mahindra"
+      ],
       "connections": [
         "Repeated sector-specific change evidence warrants company-level verification."
       ],
@@ -402,6 +372,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-10T17:58:42.765566+00:00"
+  ]
 }
