@@ -18,7 +18,36 @@
       "signal_score": 8.1
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "BEL & RVNL Signs an MoU to Explore AI Based Technology Across Metro and Rail Projects - Metro Rail News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96ZENQTUFpbDk5aXl0WXhtdDhYOUVDcUdBVXBxMnVKN0RNUWdMS281czFEMkdhYlpJY3E2VW05bzZmSGNTZmF4SjNGZThCd1ZLcGtLNmEwN2tCVmxGSUgxU1RqcXdySGVVa2xidlBDaXdwN09zRWk0Mjd3RQ?oc=5",
+      "published": "Fri, 11 Dec 2026 06:42:25 GMT",
+      "source": "Metro Rail News",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 2.4
+    },
+    {
+      "title": "Tata Motors Announces Up to 2% Commercial Vehicle Price Hike from January 2027 - Autopunditz",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzBnMmI3REJMUWQ1Z0Fla3pzbUIxU1poWGFoSEx3UnVnSHVwemRqTmc0NVU1NHpEWUw5QmFZNFAyclVad2NMYWl0UGtfN2xubFFBZXFpdWl1WHV6UG1fNnQ3ejkwVnN1cUdIUV9FYXJmbGwzMElUZmFWaTN1R2J6OERHSUpoUGdpNTk0SXpDTFJmbHRJSjkyaVlHUzczMlZ1V0pxbjlaRHlCRVRSZ0tZ?oc=5",
+      "published": "Fri, 11 Dec 2026 08:10:49 GMT",
+      "source": "Autopunditz",
+      "sector": "Auto & Components",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Auto & Components signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Auto & Components operating conditions → company-level research candidate.",
+      "freshness_hours": 1.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -372,5 +401,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-11T09:08:23.357294+00:00"
 }
