@@ -18,7 +18,50 @@
       "signal_score": 6.6
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Aurobindo Pharma Subsidiary APL Healthcare Clears USFDA Pre-Approval Inspection at Unit-IV - Medical Dialogues",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObE91b0tDOUU5UVAzRUJMekpzQkVoTl9fYk1oNUw4dWR4Uktra2s3ckp6YmtFd3lNSG9JQ1lzeEJObG1oLXg4ZnBTbUs1SDV2TVNPZi1FLVE0Z1VzTzBDUWZSUkVtWTZ3UUgydTNHZTF3ZmxsTm5lYjJYNmZCRXRETkFZRkFEUUFRbkVLQmdGZDFBd3pWNUJCUk9UZ00zWFNuTG5mNEUtN2dPTVZxTGMzYzBsYl9MVVRpRWtDZF9HYzdwMnZVR0FBSTRBOHR2VUQ3UjhCcGQzSU1MVXYzdkVZ0gHkAUFVX3lxTE92RzF2NnppOUhxMWEtNFNsZ0pLMEJlc0JDamhYajhoUUVSZy1COWFsUWVqX2RxTFhiVmVnbE5FcGk5SzQ4NEZuNlQ0NlVvTE9MQWZlbG12cEVrdy1hN1Y3bGVnUlVfU2dkelUxNC1VLXZoWjNjZG1FQU1ab3JZb0RVM3piMVVBdVpicmpuM1ctSDZ0dnA0OHlEWWRhcFM0LTNzYTdUUFRXNXNhVlJGQmhMS0szc2VPWXlzam00ZlpDSldRUGlEZmFRSkJva0dlOV9RWWl2bTNVRTkxWE5RZS1zQVRpNA?oc=5",
+      "published": "Fri, 11 Dec 2026 14:39:32 GMT",
+      "source": "Medical Dialogues",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 12.6
+    },
+    {
+      "title": "India's High-Speed Rail Future:Building a Standardised Path for Expansion - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGQ3JpYmxFc3RHbjBOd0VRQmlfdW9ZcC00bUZyWl95QzQ5R19TTmlGSGNERjRuSUdGQWVjbGJ1bFVjdVhtcm1rcWdkQ0ZVUmRGNUJlUEdYaDllQVZtZzF1aTg4R29PbzdKeXl5R2xiaTVmRDZKdGFPdFBn?oc=5",
+      "published": "Sat, 12 Dec 2026 01:05:06 GMT",
+      "source": "Press Information Bureau",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 2.2
+    },
+    {
+      "title": "Tata Motors Announces Up to 2% Commercial Vehicle Price Hike from January 2027 - Autopunditz",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzBnMmI3REJMUWQ1Z0Fla3pzbUIxU1poWGFoSEx3UnVnSHVwemRqTmc0NVU1NHpEWUw5QmFZNFAyclVad2NMYWl0UGtfN2xubFFBZXFpdWl1WHV6UG1fNnQ3ejkwVnN1cUdIUV9FYXJmbGwzMElUZmFWaTN1R2J6OERHSUpoUGdpNTk0SXpDTFJmbHRJSjkyaVlHUzczMlZ1V0pxbjlaRHlCRVRSZ0tZ?oc=5",
+      "published": "Fri, 11 Dec 2026 15:16:01 GMT",
+      "source": "Autopunditz",
+      "sector": "Auto & Components",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Auto & Components signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Auto & Components operating conditions → company-level research candidate.",
+      "freshness_hours": 12.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -363,5 +406,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-12T03:16:40.200896+00:00"
 }
