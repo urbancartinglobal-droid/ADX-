@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Kosovo Signs Deal for Its First US Air Defense Missile System - Aviation A2Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVElzYmJJUVhSenBRQjlha0l3X3EteW1YSnRkYzR4VXN6Y3FwdHRGdVQ2SzFrSHJEZDJMVFVkUmpieE82TVYxcnhwNnpxTnJoSlB1cXE3S25tcWJ6UVo2ckw4NnNrbnY4RXFTWG9JYTIzaDJqVFp5Z0N6SGNsczNzZXpMQ2ZVOGZkOEl6Q0hFODg4Sk13d3BmSS1GZVBOUjM3VUE1TEJhcFg0bVU?oc=5",
+      "published": "Sat, 12 Dec 2026 17:37:00 GMT",
+      "source": "Aviation A2Z",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 1.9
+    },
+    {
+      "title": "Govt allows duty-free raw sugar imports without quantity cap under DGFT certificate route until July 31, 2027 - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3owYTRiMF84Vjh5dGJHNWNWdVI5UmF2Sk91eEdDYlpfeU91X0NseWxxQ1V4ZmpVbUNrczkxd1c2ejVxcC1zZ1ZKaXN3R2x3dnFnd1d0bU9SV1lvdS1xU2JndUVXSEhEZzA5MmdiWE9HOURqSjZuNXppTHZfSC0tTC1DSk9TbjJlV0lxeGd4ekNsWC1oMHFFeXFHMG8yTGZfY09KR29venRyQ2dFSnBrZHZxX2RSMzA1WnJKaXlCbDhoMFh4cWRSZ28tZ1JkZUFraVcwWTl2a1NndDVyZ1c1S3h1MFhYcTBDU3k5VllPM3BxQQ?oc=5",
+      "published": "Sat, 12 Dec 2026 17:32:00 GMT",
+      "source": "ANI News",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 2.0
+    },
+    {
+      "title": "RBI may resume OMO bond purchases in second half of FY28 as liquidity tightens: Axis Bank - Telangana Today",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDVUZlJZWnlNcGlHUHpGaC1jZ0M4UFo0OTc0dVd6andKRG92MURXdHF3MlM2alNhZWd4Q3A3cFhHazJ2OUJqZGxoQXBzMkZtb0hpNzBwRS1FQURuRURtSHBUbHpESjYtMWs3TzE5djY5UjZxQnZTZ2JEYlVTUUYtNDZTN3BPZGx4SDJ3aXZyeWRrdlZjbFNuNjdtX0VtYUMxaVg0emRydXpKZjRGWmZqanNQTEgtQQ?oc=5",
+      "published": "Sat, 12 Dec 2026 08:15:31 GMT",
+      "source": "Telangana Today",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 11.2
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -316,5 +359,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-12T19:30:18.453926+00:00"
 }
