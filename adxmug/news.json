@@ -4,7 +4,22 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Auterion Raises $150 Million for Military Drone Software - Envanter Medya",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5",
+      "published": "Sun, 13 Dec 2026 05:56:48 GMT",
+      "source": "Envanter Medya",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 2.6
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -352,5 +367,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-13T08:30:39.198507+00:00"
 }
