@@ -1,39 +1,10 @@
 {
-  "updated_utc": "2026-12-13T21:39:58.397564+00:00",
+  "updated_utc": "2026-12-14T14:09:09.030856+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "High-Temperature Grease Market To 2035: Semiconductor Fab Investment Drives Demand Higher - News and Statistics - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZUlRUFEybGRlYUFlTnVRZE1zNzd3aFo5Qm5yem5PTzFCcTVqazRkYWJaa0hwdUpTVlB0WmU0ZU04SGJhU2xuajQ0Y2V0S21BcTIzMWRnUXlTbG1NY3dBczkyZzFZdktlTmwxWWk4dW5sR3pPY0VzbVFNUmw0YmFQdUpPVDBVeDdUeG9KbGVRcHh4blFCSlJQdEZwTm5YdXEwRjVtS2ZGU0lVRjR6SzhzVVdMdkJtQTZFUktUN1QwQjFmS04xRTBBc0IycnV0ejFoMHBmV1JPRjNCTExfS1RtYjRYVVhMNDZoWXpHU056Y183cGpQZ3c?oc=5",
-      "published": "Sun, 13 Dec 2026 11:41:06 GMT",
-      "source": "IndexBox",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 13.1
-    },
-    {
-      "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes - ETPharma",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY0R0U0pIbnhRZXkwTERnUFVmZkRONDh1QXkzOVE0a25HSEJwWEdWcWJrSmJMZGR4X1FWV2Fvb1Q2bXJUZDNZTnBuRkp2clpMb0lRMGhJTzJ0TUktdXZkU0NWNWJNN1c1QTdIUG9DUThreXJMZVRpWWkwV05WUmd4WW5oS0hmd2ZqU21CSEVyOW9uVXF1NF9fOGduMGd1aEptS1k2aHpoTXpvTy1NODl0c3NTcHdGYWpad0U2aUZPcXpZbG9abzM2cUk5QzZtRUJkMHk1cno5WGNtdzcyckNRYzlaVWllVmJzdTM00gHwAUFVX3lxTE9VU1c4eFpVWkJyMDVqdFd3SmxKajlfSDU2RS12SlZtNWJVRXFWZVhHdGpNX2xRLXlWaEI4NHVHa0FGN3dKcC1Pc1RGTXd2blNldktFTndocXY3UWYyOEFJT0lEWWxhNG5LSXpsYUNVU3cyMk9DTlZiQWFWNmNfNUpIeWl1ZmxLdHpsYWhGcVlBbGtZWE1LN3dNQW92bUZJTmV3aFRNTnFBb29nV2l2Z3BVYWNSem5xTTNia2l1UzZveEozTmVOOFp3LWJkWTdMM0xfSzZlYUJhbHFXME1FWGhWbVExOUhhNEZhU3N6UlI0Zg?oc=5",
-      "published": "Sun, 13 Dec 2026 12:05:46 GMT",
-      "source": "ETPharma",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 12.7
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -123,8 +94,8 @@
       ],
       "evidence": [
         {
-          "title": "Bank of Baroda and Axis Bank Face Funding Pressure as RBI Tightens Liquidity - Thekanal",
-          "source": "Thekanal",
+          "title": "Bank of Baroda and Axis Bank Face Funding Pressure as RBI Tightens Liquidity - thekanal.in",
+          "source": "thekanal.in",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnVDcWZBSXBjTUhZN2Y3ZUZiZGxmOW8wYkVtZ3oxNGNCV2pSNzNpSGVlQ0M0SEpDNzhoSndqeEZZNnFMRjZYeTNoc2RqeVVEWEc1S3ZVRXhSb18wbHNCcjV0aE1oeWd0LW40a1VocFA1b2ZWMTl0d3hlenpNUnBSREVWeERpNnpNMHVDdHBvaUo4T3FETlJlRkw4cTdlcWFrTll0c0JxY2JWR0xCWDR0YU9FaXlGejg?oc=5",
           "triggers": [
             "POLICY"
@@ -189,6 +160,55 @@
       "fresh_count": 0
     },
     {
+      "industry": "Power & Grid",
+      "score": 48,
+      "article_count": 3,
+      "trigger_count": 3,
+      "triggers": [
+        "CAPEX",
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Transformers in 2026: Shortage, Scramble, or Self-Inflicted Crisis? - POWER Magazine",
+          "source": "POWER Magazine",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm55Rl8xTUZKenlHTl95c191TzBMTVhOdHAtZTFaYWctTDdfQ1F4WVA3aUdvWURlcFJMSEZXVlVVdFpLNHhQXzN3T2c3U3hPS0ZHN2VmQUlWTXZhamNBSDF4VDVlS3NiampHaVFYdFlicVBtQTdCZHNyRWRUcFJvN0N4dUlPck1ZQ0xNMFl5SEVrelU?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "medium",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX, PRICING; 3 distinct story clusters; 3 independent sources.",
+      "source_count": 3,
+      "story_clusters": 3,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
       "industry": "Chemicals & Materials",
       "score": 43,
       "article_count": 2,
@@ -227,45 +247,6 @@
       "companies": [],
       "connections": [
         "Capacity spending + orders can indicate a demand/capacity cycle rather than headline noise."
-      ],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Power & Grid",
-      "score": 30,
-      "article_count": 2,
-      "trigger_count": 2,
-      "triggers": [
-        "PRICING"
-      ],
-      "evidence": [
-        {
-          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
-          "source": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
-          "triggers": [
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Transformers in 2026: Shortage, Scramble, or Self-Inflicted Crisis? - POWER Magazine",
-          "source": "POWER Magazine",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm55Rl8xTUZKenlHTl95c191TzBMTVhOdHAtZTFaYWctTDdfQ1F4WVA3aUdvWURlcFJMSEZXVlVVdFpLNHhQXzN3T2c3U3hPS0ZHN2VmQUlWTXZhamNBSDF4VDVlS3NiampHaVFYdFlicVBtQTdCZHNyRWRUcFJvN0N4dUlPck1ZQ0xNMFl5SEVrelU?oc=5",
-          "triggers": [
-            "PRICING"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal PRICING; 2 distinct story clusters; 2 independent sources.",
-      "source_count": 2,
-      "story_clusters": 2,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
       ],
       "fresh_count": 0
     },
@@ -345,6 +326,36 @@
       "fresh_count": 0
     },
     {
+      "industry": "Electronics & Semiconductors",
+      "score": 18,
+      "article_count": 1,
+      "trigger_count": 1,
+      "triggers": [
+        "CAPEX"
+      ],
+      "evidence": [
+        {
+          "title": "Five approved semiconductor units across India and projects in pipeline - The Economic Times",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYXZIYXNPSWFJVmxlamgxT2ZWamxCRGRwdjNid2RVYUtTNHl6WGRWOXNIaktSN3RtUFdYQWRyOGhyRXFwMWhsSTJaVGx6U1N6cm9ORFltSmpJY25SZWdseVpHckx2U3ZCMFdsM3NvbmpNTTd6SEh1b2RhSEJZb0hqV3RvS19IeU9HVjRlcU4wUlZmZzlLX2UxOU5yaXRGWFdsM3BxNHU2S1d5UkpkNE1iYlVpQmlyN1VKbW55c05sQUQzb0gwZXFkdy0wcmpoaERjamVDWmFUd0PSAd4BQVVfeXFMTXJMenZrNWt6T3dfbkp4WlJ0d2lRSEtIaHpOZW1MbE1vb0xfbDNXWmNPcm9NT0NWRHBWc0tjd2pZVGJLVmU1bXZVVkJ3X1lMTHZEbFF5U3M3RW5fM3JNcWE5ZXJORFI0S3lxZ21oa3JlT3g4bWx1ZDZ4eks0MENMZGs0WDFtN3dnX29ac0cxZ3ZOWDJvSFJUWWVObVIyeUxyOERQazBqMUhoQVdHMjhMM1JXZ0otSVBhVEdUNnhjWjZNQnRfRVBXdlBhaUprejEzcDlMVkRRdk9PSzhaNHNR?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
+      "source_count": 1,
+      "story_clusters": 1,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
       "industry": "Pharma & Healthcare",
       "score": 18,
       "article_count": 1,
@@ -389,23 +400,6 @@
       "companies": [],
       "connections": [],
       "fresh_count": 0
-    },
-    {
-      "industry": "Electronics & Semiconductors",
-      "score": 0,
-      "article_count": 0,
-      "trigger_count": 0,
-      "triggers": [],
-      "evidence": [],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
-      "source_count": 0,
-      "story_clusters": 0,
-      "companies": [],
-      "connections": [],
-      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-14T00:46:48.703651+00:00"
+  ]
 }
