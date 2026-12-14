@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "High-Temperature Grease Market To 2035: Semiconductor Fab Investment Drives Demand Higher - News and Statistics - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZUlRUFEybGRlYUFlTnVRZE1zNzd3aFo5Qm5yem5PTzFCcTVqazRkYWJaa0hwdUpTVlB0WmU0ZU04SGJhU2xuajQ0Y2V0S21BcTIzMWRnUXlTbG1NY3dBczkyZzFZdktlTmwxWWk4dW5sR3pPY0VzbVFNUmw0YmFQdUpPVDBVeDdUeG9KbGVRcHh4blFCSlJQdEZwTm5YdXEwRjVtS2ZGU0lVRjR6SzhzVVdMdkJtQTZFUktUN1QwQjFmS04xRTBBc0IycnV0ejFoMHBmV1JPRjNCTExfS1RtYjRYVVhMNDZoWXpHU056Y183cGpQZ3c?oc=5",
+      "published": "Sun, 13 Dec 2026 11:41:06 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 13.1
+    },
+    {
+      "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes - ETPharma",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY0R0U0pIbnhRZXkwTERnUFVmZkRONDh1QXkzOVE0a25HSEJwWEdWcWJrSmJMZGR4X1FWV2Fvb1Q2bXJUZDNZTnBuRkp2clpMb0lRMGhJTzJ0TUktdXZkU0NWNWJNN1c1QTdIUG9DUThreXJMZVRpWWkwV05WUmd4WW5oS0hmd2ZqU21CSEVyOW9uVXF1NF9fOGduMGd1aEptS1k2aHpoTXpvTy1NODl0c3NTcHdGYWpad0U2aUZPcXpZbG9abzM2cUk5QzZtRUJkMHk1cno5WGNtdzcyckNRYzlaVWllVmJzdTM00gHwAUFVX3lxTE9VU1c4eFpVWkJyMDVqdFd3SmxKajlfSDU2RS12SlZtNWJVRXFWZVhHdGpNX2xRLXlWaEI4NHVHa0FGN3dKcC1Pc1RGTXd2blNldktFTndocXY3UWYyOEFJT0lEWWxhNG5LSXpsYUNVU3cyMk9DTlZiQWFWNmNfNUpIeWl1ZmxLdHpsYWhGcVlBbGtZWE1LN3dNQW92bUZJTmV3aFRNTnFBb29nV2l2Z3BVYWNSem5xTTNia2l1UzZveEozTmVOOFp3LWJkWTdMM0xfSzZlYUJhbHFXME1FWGhWbVExOUhhNEZhU3N6UlI0Zg?oc=5",
+      "published": "Sun, 13 Dec 2026 12:05:46 GMT",
+      "source": "ETPharma",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 12.7
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -377,5 +406,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-14T00:46:48.703651+00:00"
 }
