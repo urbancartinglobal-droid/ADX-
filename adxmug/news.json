@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Spray Tower Units Market Growth Through 2035 Supported by Semiconductor Fab and Chemical Plant Expansion - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWl9zU19mZnVhYXp1aFB6cGJCMkptMWROUHctcVhiTUNmMkRpMkI5cXNFalFTTVpwRkZVNkEwdG4ycV9DSGpfb3VxQVVYbld1d0YtRlB3WHJHdkstZE5VNkpOUzljOTFxbnlOdzBldmk4VHVKXzc5bU5ZaVloNmhYeVZZRVJNMzd5dDNQVFZMRkx5TW5SRUpRQUJSQnJ0SlU1UUJBNF9Uci1Qb3pmSWYzNUdKbTMzaWExcmVweXM1VjJmX2hhV2toNkxRMkdTRk0?oc=5",
+      "published": "Wed, 16 Dec 2026 03:46:25 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 2.7
+    },
+    {
+      "title": "CStone Pharmaceuticals Reaches Agreement with US FDA on Two Phase 3 Trial Designs for CS2009 in NSCLC - BioPharma APAC",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdVpnQVN3TndhQXV2NGRvUlF4TEIyblZVZWwzR0Rsd2dWbXFEOW5sZ2tYRWF4M3lILVcyU3htblVQcTBWNEMxZDVSSkNZTk12SlhYbWxuNk1IYXBYMGpCSnUxTGNhdHBLZHJXNkZ1bFZhTDBpSFQyOHlvekZ1R1JlZVBjVTVBTy1rODdjUmRsd2RuQlJCTUppdUZsMUk5WHY4Wm9ZMFkzc2dDV2owa0xPOGFxdDJNQnlVdGZpY09EcmpZancyZzRsSW5BU2p3djdOdlRVMnY0cHRvMkpqWEE?oc=5",
+      "published": "Tue, 15 Dec 2026 18:43:09 GMT",
+      "source": "BioPharma APAC",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 11.8
+    },
+    {
+      "title": "DFCCIL Reviews Western Dedicated Freight Corridor Operations, Announces ₹25,000 Award for Women Station Masters - Indian Masterminds",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeE1MajI1eml6ZkJ4Ujk5bHlPMGVCYldZUHFRY2paU3h6TnNtZDhGQXdWSU1YZUdwUWEwTVJUS3dYTWVaV2s4Q2JiTzZJbWtsNDdheXZyOUdzeFY5Ylk2NWZDb1BMNzlhVXRqZHMxdXRPRnZLU0dSRVNPSVhDemc1Z29nb0hESzJpUnVjNExSMk1VakI1MURGWS01eXg2bDJUUG1jSExLZjVlVGNYN1pUWlZQTFJWMW1wY3B2dlMwNXdIU3J4ZkdwMTgxcw?oc=5",
+      "published": "Tue, 15 Dec 2026 15:02:35 GMT",
+      "source": "Indian Masterminds",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 15.4
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -396,5 +439,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-16T06:29:29.013687+00:00"
 }
