@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips - Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFVYk1rOWxOaXZRdnpjZFBnNVJKWkZkQkFaeklIelJtMVZRNEQ0R0pFU2pLRWpNbTFlY1VXa3J4YWlBenZRTklVVUhTaEhSbVZRM3hjM1IzeFlCOU96SkR5QjU0N1hoSWhCU3N3UklYd0ZsVFl1aWc2TURWblJDZTRzZkpIZ2Q4WlFoME9UdjEzbUYt?oc=5",
+      "published": "Thu, 17 Dec 2026 04:51:58 GMT",
+      "source": "Analytics India Magazine",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 13.5
+    },
+    {
+      "title": "India's High-Speed Rail Future:Building a Standardised Path for Expansion - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlB3SlFZM09Vekg0T1BRSzJCbUxrNVNGRm9ZSHFINDVMVTZNYWJRWVUxaTJ3MGZXVFNQaEFvRzZlR3hhdEloSG5Kb1Z4WUU1WWRnaWJkNzJJWTBpUy1pQzJkaVVJYk9OT2owX2gzdWEwdkNfZm1JY3lzNHM3MUIxVWFiZVJjd2M?oc=5",
+      "published": "Thu, 17 Dec 2026 17:26:41 GMT",
+      "source": "Press Information Bureau",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 0.9
+    },
+    {
+      "title": "Zydus clears key FDA hurdle for Saroglitazar as Moraiya facility gets EIR - ETPharma",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNGZrM1MzUzEwN1d0akxmektmTHdvMG5UQ2ZUak5CMU9pVDFpaFgzTGpmb3pHNzVmNkhYYnZid1pBYUNQTTNrb21uWHVQNnlDOFdieUFwZUZuUnNveW9DeHZ0Y204cC1mODczdk4wbnpvSm95UUljNG9KT0FYT01nMk5mWlhhcGs1dzJSaHhOUjZ3NDJWdWdleWJKWmRWUktRX2RqZ2U1aTVNdmVIM0ZiNWJldVpzcS1ENTBxc3d2amRWVHI5YXQ3SGJSTFJSU2ItaWNJN0dqamFWWXM3VG5Qa01n0gHnAUFVX3lxTE00a2tUQTFuc2xHbkVZMmlXSHBreVpkd1VzODFGdHltVW41Y3NQTGdIRGRfNW8weWNUYzFEaFktdHB3Y1M4S05CVzAtYklnckpOczZ2bUdiUTB0QjhHYjlIZUNOemJyNlBvVm5EWWJGRVYzcExwOVNnclRvNG9TNzVhcGRUblhWZElKb3JSeFVVTmQtd0toeHp4NzY0N29zS1BoUkxuSXVwUmFOdURFSnlHNnhBU1FtMDZRVVhORHVNSHhHN3U3U0RDcVo5ZjYyWGNTV2kwcFBsWWRZekdCcDNZVVRLckY0OA?oc=5",
+      "published": "Thu, 17 Dec 2026 14:21:16 GMT",
+      "source": "ETPharma",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 4.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -395,5 +438,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-17T18:21:20.225707+00:00"
 }
