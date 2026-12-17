@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips - Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFVYk1rOWxOaXZRdnpjZFBnNVJKWkZkQkFaeklIelJtMVZRNEQ0R0pFU2pLRWpNbTFlY1VXa3J4YWlBenZRTklVVUhTaEhSbVZRM3hjM1IzeFlCOU96SkR5QjU0N1hoSWhCU3N3UklYd0ZsVFl1aWc2TURWblJDZTRzZkpIZ2Q4WlFoME9UdjEzbUYt?oc=5",
+      "published": "Thu, 17 Dec 2026 04:51:58 GMT",
+      "source": "Analytics India Magazine",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 8.0
+    },
+    {
+      "title": "GNFC Signs Agreement With GMDC To Explore Coal-To-Chemicals Gasification Project - Sahi",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblFnWF9zczdZdzFjOG5mVHdRcDQ4VmVzVGhDbGxKRm94N25qX2J2NTRxVDI0UHRqOUQ2RUR4bEFTVkplUE93YXZfcHdMQ2I2amFNdmlFdTRaWGlKUTRjV2stWTBtY2JfTTdPVHItYWExWGNLcUdEU2FLZVBMd3p1dm5DTFEzWERQVmtLN3VkanAwWTVacmYwemMySXUtcGlzNEZYSGNTamJIQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 10:15:32 GMT",
+      "source": "Sahi",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 2.6
+    },
+    {
+      "title": "RBI releases draft guidelines on tighter liquidity norms for banks - bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzN1a0dySTZ5SFBoUFBmSUNYSkFtN2hSTWYxcTAwWHNqc1ViNEFIOVJndncwZE9aMkVnXzZ3bFNiUEdjd2E5NGl5TFlDNzZuQkJ1NGdmVFpIM0ljbnNvb3lUa0Zubk1FVHBWMVNYUUZVZGZ2ZmYxc1g4aHV5UExkMDVIYUJ0dWdQaGg5aXktSmxEQmJPN2JLeHh6OTBrMzZpeFpMU1NhNE9BdV9Ja0daYVhYang3cGpsaWRoamFhV2bSAcYBQVVfeXFMTngyeW1KNk82TVVPQTdScEdzTkNEclduUktoSXFwMzI0VzdxVG5faVFxNVZXdHFhV19vVkpnYzY3eTdVUlp3RG9GQVNzb3VrSmFrN3hLbkttSnJmUVZEM1B3a0dJWGJ1OEtuLW5oSlNmRk1KY0ZVMmR0R1JSemtNNHdFbTlYTk9jVTR1c3l5RlMwSkx0WGsyUm1SVGN5Mm1rdGRyYURXNzBnazljSjF1Z1RIa1B6aEVMSmRQZW1ScmR2Q1B1eDBR?oc=5",
+      "published": "Wed, 16 Dec 2026 19:50:30 GMT",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 17.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -388,5 +431,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-17T12:52:29.183154+00:00"
 }
