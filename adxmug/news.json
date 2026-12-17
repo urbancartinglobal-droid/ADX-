@@ -6,10 +6,10 @@
   "articles": [],
   "landed": [
     {
-      "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp - Data Center Dynamics",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV29EcWV5YzRHb3dQNkNDdnBDVEhkLS16N0pwelZKVl9IbzY1YkRvWHlYc3dRVzg1M2h3WVpJZGtWYjVxY25xUTRBTGNWZWJ6MGpzTG1GaTQ1dllaR2ZfV3JwQXZ5OEpjVlZaNHpKeW5DYllxLU04RXRBWGZfOXlrNVhuYW0yanlMTDN2Q2hVaDlqRmNKMW1XZGVZVXFpbjF0TXZCakd4SWJ3ZXVpM1k1ZVFR?oc=5",
-      "published": "Wed, 16 Dec 2026 17:34:46 GMT",
-      "source": "Data Center Dynamics",
+      "title": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips - Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFVYk1rOWxOaXZRdnpjZFBnNVJKWkZkQkFaeklIelJtMVZRNEQ0R0pFU2pLRWpNbTFlY1VXa3J4YWlBenZRTklVVUhTaEhSbVZRM3hjM1IzeFlCOU96SkR5QjU0N1hoSWhCU3N3UklYd0ZsVFl1aWc2TURWblJDZTRzZkpIZ2Q4WlFoME9UdjEzbUYt?oc=5",
+      "published": "Thu, 17 Dec 2026 04:51:58 GMT",
+      "source": "Analytics India Magazine",
       "sector": "Electronics & Semiconductors",
       "triggers": [
         "MATERIAL CHANGE"
@@ -17,27 +17,13 @@
       "label": "GIGA+",
       "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 6.4
+      "freshness_hours": 0.8
     },
     {
-      "title": "GMDC signs MoU with GNFC to explore coal-to-chemicals value chain - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWNwZHhWc0Q2Q09wWWhfbjVqQ0NuNzVNSjVEVE9QVWZuVEQweVBHZnpmTTJUN1RmT2pWemg0Yk9tdVFZaUFlaWlSRTh5dkQxX2NuajYxNnJab1dNVWlUTGV6TjJLTUZBdTREUVQ0d1FxNVBnbmtMRjJJaTIzQTYwa2hlNTJuWmk1QnRwREhpZEdTV1M2LTFRRGZqUzVpSWJrUVI0Q2pWaWd5SDY1X0NMX05TaURscjF3M1Vr?oc=5",
-      "published": "Wed, 16 Dec 2026 11:10:22 GMT",
-      "source": "scanx.trade",
-      "sector": "Chemicals & Materials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 12.8
-    },
-    {
-      "title": "Corporate bond issuances may surpass Rs 20,000 crore as liquidity tightens, bank borrowing costs rise - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcDBfY2JUaTdkaV9NN2d4N0pSdkVadndoYWhoUDg4MXQzbkpNc1FHTk1kZW5MbU5mbkNxdG1aVXFxRV9tNHd0T2pqeUhuR0xraG9BYXN5Q3VmcDhlTHdBdmRXN3Y2eE42LTBDcWhNWW5ubWVCWHhWdzhfMC1ZdU5DbjZqMWM2ai03NWUtYmNEeDVhWEpmUy1BZkJ4WDJQcWg1TUpHanJnM3MyQnFZVG9TN3ZrQnpRcjNCZV9pS3FwMnU5N0pseHlPYzJ1MkZQdm1rMGJpcFNSWWJSSzlnZU1rZl9DMnRCQzBNOHN4XzdmUjc5TUlkVXfSAfsBQVVfeXFMTm1hUGxhaUVJd1JHLTlTX0hYY0ZJZU5JWnZQeXZsWG1YQWRvWTcyM0NzRTE2UXJDak1ndFQ3eV80cXloNGNsS3NzMmJESVJNd0t6UXUtR2dCS3piRVN5aFNicHdTN0xUb011Qk9CcXA2cDFNWWNBdjI0LXdaZ1ctSXJpblhPam4yc2xFNGJYNm9iWTVJQkxNN20zQzNLMHRXQ2JTNmJkdTYyaVJ3VnlxQnJNVjlwRk4xdTRBczdPRGlQelZVM0d0NmIxZ2hpQko5eWNVcW5odzJHLVp1aVVlcGNSZWxRYW1IVl9adktwZy1pZjFwY29EX29MeUk?oc=5",
-      "published": "Wed, 16 Dec 2026 09:19:40 GMT",
-      "source": "Moneycontrol.com",
+      "title": "RBI releases draft guidelines on tighter liquidity norms for banks - bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzN1a0dySTZ5SFBoUFBmSUNYSkFtN2hSTWYxcTAwWHNqc1ViNEFIOVJndncwZE9aMkVnXzZ3bFNiUEdjd2E5NGl5TFlDNzZuQkJ1NGdmVFpIM0ljbnNvb3lUa0Zubk1FVHBWMVNYUUZVZGZ2ZmYxc1g4aHV5UExkMDVIYUJ0dWdQaGg5aXktSmxEQmJPN2JLeHh6OTBrMzZpeFpMU1NhNE9BdV9Ja0daYVhYang3cGpsaWRoamFhV2bSAcYBQVVfeXFMTngyeW1KNk82TVVPQTdScEdzTkNEclduUktoSXFwMzI0VzdxVG5faVFxNVZXdHFhV19vVkpnYzY3eTdVUlp3RG9GQVNzb3VrSmFrN3hLbkttSnJmUVZEM1B3a0dJWGJ1OEtuLW5oSlNmRk1KY0ZVMmR0R1JSemtNNHdFbTlYTk9jVTR1c3l5RlMwSkx0WGsyUm1SVGN5Mm1rdGRyYURXNzBnazljSjF1Z1RIa1B6aEVMSmRQZW1ScmR2Q1B1eDBR?oc=5",
+      "published": "Wed, 16 Dec 2026 19:50:30 GMT",
+      "source": "bfsi.economictimes.indiatimes.com",
       "sector": "Banking & Financials",
       "triggers": [
         "MATERIAL CHANGE"
@@ -45,7 +31,21 @@
       "label": "MACRO",
       "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 14.6
+      "freshness_hours": 9.9
+    },
+    {
+      "title": "India-EU trade deal: Chemicals to Seafood - Which sectors and stocks will gain from the FTA tariff cuts? - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSUxZaGhoWjJPN0VhazlXMFhyZmphNWZuOWQzVDUyZThSd2JBazRBRmJUZGN4NUFCYjlJOTM2MGplVnExdC1zWkJ5NS15TmFFVFlQNVoyR08wdjR0ZGwxaFJoa0F5VXlsUTBBdGc3ZHR6Y0t5c2xiOHU2dEdXczRmSl9ZNUpfU0tOVzRqZFRfRWR4eEU5cVdVb1FyazItSlc5OTdud1hkcHhNYnZDVUg2clowVy03UE5GdEpuZndHWU4wbldfLXlVM2pPLWdieW5wUVVKdExiOVNndGdOZVd4d25QQTRWdU9CVV9veEp4elhySXRydEJSZndNRlMweXc2bXppZUhVdDVHVW8?oc=5",
+      "published": "Thu, 17 Dec 2026 05:09:18 GMT",
+      "source": "Dailyhunt",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 0.5
     }
   ],
   "opportunities": [
@@ -428,5 +428,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-16T23:58:12.882195+00:00"
+  "landed_updated_utc": "2026-12-17T05:41:30.046339+00:00"
 }
