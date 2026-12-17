@@ -1,53 +1,10 @@
 {
-  "updated_utc": "2026-12-17T13:08:23.378168+00:00",
+  "updated_utc": "2026-12-17T22:07:04.571112+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips - Analytics India Magazine",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFVYk1rOWxOaXZRdnpjZFBnNVJKWkZkQkFaeklIelJtMVZRNEQ0R0pFU2pLRWpNbTFlY1VXa3J4YWlBenZRTklVVUhTaEhSbVZRM3hjM1IzeFlCOU96SkR5QjU0N1hoSWhCU3N3UklYd0ZsVFl1aWc2TURWblJDZTRzZkpIZ2Q4WlFoME9UdjEzbUYt?oc=5",
-      "published": "Thu, 17 Dec 2026 04:51:58 GMT",
-      "source": "Analytics India Magazine",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 13.5
-    },
-    {
-      "title": "India's High-Speed Rail Future:Building a Standardised Path for Expansion - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlB3SlFZM09Vekg0T1BRSzJCbUxrNVNGRm9ZSHFINDVMVTZNYWJRWVUxaTJ3MGZXVFNQaEFvRzZlR3hhdEloSG5Kb1Z4WUU1WWRnaWJkNzJJWTBpUy1pQzJkaVVJYk9OT2owX2gzdWEwdkNfZm1JY3lzNHM3MUIxVWFiZVJjd2M?oc=5",
-      "published": "Thu, 17 Dec 2026 17:26:41 GMT",
-      "source": "Press Information Bureau",
-      "sector": "Chemicals & Materials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 0.9
-    },
-    {
-      "title": "Zydus clears key FDA hurdle for Saroglitazar as Moraiya facility gets EIR - ETPharma",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNGZrM1MzUzEwN1d0akxmektmTHdvMG5UQ2ZUak5CMU9pVDFpaFgzTGpmb3pHNzVmNkhYYnZid1pBYUNQTTNrb21uWHVQNnlDOFdieUFwZUZuUnNveW9DeHZ0Y204cC1mODczdk4wbnpvSm95UUljNG9KT0FYT01nMk5mWlhhcGs1dzJSaHhOUjZ3NDJWdWdleWJKWmRWUktRX2RqZ2U1aTVNdmVIM0ZiNWJldVpzcS1ENTBxc3d2amRWVHI5YXQ3SGJSTFJSU2ItaWNJN0dqamFWWXM3VG5Qa01n0gHnAUFVX3lxTE00a2tUQTFuc2xHbkVZMmlXSHBreVpkd1VzODFGdHltVW41Y3NQTGdIRGRfNW8weWNUYzFEaFktdHB3Y1M4S05CVzAtYklnckpOczZ2bUdiUTB0QjhHYjlIZUNOemJyNlBvVm5EWWJGRVYzcExwOVNnclRvNG9TNzVhcGRUblhWZElKb3JSeFVVTmQtd0toeHp4NzY0N29zS1BoUkxuSXVwUmFOdURFSnlHNnhBU1FtMDZRVVhORHVNSHhHN3U3U0RDcVo5ZjYyWGNTV2kwcFBsWWRZekdCcDNZVVRLckY0OA?oc=5",
-      "published": "Thu, 17 Dec 2026 14:21:16 GMT",
-      "source": "ETPharma",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 4.0
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -198,19 +155,20 @@
     },
     {
       "industry": "Power & Grid",
-      "score": 48,
+      "score": 49,
       "article_count": 3,
-      "trigger_count": 3,
+      "trigger_count": 4,
       "triggers": [
         "CAPEX",
         "PRICING"
       ],
       "evidence": [
         {
-          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
-          "source": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide - Fidelity Investments",
+          "source": "Fidelity Investments",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMklXUkh1elFUZVVibGwtdGttVk9kODN6M1RRS2pWaXB1QzAxOTJ6bVFqbE5nMWJubUpkM2ZZWTdXRXNaN0cyaFdYdG5PUmZVU05qdV9lTnN4dFZoNFI5RUNLV2pnRlBVdEo0ZEZHOTFWblhndUY1eVdnZGxWZTJ2aHN3WUZlOS1oZHc?oc=5",
           "triggers": [
+            "CAPEX",
             "PRICING"
           ],
           "companies": []
@@ -363,36 +321,6 @@
       "fresh_count": 0
     },
     {
-      "industry": "Electronics & Semiconductors",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
-      "triggers": [
-        "CAPEX"
-      ],
-      "evidence": [
-        {
-          "title": "Five approved semiconductor units across India and projects in pipeline - The Economic Times",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYXZIYXNPSWFJVmxlamgxT2ZWamxCRGRwdjNid2RVYUtTNHl6WGRWOXNIaktSN3RtUFdYQWRyOGhyRXFwMWhsSTJaVGx6U1N6cm9ORFltSmpJY25SZWdseVpHckx2U3ZCMFdsM3NvbmpNTTd6SEh1b2RhSEJZb0hqV3RvS19IeU9HVjRlcU4wUlZmZzlLX2UxOU5yaXRGWFdsM3BxNHU2S1d5UkpkNE1iYlVpQmlyN1VKbW55c05sQUQzb0gwZXFkdy0wcmpoaERjamVDWmFUd0PSAd4BQVVfeXFMTXJMenZrNWt6T3dfbkp4WlJ0d2lRSEtIaHpOZW1MbE1vb0xfbDNXWmNPcm9NT0NWRHBWc0tjd2pZVGJLVmU1bXZVVkJ3X1lMTHZEbFF5U3M3RW5fM3JNcWE5ZXJORFI0S3lxZ21oa3JlT3g4bWx1ZDZ4eks0MENMZGs0WDFtN3dnX29ac0cxZ3ZOWDJvSFJUWWVObVIyeUxyOERQazBqMUhoQVdHMjhMM1JXZ0otSVBhVEdUNnhjWjZNQnRfRVBXdlBhaUprejEzcDlMVkRRdk9PSzhaNHNR?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
-      "source_count": 1,
-      "story_clusters": 1,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Pharma & Healthcare",
       "score": 18,
       "article_count": 1,
@@ -437,7 +365,22 @@
       "companies": [],
       "connections": [],
       "fresh_count": 0
+    },
+    {
+      "industry": "Electronics & Semiconductors",
+      "score": 0,
+      "article_count": 0,
+      "trigger_count": 0,
+      "triggers": [],
+      "evidence": [],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
+      "source_count": 0,
+      "story_clusters": 0,
+      "companies": [],
+      "connections": [],
+      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-17T18:21:20.225707+00:00"
+  ]
 }
