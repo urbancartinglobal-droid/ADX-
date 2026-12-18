@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Union Minister for electronics and IT Ashwini Vaishnaw has launched the first pillar of Semicon 2.0 at The Lalit hotel in New Delhi, prioritising chip design with the aim of positioning India among the world's top five semiconductor design players by 2037. In a vi - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSmc4QXJibnVkckdOZXc0cTI2NXdJTXlMVFVsQ0pTS2RKLVNyal8yQ1FWLWlIM1FfWXJvSEd2SU9ad3JjUlhwZ3VJYTBxRnpWR2RfVG1B?oc=5",
+      "published": "Fri, 18 Dec 2026 15:02:08 GMT",
+      "source": "Instagram",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 1.2
+    },
+    {
+      "title": "RBI announces Rs 1 lakh crore 28-day VRR auction as liquidity deficit hits highest since March 2025 - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPT2xvN1M4UnRVQVRiVE5Ud3JaRzlVd1hzLS1wYTJaQS1MbVhIMFB6clFFMmxnVVBOVGU0bU9qejhIY3ViYzVNOS1vdFdNNnBEWG44Mk9YQ2x4WXBqc25ObjdfUU9XcW1JVDhzT1lFNjZsTmV2eUNyd0hkTGx1eHFVcVRsNkthOFFfU0xVX3pqNjVYeGk4SkVEcWtMREg5NEhqQWgtb2VMV21RS19xdzJOZS0wQmdpUjMwZmdDaVpfY2FoeDVSY1NySXdTWFc3RHJGRWI3NjZpQlp5SzgtcnFCa0hHaGpKRzY2YWZvNWV0MXhSR19l0gH6AUFVX3lxTE9RaDhEcGc4T2U2eXExc3VzbjNzZzFUNGdVWlJHM0hMMmFXcVVtX3J4RGdjOUVzaVJpdGJuM3JDem9SQzlyY01CSVFOSW9samE3OFBEcEtJWVhlS004VlY0SnktMzVMSkcwNUZuYlc2d0lnaXpCbFJzVlhyMzRheVgzY3NTRUVvYkFXWjhEamRSOW9KUmFiNFA1c1ltOTJsb2pNSDhXME50OVBvbFl5OEJDSEtibEpoalIwUTZ4WVVac2NzRFI1WFdMSjNkUGxWMDJfZXpFLTFsYVpzaFNNUmVub0RzNnhWcVBocE1Xc3BiYmlCUHphZlFhZVE?oc=5",
+      "published": "Fri, 18 Dec 2026 14:37:28 GMT",
+      "source": "Moneycontrol.com",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 1.6
+    },
+    {
+      "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance Of Plozasiran Supplemental New Drug Application With Priority Review - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXYzNHQ4SmZSYmtiWXNEcjhMX1hWUVlvNDZpZ3FYUXBjYkJQcnU3QXlyMk5zUTFmd29yVzZjcDVvNkRLalZTNXM1RFRiVGctcV9HRmFpU0g4U2tySUhCcDNUMUpEaW5DWFdQOVJmY0hxVzd6M3VWNnh1Tl9mME5aa25NenVkOFljNjNoTkhfaGVvdUgza2NuY0VJQUFLOHpETW4yc05ybjdzbXJVRHo0NTlnY1hBcWZHNDdRTF9EdmJtTEozclNnQksybGUxQlV1UERHNE9XczJkcVhVSGgyTkxGNHNxeFU?oc=5",
+      "published": "Fri, 18 Dec 2026 13:21:18 GMT",
+      "source": "marketscreener.com",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 2.8
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -387,5 +430,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-18T16:11:28.187256+00:00"
 }
