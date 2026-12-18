@@ -1,59 +1,16 @@
 {
-  "updated_utc": "2026-12-18T12:48:38.054919+00:00",
+  "updated_utc": "2026-12-18T22:00:18.624718+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "‘Local production of several India designed chips in to start by 2028’ - MillenniumPost",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMG1hZUpxWFBTUEZWVUFlZlZ3SUV0QnZiY3Y0U3k3eExWcXl6ektyVndqU2VjWmNaNXF4SzhqU05pNHp6ZEFUTkVZcnFickVTZGRQWE00a0FWakVGc3hIX1pQQlE0eGZzcnRKTkdJYmlTWGk3RUpDcGxXWmVjbmVxNXBCd0JBeTVwSEpSMjZqTFM4LVZuT241dnFDTGF5UDBUN0lPdm9ibndmelBmU04yM0Q0eWHSAboBQVVfeXFMT1BxUURMS1VfSENuTVZhZkdtYTE3UjR4SkNpVFNZNGpkeVltRm9YRGRWTFByMWFDbWR4cE85T2drRDBPeGZpa2dWTU81TGloQkM2MkxnVzE4NkFnX1dPNGpXVm0wdWR0b0R5ZG1tUjRhUTdkcU9hUDg3OU9LYnR6TzJCMUJqWTR5NF9MRHR5aDB5cnhtRDZ6T1Q0MzBpblJoZU1DYk5DUEhtVXdULXVycTNKT2x2dUREcm1B?oc=5",
-      "published": "Fri, 18 Dec 2026 17:25:42 GMT",
-      "source": "MillenniumPost",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 3.7
-    },
-    {
-      "title": "RBI to conduct Rs 1 lakh crore 28-day VRR auction amid record liquidity deficit - FlipItMoney",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzM2WG9BdVE1ODFFT3BkQzk4aFpneWFFNmVMTnZPVzc5N0FJOHJxdm9iU2F3N2FNRXI3T2haNXU0dU9pLTNOUm9ib0MxMUxReEl6RTVnYzV4T1d6dDJzeU5SWmIyQl9McllVdjRYdEpvdEV5UVl5QjNIZTZNajJnUGtBYmZfaGFFbHk5MmFoTmkyNW1McTN2aUlOLTBQbHgzajdFYnRCMnNmQQ?oc=5",
-      "published": "Fri, 18 Dec 2026 15:41:01 GMT",
-      "source": "FlipItMoney",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 5.4
-    },
-    {
-      "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance Of Plozasiran Supplemental New Drug Application With Priority Review - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXYzNHQ4SmZSYmtiWXNEcjhMX1hWUVlvNDZpZ3FYUXBjYkJQcnU3QXlyMk5zUTFmd29yVzZjcDVvNkRLalZTNXM1RFRiVGctcV9HRmFpU0g4U2tySUhCcDNUMUpEaW5DWFdQOVJmY0hxVzd6M3VWNnh1Tl9mME5aa25NenVkOFljNjNoTkhfaGVvdUgza2NuY0VJQUFLOHpETW4yc05ybjdzbXJVRHo0NTlnY1hBcWZHNDdRTF9EdmJtTEozclNnQksybGUxQlV1UERHNE9XczJkcVhVSGgyTkxGNHNxeFU?oc=5",
-      "published": "Fri, 18 Dec 2026 13:21:18 GMT",
-      "source": "marketscreener.com",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 7.7
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
-      "score": 71,
-      "article_count": 5,
-      "trigger_count": 7,
+      "score": 73,
+      "article_count": 6,
+      "trigger_count": 9,
       "triggers": [
         "POLICY",
         "PRICING"
@@ -70,6 +27,16 @@
             "axis bank",
             "bank of baroda"
           ]
+        },
+        {
+          "title": "RBI sees liquidity surplus peaking in September before normal absorption - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS054LW1PeFZuSERSaVdIeHBMSjBhWHdyV2tFWkk4akEzLUcxdno3VlhFVW9ILUZheElNMXhQVnRNblFpTVVFQndlN0VuWW84emgwbV9iMlRzUkxfWkY5SUhaUm5IejBnRGxETFR6REIxV01FTkJvYlZSa2lydm1fanZHNUp1cDZXQm14Z1phb0I5b2JFTGgzejdmUzNBYVJNOXBOWHd4SFJlV0p3T00wa2NKbW1zajdUYlhOTlpXeW9YMjV2c1F0T2VUdGMwNkFOLW8tU0N30gHbAUFVX3lxTFBmZ3dfekcxWXNrbWU2emRqNzIydUlZYnF6YUFCUktPRHotdVBwMFVneU55alJCRXZQcFNPS3ZZbWY5T2NXUl9wZXIyTDVlY3VGb3Jsb0RSNV9ieFFVUWZ0MFIzeTAtQVN5d193VnJTWFpadHBrWmNIOVpQNVBuSnk3VVk2Vm9hYVpMNW1jUXpnc3U4OHhWUXh4dDA4dW10ZU9ZVUlONkU5eEo2YW9ZdjVkM1RBMXZ3cFZiYzRMREUtZXhwbmw3X1ZNVXJWUGpZQ3RPVWJNdTRwZElCYw?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
         },
         {
           "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
@@ -98,23 +65,13 @@
             "PRICING"
           ],
           "companies": []
-        },
-        {
-          "title": "India's liquidity surplus hides deeper funding stress in banking system - Business Standard",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGRVeXdLM0ZpNVBucWRJLXJKbldsZkxKV2xnQUI3NzNCMVIyQjU1cWZicnl0YTUzT0ZCUGpxeXVVWEJBZ3NBQUEzT2lTckNPbHctc3lzSVF3dkhQMXd5NW5UQWJrZTN6Q0NDRzNlRFlSYnVHUmRPYXFaZzJsYU9hZkpTcEpCZHd1Skk0NkcyR2tUdm15Q1NDbHZfcVhIZjJYcW9qSVZqZUdVeFk1VWlOcHRvWE1sMEgzSGZnaVVmc3FET19YczN3dE9NNjBOTnc5QmZhN0RkdTNhQdIB3wFBVV95cUxQandXSVlWelFaT0I0em1VbTlFamNZVXBuYlpxVzlIeFRiNkJPQmRIMjNwU0p5T0ZDeXVCWDl0ZHB6OG8zSUZrM2dvcGpYakFmMnd1Q2llaUgxdXA4bmtaUGo2UzBmZ0UwWGhqTUtXY25ha0R0X3kxVG0wV0hOV3RhYkk1Ync1V0hvZ3pWM1BhdUFucExnc1FaTVo2SndOZ0ZPTk5JX3puMExCOXM4Z1hPVnFCaUR1ZjlaQXNUVjZHQ0p4Vlk0WFFOYVduOGkwY0xTSVFWVWkxb1QzVV9tdVdn?oc=5",
-          "triggers": [
-            "POLICY",
-            "PRICING"
-          ],
-          "companies": []
         }
       ],
       "confidence": "high",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING; 5 distinct story clusters; 4 independent sources.",
+      "reason": "Cross-signal POLICY, PRICING; 6 distinct story clusters; 4 independent sources.",
       "source_count": 4,
-      "story_clusters": 5,
+      "story_clusters": 6,
       "companies": [
         "axis bank",
         "bank of baroda"
@@ -430,6 +387,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-18T21:05:44.846904+00:00"
+  ]
 }
