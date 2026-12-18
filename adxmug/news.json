@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "CM Devendra Fadnavis Approved Mumbai Metro Line 8 & Virar-Alibag Multipurpose Transport Project - Metro Rail News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIZml3NXh3VTNTbThySHVSaE1lUGZseGExZWRHQWd1dEszeUVIeUdQdU9mcWpWeXhIbDRLSURTSjFpTC1hbkprSzBFYTJjRUFEWm5Pa282Z2JqaEd0VkQtaUlGRk5ONkstRUZfYkpLcHZxVG1NRGtPRVlB?oc=5",
+      "published": "Fri, 18 Dec 2026 07:41:10 GMT",
+      "source": "Metro Rail News",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 1.8
+    },
+    {
+      "title": "Micron deepens US chipmaking push with $25 billion New York investment - ET Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcnBJakxSUWxnY2NzT044VWMtQWpZTEJTUXNwT2FtOUVrdzlpZVdSdUo2VGFydjFjamlXRko3UDdUY1dOWGNVYVpiQ1hJbHZHR2Z3UVBJRjMzbkJHV29nVV84d25Ga2hRZzE0RDRBcDVhRjg2cDlZOTlUZEplWVl1U3JNUG1NSi1KWkpQMUxwaEtIWkhIcWN1clRGMFh6Y21QbEFfZTJ6X0I3M2FxUmJtajFZcFVVd0VVS0FEUEhyVHJkY0pxMERUUGdGSnM3TjFmblJhWkdQaXBfS2_SAeABQVVfeXFMT3RkQUtJZ3NLTDU5MzB1VDNDVGZia1Rka0RpRnNibkY5Mlg4SEIyZ3BhZURKcjdnQkdJY0ZvTXRINlhwVTc1ejBjUlhQZVBfOW9UaEJpV3RWYmRBLVpDaTZvanRrR2pmSEVMOC1IWkZhRlRqLTl6LUFsbnVCSzdPcVhlS0FhS21pSlk3bW15emVaUkt2T2NaUFdPWE1CSnp0ZWlRYms5RlRodGZ6R0NadDRhLXBnNE40WTRaY2JibXhLRHltR3dIbHRrRjVhOFk5MHZGdEVXTV9FUTNiZ1A1TTc?oc=5",
+      "published": "Fri, 18 Dec 2026 07:41:15 GMT",
+      "source": "ET Manufacturing",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 1.8
+    },
+    {
+      "title": "GNFC Signs MoU With GMDC To Explore Coal-to-Chemicals Value Chain - Sahi",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUFfMEpwZDhsRC03TmJEb1o1bUlWUm80aGMwa1FYLWtqakVoczliVmFMcDR3STZrS1J5aVpqaE5oWVJIZUNQWXdqbmlMS1EzRV8xc3FEenZjVkk5b2VWRDN0dzI0dkhOeVQ0YVp2V0ZHVXRVX2NTSkNwcFFZemlPSjY0NjFWdVdrUG93cGRHZ1JhQmNIOXc?oc=5",
+      "published": "Fri, 18 Dec 2026 00:39:53 GMT",
+      "source": "Sahi",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 8.8
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -387,5 +430,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-18T09:26:46.265745+00:00"
 }
