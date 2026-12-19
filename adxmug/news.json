@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI to conduct Rs 1 lakh crore 28-day VRR auction amid record liquidity deficit - FlipItMoney",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzM2WG9BdVE1ODFFT3BkQzk4aFpneWFFNmVMTnZPVzc5N0FJOHJxdm9iU2F3N2FNRXI3T2haNXU0dU9pLTNOUm9ib0MxMUxReEl6RTVnYzV4T1d6dDJzeU5SWmIyQl9McllVdjRYdEpvdEV5UVl5QjNIZTZNajJnUGtBYmZfaGFFbHk5MmFoTmkyNW1McTN2aUlOLTBQbHgzajdFYnRCMnNmQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 15:41:01 GMT",
+      "source": "FlipItMoney",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 8.8
+    },
+    {
+      "title": "Union Minister for electronics and IT Ashwini Vaishnaw has launched the first pillar of Semicon 2.0 at The Lalit hotel in New Delhi, prioritising chip design with the aim of positioning India among the world's top five semiconductor design players by 2037. In a vi - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSmc4QXJibnVkckdOZXc0cTI2NXdJTXlMVFVsQ0pTS2RKLVNyal8yQ1FWLWlIM1FfWXJvSEd2SU9ad3JjUlhwZ3VJYTBxRnpWR2RfVG1B?oc=5",
+      "published": "Fri, 18 Dec 2026 15:02:08 GMT",
+      "source": "Instagram",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 9.4
+    },
+    {
+      "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance Of Plozasiran Supplemental New Drug Application With Priority Review - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXYzNHQ4SmZSYmtiWXNEcjhMX1hWUVlvNDZpZ3FYUXBjYkJQcnU3QXlyMk5zUTFmd29yVzZjcDVvNkRLalZTNXM1RFRiVGctcV9HRmFpU0g4U2tySUhCcDNUMUpEaW5DWFdQOVJmY0hxVzd6M3VWNnh1Tl9mME5aa25NenVkOFljNjNoTkhfaGVvdUgza2NuY0VJQUFLOHpETW4yc05ybjdzbXJVRHo0NTlnY1hBcWZHNDdRTF9EdmJtTEozclNnQksybGUxQlV1UERHNE9XczJkcVhVSGgyTkxGNHNxeFU?oc=5",
+      "published": "Fri, 18 Dec 2026 13:21:18 GMT",
+      "source": "marketscreener.com",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 11.1
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -387,5 +430,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-19T00:26:47.663060+00:00"
 }
