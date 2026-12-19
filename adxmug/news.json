@@ -1,53 +1,10 @@
 {
-  "updated_utc": "2026-12-19T05:15:03.679653+00:00",
+  "updated_utc": "2026-12-19T12:11:49.355051+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Local production of several chips designed in India to start by 2028: Vaishnaw - ET Manufacturing",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYi1jaHBRblpZWUpzTmFaQmdSWTR4WExXQXU5V3U2RzRDN09tMHVzaXFnS0o1d1BsMTVIeWdMUUs4dHA0bHNSMEw5Sng5aHZjX21mWmlDaTBoeEMtUWltb0VYQUhMNkRqdklPblVyOF9XOVREWVBHREdCeVZha0ZLYXROT1k0OG1CNVA4a083cTdIQ2RmU0k1S2EyR016aTVONzQycEJJT2hzOEhKSFpKQzVrOGxZaUFXeDRVczRkMkp4MGJXWTBMcndzSTN4bmtHS3I2RVlvQ3ptZE1DZm0ta1UwZXc2QdIB6wFBVV95cUxOdDFfbEd2NDlRSWxCeGRrQk1ma09ZYjM1V010Y1lEV2ZHLTZTS3pmM1NkR0dRWUNtTUMybDZOTmZqTFJ2NmtIYmM3OUR3REV0RVQ4SEtoNkFSM2NoVklyTVZxamxEY1FzZUtmZWUtcnVFcjdJbnNwUWJxd2xLVV9vSVFGSFhDZjJENmZMLXRpX2J0WVNhREN6c1JHcWZuTjhSMG42YU9uQjRvSi1zNDdkTldzb0h0ME1KeGp0cUVWZTRfY18zVkZxUzRHSWxDeHpyajM1QkJTampRSXh1bk5JS2tlZ2xmdTByVGVN?oc=5",
-      "published": "Sat, 19 Dec 2026 11:26:49 GMT",
-      "source": "ET Manufacturing",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 0.6
-    },
-    {
-      "title": "RBI Raises Repo Rate to 6% in December 2026 MPC Meeting - TaxGuru",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3lXZTZuek1NN1BMZzJ2SmNpTXpSbWotWXU5MEx0MnlKQkNReVZCdzVHN2w1a3NrV3VhYkI3ZXZUQ013QlVJejA4anphd0JLTTg4Sk1qSS00YnRZdGtWVkNLb282eERvS1k1VWhVRFB0XzhYTklVck9GM04wWlluY0ZpYnZNdlYwTlByTQ?oc=5",
-      "published": "Sat, 19 Dec 2026 07:26:07 GMT",
-      "source": "TaxGuru",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 4.6
-    },
-    {
-      "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance Of Plozasiran Supplemental New Drug Application With Priority Review - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXYzNHQ4SmZSYmtiWXNEcjhMX1hWUVlvNDZpZ3FYUXBjYkJQcnU3QXlyMk5zUTFmd29yVzZjcDVvNkRLalZTNXM1RFRiVGctcV9HRmFpU0g4U2tySUhCcDNUMUpEaW5DWFdQOVJmY0hxVzd6M3VWNnh1Tl9mME5aa25NenVkOFljNjNoTkhfaGVvdUgza2NuY0VJQUFLOHpETW4yc05ybjdzbXJVRHo0NTlnY1hBcWZHNDdRTF9EdmJtTEozclNnQksybGUxQlV1UERHNE9XczJkcVhVSGgyTkxGNHNxeFU?oc=5",
-      "published": "Fri, 18 Dec 2026 13:21:18 GMT",
-      "source": "marketscreener.com",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 22.7
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -430,6 +387,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-19T12:02:41.831245+00:00"
+  ]
 }
