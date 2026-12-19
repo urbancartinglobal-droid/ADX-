@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "MeitY launches Semicon 2.0 design pillar to boost indigenous chips - DQ",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbjZpLVk1M3ZCZ2lJWWd6d2thLWFsc25mbFFhb0ZOYkVYdm9nZGJhNHVlNWNnamZpbWprM2RpVWlOY1dFTG00SXhXRkZLV09aQ0FQbGEtOFBaVDFjekMxVm41b1QxSDdFblpTMks2R2tzd2ZCdFBydl9oUHFDekRQeXh2b1didWtCbXdON0VMTF9hSElMVGUxbzZTc1UtUWJPSWQ0ZGN30gGmAUFVX3lxTE1uNmktWTUzdkJnaUlZZ3p3a2EtYWxzbmZsUWFvRk5iRVh2b2dkYmE0dWU1Y2dqZmltamszZGlVaU5jV0VMbTRJeFdGRktXT1pDQVBsYS04UFpUMWN6QzFWbjVvVDFIN0VuWlMySzZHa3N3ZkJ0UHJ2X2hQcUN6RFB5eHZvV2J1a0Jtd043RUxMX2FISUxUZTFvNlNzVS1RYk9JZDRkY3c?oc=5",
+      "published": "Sat, 19 Dec 2026 13:41:16 GMT",
+      "source": "DQ",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 6.5
+    },
+    {
+      "title": "RBI Policy Preview: Next Rate Cut Could Be On The Anvil - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3pLZ1JvSE5aVEdmWDdhX2VBOTFsWmlFbGExc1pBTnJuWVVqWGVLUlpjaGVOVlBTMDZpdUNLWVlEZ05tODNObmZYNjBmbVFSRzFkb0xLaVBkZEFHSEdrWXlFNklXLWFZV0RDeVYyLTk5UENOOTN0VjZpT1liMnhSVl9BSElXcEphZGJrQnNLa3FKcHZkNGtRZWlhS2h6M2JCM2hfc0NLNkEtVjZIdkhfdllCX0VsUdIBqwFBVV95cUxNRlc2LW1uT1pRRXVKa0NjcEh3dE9tTFBfTVg2anA5b2E0UnJXV0lfYlRwalppNU1yU3lUVllKNVB0X2NPcmEwblgyYnNUQ1JkckNZN2cwYnFucUlvQjg1RUhrLXFYQlFfV2FLdjBwZENDOFdEN0ZFcDJNVWVnanBEZ2dKQzBzc1AxUkpERWdIenU5VzVaWXB6RHNuTHRKcl9BQmdQSG8zb1N6TnM?oc=5",
+      "published": "Sat, 19 Dec 2026 14:47:18 GMT",
+      "source": "NDTV Profit",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 5.4
+    },
+    {
+      "title": "Zero duty on $14 billion pharma exports to US, 98% of tariff lines duty-free in Canada: Piyush Goyal - ET Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPenh5R0E4RkpBcnlqazFMSTB1UDZvTjNfV1JRRHo2MkV2Q3J6czUyU0s2ZFJqNzkzei1lYjJiaDJvVFNGSkJUbC1GZThCQVVnZGt3anRqUU90YWdXN3pEOE5pRXh4TmpNYVktQVdyNXRUWGFkZVRwUkQ5V1BiM2JoRUlZSzBmTDVUY1BsTl8wRkExcHFqWmRTUzBUbUl2VmFiYWwzbVI0Mzl6bDlMZ3lPWE9WcDhGRnlWRjRjY19OM0xmTzFCeVRQQk13ZVl1X0VvazVYaEZGR2pzZW81c09jRXg4UjFBUHJyaDl1cW4tdjh2b0NLM2tabE5teWRZTTU2NEd1YUhzZ9IBjAJBVV95cUxOS2dBTGFPM01fR0JrREMzSnphUFFKNU5KWG1wMEI0cTlBbzdrU2NFWFYxQm55RVJQbzN1QXlwWW9VTmE1aEdmenF5RXhIdF9MMWMtZTRTTVRSY3hKdTF0MGlNNXA1ZFRxTmV4TThEU1RzWjA1Q1d0N0t3UGNLdTFCUlp4ZzhpYTR1YWx6R2VxZHFGa3E3ZDN5Y25ncW5WNU41YnJuQU53Z2xERFlzdDJaeUFuRE81QzVhNWtsR1FmRUJuUmE4RTVpR1ItbTJ6RUpMVnhlbkV2a1ZXTXFwZC1HSHpHYnZqTW5fY214ZjVLVXFDRVB0bm81cmlVTnBMaG55SUdId1F2djVQS0tw?oc=5",
+      "published": "Sat, 19 Dec 2026 14:38:47 GMT",
+      "source": "ET Manufacturing",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 5.6
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -401,5 +444,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-19T20:13:05.678315+00:00"
 }
