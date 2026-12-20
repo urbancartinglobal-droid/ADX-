@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUVROb0tLRGQyN25WSE1PMEJKM3FzeW5pUXpqM0RNY1hQSmVWckd3cGVRaE1xRy1QT0V2b0E5QmJLYTJXTDlkcm9tcC1xdTFLNzAtbDZaLXY1QXZpNTBKVEFlTlhFVTdTenBuSllfUWloZnZLQ3d0UERJYkFiQ2RaWWNRcVB2TjdBaU9MQVRQM1VDeHBHa1hDSUVsYmN1Nm9OdFhaTGxMNHFPRldSUlpuSTZBN3FqRnNtRkpORXlqcFd6OUlFTGF0V2NjNnpEV3Nta1NETTNaWTJ1Uk54akluRDlIcnfSAeoBQVVfeXFMT2dxTFdnWF92LXZWMjcxVVhIaHc4U1RoMkwzSExhYzgwY21SNmlpUDNmTERXaVZMaEt5VnpMcmFZWXQ4SFVaeVMyVG9WNnBDTWZ1ZmtCN19wdEpQVWFJSWxoaHZreEI1dHl5VmJESVNrYXRSNzJqWEpFNkN4THU1WE9BZHRycFhLOHpvcWMwSVg4bU9KUkE5V1dxa05jeW1XY0VHQU5BMGViZVBpUGROUEc1VE5nSGlmaEN2SW1hR3JMVmJlREZsRkxNa3VoT3N4dkdHcVRvXzdGTVFqTDdYeTBIQndGN1lmVElR?oc=5",
+      "published": "Sun, 20 Dec 2026 15:20:52 GMT",
+      "source": "Livemint",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 0.7
+    },
+    {
+      "title": "MeitY launches chip-design pillar of Semicon 2.0, targets 200 design firms - Decode Civils",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd2Q2b2pnWGtRVmhUdVhPTlQ0RUZGRUNoV19rZ2tPVnlETG9wdWJfc3VRb194cXFuNUNlN3BxdUs0ZjM4aU5rMlJiQ2c3OEZzT21UR2lwZzVkdnlBLWlXaGZhMUlhejBIQ1lBdGlNZEJ0blZkSkV3MEcwWm1FOEtPWUNpM1U0NUU0M0lTYjI3eThhZTZmR0FIQzBNdGtjLS0xdmR0ckE3UWlzOTNjOER3cXIzVHVUOXp3MC01d1lqRk9zaUtVMnU0dWI2dlRZVWVXYjMxQ0JYWEFvQ1RqV29NQ1RnMGJxTzhJMUpLV1FQaVBTZV9TbHRvcnBn?oc=5",
+      "published": "Sun, 20 Dec 2026 01:30:03 GMT",
+      "source": "Decode Civils",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 14.6
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -392,5 +421,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-20T16:05:01.528810+00:00"
 }
