@@ -6,10 +6,10 @@
   "articles": [],
   "landed": [
     {
-      "title": "India Opens Semicon 2.0 Design Pillar And Unveils Ten Chips Designed At Home - The Daily Scrum News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWC1nSTIzNC1qRUZGNEY1T3JoT3FQdDV5R3RHamd3OHQxYWhqQ2ZQY2pleklXN1NoZldZcFpDU1FhYm9QUm1idW1BcTV1MU1IYk5XejJpQnBRN1VERW5JV3hfbE1jODNnb3pOTHdtQmVzYWdmMXpuZ3JRdHkxLUNlZUY5cDBYaENGUWRTTGY0dnlNdVNBa3I5Ql9GaWFCVGRhNUh5bXB1ZDhjc2Foc0lnbA?oc=5",
-      "published": "Sun, 20 Dec 2026 18:04:28 GMT",
-      "source": "The Daily Scrum News",
+      "title": "Wafer Boat Liner Materials Market Demand Advances as Semiconductor Capacity Expands by 2035 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaE56NUR1Yk94YTMwMFdUbUxHbTJHdWdTTWFWSmdOVnRsc2xuVlNRbmlhQ19wWFVzczZDZDVRY3NBQXQtellvRGIwNWdJaTVpZktpVW9BNVhsTVdvbDFRa08yczNWdV9JUlVPMHFqOUMxRFZ1blI1NjRrRXhVLXREQUR1Z3plMmlPdl9CcThYVUZTaE5PblptVzQyQ0lBcVBrcFJkQm1sUnVrUWpDa1pPcDJEUUxQLXlFZW1oQlpn?oc=5",
+      "published": "Mon, 21 Dec 2026 03:11:16 GMT",
+      "source": "IndexBox",
       "sector": "Electronics & Semiconductors",
       "triggers": [
         "MATERIAL CHANGE"
@@ -17,7 +17,7 @@
       "label": "GIGA+",
       "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 5.4
+      "freshness_hours": 2.2
     },
     {
       "title": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage - Livemint",
@@ -31,7 +31,7 @@
       "label": "MACRO",
       "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 8.1
+      "freshness_hours": 14.0
     }
   ],
   "opportunities": [
@@ -426,5 +426,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-20T23:26:52.669540+00:00"
+  "landed_updated_utc": "2026-12-21T05:23:25.402106+00:00"
 }
