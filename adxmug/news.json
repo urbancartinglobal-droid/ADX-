@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Passenger Vehicle Engine Oils Mark AISIN ASK India’s Expansion Beyond Automotive Replacement Components - Prittle Prattle News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGhFcm1KWEg4MEtnTi1JbDV5M19sQ09YUDZaWDJteEVZb3FUSWQzcVdfeGNZRzBQRlRFVmNNYlRYdjVhdVA2UkdzYjRfWkJYMnRZUFdTSUljMHJpQm4xS1pvM1p4Q28xeUMtTWUzbElONnpTUVBnYUg1VXRMMXBSa1pDeE9HS3FNekhlZVB3cUtDU3A4TGtURnFSTzJGWHd6Q2tBNVBrbksxTHVvZWRVTVdZcFZYaXFITWctM1pnUGs?oc=5",
+      "published": "Mon, 21 Dec 2026 12:46:07 GMT",
+      "source": "Prittle Prattle News",
+      "sector": "Auto & Components",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Auto & Components signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Auto & Components operating conditions → company-level research candidate.",
+      "freshness_hours": 2.2
+    },
+    {
+      "title": "Gujarat launches Semiconductor Policy 2.0, targets end-to-end chip manufacturing ecosystem - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObGlZa3ZBTVR0X2dMYlJYM2MzWFNLVVNFalR1WGZkZEJhM1dodHVfNmtsMjJSc3hfVm1oVDl4OUludl93ZE5TTGRNTmFoMGRzc184OHQ3RDJVV01yd0djanNYYUcwSmZ2alUxNFdrSGhaQzB1TFE4aGdPVVhuSWhkQ2dUbXVWVDdMRjlvcjVOZnBUSlRTdXFfaXd5a29lVE1DVUtsNG5MUFp1RU5reXZQUDllb18wbHhZZk12THpRYUxmSm1JbFpuQjFSLVdEMTZ5dXlrNjlraTFiUEtQQmhDaDFxdG5FWXZzQ21TOXU2elh6SzJHUVZqNDJmbjl5bzJFY3VnTUtBSmFfS2FMcFp30gGPAkFVX3lxTE5saVlrdkFNVHRfZ0xiUlgzYzNYU0tVU0VqVHVYZmRkQmEzV2h0dV82a2wyMlJzeF9WbWhUOXg5SW52X3dkTlNMZE1OYWgwZHNzXzg4dDdEMlVXTXJ3R2Nqc1hhRzBKZnZqVTE0V2tIaFpDMHVMUThoZ09VWG5JaGRDZ1RtdVZUN0xGOW9yNU5mcFRKVFN1cV9pd3lrb2VUTUNVS2w0bkxQWnVFTmt5dlBQOWVvXzBseFlmTXZMelFhTGZKbUlsWm5CMVItV0QxNnl1eWs2OWtpMWJQS1BCaENoMXF0bkVZdnNDbVM5dTZ6WHpLMkdRVmo0MmZuOXlvMkVjdWdNS0FKYV9LYUxwWnc?oc=5",
+      "published": "Mon, 21 Dec 2026 10:18:00 GMT",
+      "source": "The Economic Times",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 4.7
+    },
+    {
+      "title": "EU and UK Delay EV Trade Rules to Avoid 10% Tariffs Until 2028 - Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVliSUM3U19MZVZnMFpWLU1wbnhDaFZHeWwtOHZCS1J6QzNjNEtfTkFGcHhjdVZXaDcyWWdMMEtNMTZXT2daYk1DeFJyTVJQYkc4NktSNVJBOEc4NFlFNGRzaHpYajFDY290eWFVNzFjaFZtYndNWXFWNjFnWGtpTzh4ZzJuQ1pWOWUwa3I2NElobW8?oc=5",
+      "published": "Mon, 21 Dec 2026 14:31:06 GMT",
+      "source": "Global Banking & Finance Review",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 0.5
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -384,5 +427,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-21T14:58:08.600826+00:00"
 }
