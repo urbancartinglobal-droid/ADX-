@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Passenger Vehicle Engine Oils Mark AISIN ASK India’s Expansion Beyond Automotive Replacement Components - Prittle Prattle News",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPS3FDTnliUDc5c05TbDFjeGJxZHVwRGhxQnRheERRMVRvWmNlVnJ2a3cycEhzdFZLQVVieF82Qkt4QzJ2eElwbHFRT283YXh4THFmR09IcTBFQ1hjY3M3Y1lWelNZU3lvUldPeVN4Q29CZ19qMEZ3djkyWXpLd094S082M0dBWEFLbUZxbmhPcDZQTFQ0WXRuZm1SeW5Zc1c1MmNOYklXVVlmWkdNUFNaLW8ySGVqVmkzaFQzU3BUeG5RclZkaHZFUHV2MnQ5QVNLVWZIb0Nrd3NlYU5BZlRHMWx5dlYxcXhjY0s2V2Y4QXYzVTZOYU9XbDVHT2gwMy1SOU5oUWpUSHoxZ1Nkbng4NFkyVTFYRVdibUxZNGVlN0JGOGJtX3BIaE12bXItcGp0UTBBU2hkS3hLUFdYSlJIajZwcXdRVTNHQWc5emljVUNydDBnWlBlY1l3eHNXQ2twZWR3?oc=5",
+      "published": "Mon, 21 Dec 2026 20:31:42 GMT",
+      "source": "Prittle Prattle News",
+      "sector": "Auto & Components",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Auto & Components signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Auto & Components operating conditions → company-level research candidate.",
+      "freshness_hours": 7.3
+    },
+    {
+      "title": "4 Indian Railway Stocks to Watch Amid Infrastructure Expansion in 2027 - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmktUE1hbU1GUVk0SEt2TC16by1ORktsZU9pamJVYkpPMDZ3emoyMHVIVXlNaWhSM0hyR1VZdWRRX2tYb1diNUdvd3JQWUdMX3hiWXVzTV80SkMwM05XZS1VZmNES3N0aHdQX2M0b1lqbUpOSlU4ZkdHc0VqbnJ2a3Q3ZXhUakFOLVdxU2FTQ0FPZ3RPOUg0WEc0NEZWUHNWcUtSQzYyUkxlNkdob1pQTFRYVTgwU3N4VGhCa2ROUVpEbUVfYlJSRXVhdTdtVUXSAdYBQVVfeXFMTjRycGVaQk9lN3YwVThNZm9UUVJKU0FzQUJKdDhXZlppbGs0VDRZN2I1X2JMZ1E5bFcxbWlUckluVTY4dnE1SUNNb2Q2LW9CR3BQc2N0Q2FaOTVCMVNaTkNFSS1mdHU1ZURxdVhtSThxaklBZnd2X1dNOGtKbzQ0YzdzSFNPV0p6WWZRTDdvb1lVVENLeWxiSVYtSnpreklnWHRxa1VZUi1sUnNfVmlYQ0QzQ21iQmh6OTkxZHBFNFhJNG55dlo0ZkhwX2ptUE5sNUQxcG9yQQ?oc=5",
+      "published": "Mon, 21 Dec 2026 23:55:00 GMT",
+      "source": "The Financial Express",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 3.9
+    },
+    {
+      "title": "EU and UK Delay EV Trade Rules for Two Years to Avoid 10% Tariffs - Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVliSUM3U19MZVZnMFpWLU1wbnhDaFZHeWwtOHZCS1J6QzNjNEtfTkFGcHhjdVZXaDcyWWdMMEtNMTZXT2daYk1DeFJyTVJQYkc4NktSNVJBOEc4NFlFNGRzaHpYajFDY290eWFVNzFjaFZtYndNWXFWNjFnWGtpTzh4ZzJuQ1pWOWUwa3I2NElobW8?oc=5",
+      "published": "Mon, 21 Dec 2026 17:55:59 GMT",
+      "source": "Global Banking & Finance Review",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 9.9
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -421,5 +464,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-22T03:51:59.759462+00:00"
 }
