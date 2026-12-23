@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Molasses-Based Fermentation Media Market Precision Fermentation Demand Supports Expansion Through 2035 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZHJidmtpenNUbWIyUnlhVHJLTGJBSEhNVjVEVnhoTEpHVVl0RmVuaTBidElaSlFVUTVhTUxhUTZlZUpPakJlVkYwcDJVbjlrSVlvemsxZkVCS0Z4cjlIOUpYVXM1NG5FeDVoTFBPUV96aXZZTG5nNXIwbGJwUHMxUUZndEdOei1DZmFzYWZhRlFVanI3UHJxU29rTHluUkQ4M05uNWF5ZGJwam5halFUbTM5eUpHc0hRU2lBTGZZNDlFR2ZwUTl4VThDU3g?oc=5",
+      "published": "Wed, 23 Dec 2026 06:06:15 GMT",
+      "source": "IndexBox",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 1.1
+    },
+    {
+      "title": "Odisha Clears Rs 13,898 Cr in Aluminium, Semiconductor and Alternative Fuel Projects - Autocar Professional",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWlGQUN5cmVOcUZTMG1KaXctdWJzVVN1LS1BQlM4QVhXYXlzcDRLWERVSzBXeVlCbEFwcGo1anAwdVZEQ204VGI1UU1pS0RZYVp1OTlMTzBRTUlkQkNpTUpjQ0FoVnpWc25nTVVudXN1TVhLSFVfeUQ2WHREampGZjlpbmVudDNmRW1GSS1aZ1RpSFQxbjRDdzdWbnUwb2lJUlhQODZsWUJ3aV9aYjA1MW5jLWQyOWpJaUE5Y9IBxAFBVV95cUxNZDdJQ0VGc0RVTWFQaU1oSl9oSTBiNlBna2tjZXAybk05QUc4RFViWEV1QlBnUFJVRFJFS2otUVlSZnF1UmhocU5lQzBhU2RJREk0Q2dFdkNiWkVGc1Zkdl9FNTVGaDhOb3BoSGZDQXdiRnBQdXlDZ3FEajBwWFlEczFzRjB3aUVhNEVCRElFcW10NUNRV1oyQ0dPWFJ0UG1NQUoyaGpxQVFtdkJIRUdsWTNrUUZYanpZcnJjSVd6MjRXRTNw?oc=5",
+      "published": "Wed, 23 Dec 2026 03:12:36 GMT",
+      "source": "Autocar Professional",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 4.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -394,5 +423,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-23T07:10:00.590830+00:00"
 }
