@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "NFL approves Rs. 10,382 crore Nangal plant expansion to add 12.7 LMT urea capacity - Indian Chemical News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnVLMnhkNlQxNkl2YmRvQmlRajV3T0I1MnFSclg2SnFybmpiOUE3MDZzd1d5SEVkZ29wRVhwakNxRS1nb0c0OXRBYl9uN3dtTE9Lbi1XdkFyb1YwQmhEenZrRkMzQXJnVG5MZ2twT3RwcTd3TGoxajVCLV9hUlBIdjZIOEtMZlZLaXYtakpTVlNYZVhQQW9RYkZrU09yVFhqMVdKNGZBTEdaMDNMSnpyQnBXUzllVnBRWUtod2VVQVRuWUJ1S1NPTDhWZ9IB0gFBVV95cUxNOVNOc1JnUVlWdDlvWWtxQmNCOEpTZm1qUmt5bktxdlk2VVRxZUR0MzdBVVZIM0xHU3FaZVpGYjdBNWhGLTJCckFVN2M3QlpHcmROUlNqd09Sb3pRSUZaLWpITDBDMGZ1bEtjQXFmUEVUWVYxT3lJVmMyRjFxRlRIdC1sXzQzSEFCbGZZRkc5Vi1xZXZEd2UwMDJTVFVFNkVHSzMyQkhpQ1ZfTW9VVVFkQ3dFRVY1OXBsVWp2Y3QwUVlaWEVXcXZpbXZhYVEtTGNENVE?oc=5",
+      "published": "Wed, 23 Dec 2026 10:17:17 GMT",
+      "source": "Indian Chemical News",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 5.5
+    },
+    {
+      "title": "Molasses-Based Fermentation Media Market Precision Fermentation Demand Supports Expansion Through 2035 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZHJidmtpenNUbWIyUnlhVHJLTGJBSEhNVjVEVnhoTEpHVVl0RmVuaTBidElaSlFVUTVhTUxhUTZlZUpPakJlVkYwcDJVbjlrSVlvemsxZkVCS0Z4cjlIOUpYVXM1NG5FeDVoTFBPUV96aXZZTG5nNXIwbGJwUHMxUUZndEdOei1DZmFzYWZhRlFVanI3UHJxU29rTHluUkQ4M05uNWF5ZGJwam5halFUbTM5eUpHc0hRU2lBTGZZNDlFR2ZwUTl4VThDU3g?oc=5",
+      "published": "Wed, 23 Dec 2026 06:06:15 GMT",
+      "source": "IndexBox",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 9.6
+    },
+    {
+      "title": "Odisha Clears Rs 13,898 Cr in Aluminium, Semiconductor and Alternative Fuel Projects - Autocar Professional",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWlGQUN5cmVOcUZTMG1KaXctdWJzVVN1LS1BQlM4QVhXYXlzcDRLWERVSzBXeVlCbEFwcGo1anAwdVZEQ204VGI1UU1pS0RZYVp1OTlMTzBRTUlkQkNpTUpjQ0FoVnpWc25nTVVudXN1TVhLSFVfeUQ2WHREampGZjlpbmVudDNmRW1GSS1aZ1RpSFQxbjRDdzdWbnUwb2lJUlhQODZsWUJ3aV9aYjA1MW5jLWQyOWpJaUE5Y9IBxAFBVV95cUxNZDdJQ0VGc0RVTWFQaU1oSl9oSTBiNlBna2tjZXAybk05QUc4RFViWEV1QlBnUFJVRFJFS2otUVlSZnF1UmhocU5lQzBhU2RJREk0Q2dFdkNiWkVGc1Zkdl9FNTVGaDhOb3BoSGZDQXdiRnBQdXlDZ3FEajBwWFlEczFzRjB3aUVhNEVCRElFcW10NUNRV1oyQ0dPWFJ0UG1NQUoyaGpxQVFtdkJIRUdsWTNrUUZYanpZcnJjSVd6MjRXRTNw?oc=5",
+      "published": "Wed, 23 Dec 2026 03:12:36 GMT",
+      "source": "Autocar Professional",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 12.5
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -355,5 +398,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-23T15:44:18.777544+00:00"
 }
