@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTklqMkNYZnd3dTRaZElnaG9EWFdQMURCY2RxMXFaSWNub2pURDRrSVJ4ejBnNk5pUUNEaklYdXRMVm85T1A0eUlIdzY2NmpqcjdFS1NlX08wNWJ0OURuQUs2dWxvZFNuR2ZyVzUxbFNKSFlWYTNoZkV5UC16ME03YnUzMW1BaDhLWWNBUlJaMWk5Zw?oc=5",
+      "published": "Tue, 22 Dec 2026 01:20:58 GMT",
+      "source": "digitimes",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 23.1
+    },
+    {
+      "title": "Banks Face ₹6.65 Lakh Crore CD Refinancing Pressure as Liquidity Tightens; RBI’s Next Move in Focus - Moneylife",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMG1JU2ZNZTVCQVB3V2s5d3JQODNLZ2NXWHYwa2RhLUZpcmYzOE5vMUtUOW1CdzVIak1pN1VETU9iVkhYb2NVcU5rWVduVEsxeHYwQy1TeFFzNkpRQXhNR01kXzAxbmh1c3ZLcmRGeUhOcVl5NkctUXE5OGlTcGpvbFh6UVA2QzBxSXRkVEhmWEZDc0dNdExva2xsdFpBdWNWQy0zYUdvM2JwZTZrdzIzcVIwd3NpNDBUQi1KSnh6MW5CVS1qMmpVMWhzUURvUEFSajJaSkZ3?oc=5",
+      "published": "Tue, 22 Dec 2026 08:41:47 GMT",
+      "source": "Moneylife",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 15.7
+    },
+    {
+      "title": "Lupin Receives U.S. FDA Approval for Vortioxetine Tablets in the United State - www.healthcareexecutive.in",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtUER4aFluQU5Rc0Z4NkVEMTdtM3RFSTFiRXplcWMyV3J1QTNFX2JfeWd3dlhpcV9RZ1I2M3I5OU5VZnZfSU5RS0NDX0RxeDhOdzN5dGVB?oc=5",
+      "published": "Tue, 22 Dec 2026 05:03:55 GMT",
+      "source": "www.healthcareexecutive.in",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 19.4
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -393,5 +436,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-23T00:25:11.547515+00:00"
 }
