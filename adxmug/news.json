@@ -1,39 +1,10 @@
 {
-  "updated_utc": "2026-12-23T06:02:38.380171+00:00",
+  "updated_utc": "2026-12-23T13:51:15.957177+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Molasses-Based Fermentation Media Market Precision Fermentation Demand Supports Expansion Through 2035 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZHJidmtpenNUbWIyUnlhVHJLTGJBSEhNVjVEVnhoTEpHVVl0RmVuaTBidElaSlFVUTVhTUxhUTZlZUpPakJlVkYwcDJVbjlrSVlvemsxZkVCS0Z4cjlIOUpYVXM1NG5FeDVoTFBPUV96aXZZTG5nNXIwbGJwUHMxUUZndEdOei1DZmFzYWZhRlFVanI3UHJxU29rTHluUkQ4M05uNWF5ZGJwam5halFUbTM5eUpHc0hRU2lBTGZZNDlFR2ZwUTl4VThDU3g?oc=5",
-      "published": "Wed, 23 Dec 2026 06:06:15 GMT",
-      "source": "IndexBox",
-      "sector": "Sugar & Ethanol",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 1.1
-    },
-    {
-      "title": "Odisha Clears Rs 13,898 Cr in Aluminium, Semiconductor and Alternative Fuel Projects - Autocar Professional",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWlGQUN5cmVOcUZTMG1KaXctdWJzVVN1LS1BQlM4QVhXYXlzcDRLWERVSzBXeVlCbEFwcGo1anAwdVZEQ204VGI1UU1pS0RZYVp1OTlMTzBRTUlkQkNpTUpjQ0FoVnpWc25nTVVudXN1TVhLSFVfeUQ2WHREampGZjlpbmVudDNmRW1GSS1aZ1RpSFQxbjRDdzdWbnUwb2lJUlhQODZsWUJ3aV9aYjA1MW5jLWQyOWpJaUE5Y9IBxAFBVV95cUxNZDdJQ0VGc0RVTWFQaU1oSl9oSTBiNlBna2tjZXAybk05QUc4RFViWEV1QlBnUFJVRFJFS2otUVlSZnF1UmhocU5lQzBhU2RJREk0Q2dFdkNiWkVGc1Zkdl9FNTVGaDhOb3BoSGZDQXdiRnBQdXlDZ3FEajBwWFlEczFzRjB3aUVhNEVCRElFcW10NUNRV1oyQ0dPWFJ0UG1NQUoyaGpxQVFtdkJIRUdsWTNrUUZYanpZcnJjSVd6MjRXRTNw?oc=5",
-      "published": "Wed, 23 Dec 2026 03:12:36 GMT",
-      "source": "Autocar Professional",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 4.0
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -186,81 +157,30 @@
       "fresh_count": 0
     },
     {
-      "industry": "Chemicals & Materials",
-      "score": 54,
+      "industry": "Power & Grid",
+      "score": 48,
       "article_count": 3,
       "trigger_count": 3,
-      "triggers": [
-        "CAPEX",
-        "PRICING",
-        "TRADE"
-      ],
-      "evidence": [
-        {
-          "title": "National Fertilizers Invests ₹5.72 Billion in Assam Valley Fertilizer for New Ammonia-Urea Facility - scanx.trade",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSEh4VXFnYTFuMDZPdk9tRk8zWTAtdEpHaVVRM3FvTzZWc2J2SVFyczh4dXcweTFzQ2xqcVRPMXRKZjdYTFBtaXY0cW01Yk9BWTZ2T2ZVS0lfSzlOcmMtaE5PLWFjczZZckZYZHEwbmVFLWY2QUo2OTdJb2ZhVkdmTC1CM2ZFWVI2QXBfOEVTSXZpT1c4TVQ1TmpKTnRNNnlqanBCd1JjRDR2bjF3MU1BZks5WXRXTEFOdW1NWFByQ0U1ZDZJWkpmNGx5eC1ieG81SjhmMmlXQm5aTVIwZHdKQjRMcVJiZEItTmh5aEdySHRuYUYwS0E?oc=5",
-          "triggers": [
-            "TRADE"
-          ],
-          "companies": []
-        },
-        {
-          "title": "IFFCO Paradip grapples with potential ammonia shortage, threatening fertiliser output - ET Chemicals",
-          "source": "ET Chemicals",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT1RIRHdCYnZRQ3Q2QjdscTVOaGQtTUE1Smh4SjlpT0lGN3YtU1dlM1NFME5KSE55dWtVMVVjLWZaOFZlOUJGQWNuQ3NUajBJUXM5Sm12U01McGo1LUprc3hkUi1PNzBDUkd0b3JJRDNpV2lZMVpoY3pqX3kzZUpsYnJESjFHcUZoZlFQUmp6eHlhMWR0NzA2eFJjMnF5a2xlRGpjbnNLdUVmRDNZZERZS2RrYXNUaGVOTmRNSUdLLTlJZUJaV1h2QVNvQlpUcG9BcklXVGhfOFBVaUh3UEZCVE1wOHlrZnB0Qzk5Q3RqRGhVMlRteDM0QTlR0gH_AUFVX3lxTE9SVHh4MS0xSUZITElKTFR0OW9NbzVnMHdqWi1kZ1IyNWNlRHg3ZE5sS1ZFZjA2bTZia3hEVnZLdndYMmdMeWZmdkpZV0lUWXVqVGtMbXJfNTVHbzNRd1BaN3FHai1HUDRKcjFYM0J4NHVNQWVyeXhIVTVaalZjeUdsdkQwdXdLd0xsQmliSFBONU5JNXNmMFlWc2dreDlaVjRTQWJxbEw0TjVZdWNzc2MyWlBub1hTazd0Y0hESkxZOWRKX1FpZDhiN1UtbHoyemJSdkZvWnNoZHN0c212WFNWb3VMN3N5UWdIaUxJWWtTand3dk1pa2Z3RWFrcEppQQ?oc=5",
-          "triggers": [
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India nod for six new urea plants paving way for Rs 54,000 crore investment & greater eelf-reliance - Indian Chemical News",
-          "source": "Indian Chemical News",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWluYlJNMUZGOElQUHZHTUQ0NHF0WWpVOFNULTZQbmtybGlmMWp5VHVsb0JYendJNnpwYmMyUXpKbkozNjBCOEdQNXk4SFZPamswU1lRa0UxUjVZeGFwRXhqZkNQT3BoYnFFSFZmVEVJYUNjeDNmbzlUTHBPVmVaMFZnNGFmYldWUFBaTzFPcUltYmhGVWhsUjNqMVRfVEtCaHZpOXkzSElhRFVjOFBGWFlfTVA0anZJdHBIa1c2NlF2S0xwcW1MMEd0THkwU0daRUt1THQtemtDUkMzSW9jcjBB0gHoAUFVX3lxTFBhZHF5akhTZ2dmZmNPdE1BR2xmaWNSSXFPV0huc3REOEk1SDJ5UlhsUklvNlBrb1BQcUtRLUhIUE55VWhrc1dSUTdsVERjQXN2V3QzQkNseklac3JSaXlJeVdkUFZRTWphZDQ2OF81bXZvWWRFWmI1bm9uWHlIYThuNVQ1Q1hqME56NXZNYTBNeF9TbWZjWnRPTFo0SHV2ZUtRVzB4S1pjTF8wQkFXSjV2cWF1djVGNnVvb1BLcjZzTzhnbjV6V1dhQVJVVEpieXNhY2dhRmNmNjd2NGh6ckZHZkhLRjcwRTY?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX, PRICING, TRADE; 3 distinct story clusters; 3 independent sources.",
-      "source_count": 3,
-      "story_clusters": 3,
-      "companies": [],
-      "connections": [
-        "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
-      ],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Power & Grid",
-      "score": 49,
-      "article_count": 3,
-      "trigger_count": 4,
       "triggers": [
         "CAPEX",
         "PRICING"
       ],
       "evidence": [
         {
-          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide - Fidelity Investments",
-          "source": "Fidelity Investments",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMklXUkh1elFUZVVibGwtdGttVk9kODN6M1RRS2pWaXB1QzAxOTJ6bVFqbE5nMWJubUpkM2ZZWTdXRXNaN0cyaFdYdG5PUmZVU05qdV9lTnN4dFZoNFI5RUNLV2pnRlBVdEo0ZEZHOTFWblhndUY1eVdnZGxWZTJ2aHN3WUZlOS1oZHc?oc=5",
-          "triggers": [
-            "CAPEX",
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
           "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
           "source": "The Financial Express",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
           "triggers": [
             "CAPEX"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "triggers": [
+            "PRICING"
           ],
           "companies": []
         },
@@ -279,6 +199,46 @@
       "reason": "Cross-signal CAPEX, PRICING; 3 distinct story clusters; 3 independent sources.",
       "source_count": 3,
       "story_clusters": 3,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Chemicals & Materials",
+      "score": 36,
+      "article_count": 2,
+      "trigger_count": 2,
+      "triggers": [
+        "CAPEX",
+        "TRADE"
+      ],
+      "evidence": [
+        {
+          "title": "National Fertilizers Invests ₹5.72 Billion in Assam Valley Fertilizer for New Ammonia-Urea Facility - scanx.trade",
+          "source": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSEh4VXFnYTFuMDZPdk9tRk8zWTAtdEpHaVVRM3FvTzZWc2J2SVFyczh4dXcweTFzQ2xqcVRPMXRKZjdYTFBtaXY0cW01Yk9BWTZ2T2ZVS0lfSzlOcmMtaE5PLWFjczZZckZYZHEwbmVFLWY2QUo2OTdJb2ZhVkdmTC1CM2ZFWVI2QXBfOEVTSXZpT1c4TVQ1TmpKTnRNNnlqanBCd1JjRDR2bjF3MU1BZks5WXRXTEFOdW1NWFByQ0U1ZDZJWkpmNGx5eC1ieG81SjhmMmlXQm5aTVIwZHdKQjRMcVJiZEItTmh5aEdySHRuYUYwS0E?oc=5",
+          "triggers": [
+            "TRADE"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India nod for six new urea plants paving way for Rs 54,000 crore investment & greater eelf-reliance - Indian Chemical News",
+          "source": "Indian Chemical News",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWluYlJNMUZGOElQUHZHTUQ0NHF0WWpVOFNULTZQbmtybGlmMWp5VHVsb0JYendJNnpwYmMyUXpKbkozNjBCOEdQNXk4SFZPamswU1lRa0UxUjVZeGFwRXhqZkNQT3BoYnFFSFZmVEVJYUNjeDNmbzlUTHBPVmVaMFZnNGFmYldWUFBaTzFPcUltYmhGVWhsUjNqMVRfVEtCaHZpOXkzSElhRFVjOFBGWFlfTVA0anZJdHBIa1c2NlF2S0xwcW1MMEd0THkwU0daRUt1THQtemtDUkMzSW9jcjBB0gHoAUFVX3lxTFBhZHF5akhTZ2dmZmNPdE1BR2xmaWNSSXFPV0huc3REOEk1SDJ5UlhsUklvNlBrb1BQcUtRLUhIUE55VWhrc1dSUTdsVERjQXN2V3QzQkNseklac3JSaXlJeVdkUFZRTWphZDQ2OF81bXZvWWRFWmI1bm9uWHlIYThuNVQ1Q1hqME56NXZNYTBNeF9TbWZjWnRPTFo0SHV2ZUtRVzB4S1pjTF8wQkFXSjV2cWF1djVGNnVvb1BLcjZzTzhnbjV6V1dhQVJVVEpieXNhY2dhRmNmNjd2NGh6ckZHZkhLRjcwRTY?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "medium",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX, TRADE; 2 distinct story clusters; 2 independent sources.",
+      "source_count": 2,
+      "story_clusters": 2,
       "companies": [],
       "connections": [
         "Repeated sector-specific change evidence warrants company-level verification."
@@ -318,36 +278,6 @@
       "fresh_count": 0
     },
     {
-      "industry": "Electronics & Semiconductors",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
-      "triggers": [
-        "CAPEX"
-      ],
-      "evidence": [
-        {
-          "title": "5 stocks set to gain from India’s semiconductor expansion - The Financial Express",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckJRcm96RzcyWkFJUU5ONVVVZ2V1UWVQMkk0RVZwWnB1UmFQSFVTVkhlOWlERWJtaVBZd0pSaHd0Y3RFV3pKc0tUV1lmU01IdzFGeElkX0EtUmN4RkRhZmRWREZ1Q3ZUQndBOUlCRlhpZ3VuSXlxdnJEOVdOTlZBQWo2X01hM0dmU3E2QzFhLUV0TFdNbjQ1bkI3OEI5aHpTN1JTaEZWeWxiX0VWUGdVbnlhdWVxWEI5aVQzMNIBwwFBVV95cUxOVWFNbExVdkpzc2Y3dmUwQVg0T2tGdF9JUmI0SEFkdWZIWElENDhSNG9ITGVmV3NqeWZsS0lDajZVSWdMZmlxNFZsWXcwWjgxWjNlLV95c0VHN09jME05U1NBbU9rRnBzYmlVM0E3b2FNMHVRUzFUYU15U2hmTGxPWHBRdHdjZVJoR0kwYmp5dUtGRFJCWmxzSFMwSzVfNWRvTTBaMXdMS1hWUlJIRHZMMnZxOU4zZjhrZ3Z1NzJNOEdhVTA?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
-      "source_count": 1,
-      "story_clusters": 1,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Auto & Components",
       "score": 18,
       "article_count": 1,
@@ -378,36 +308,6 @@
       "fresh_count": 0
     },
     {
-      "industry": "Pharma & Healthcare",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
-      "triggers": [
-        "CAPEX"
-      ],
-      "evidence": [
-        {
-          "title": "Foreign Investment Prospects in India's Pharmaceutical Industry - India Briefing",
-          "source": "India Briefing",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5LNm05WUlWaGNZU1lRZDF6UG4xR1Vsb0hsZFphdUFYelBIZTkzRF84MFVDQV9rZE1VWFN4YmJsUjZ0YWoxaFBidXBtSTJmMHZMdUEwR1BjbElrQkhxZ21rcy1WTmI2eWJETHVUN0pLWEtCZEp5N05zeWFTNllGaGgzU3ZrVlJKN1Z5c0lfUjNnQWF4ckxoSzF0VVJPaE5GbGdrRzA1LS1MVzMzUXZF?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
-      "source_count": 1,
-      "story_clusters": 1,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Defence & Aerospace",
       "score": 0,
       "article_count": 0,
@@ -422,7 +322,38 @@
       "companies": [],
       "connections": [],
       "fresh_count": 0
+    },
+    {
+      "industry": "Electronics & Semiconductors",
+      "score": 0,
+      "article_count": 0,
+      "trigger_count": 0,
+      "triggers": [],
+      "evidence": [],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
+      "source_count": 0,
+      "story_clusters": 0,
+      "companies": [],
+      "connections": [],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Pharma & Healthcare",
+      "score": 0,
+      "article_count": 0,
+      "trigger_count": 0,
+      "triggers": [],
+      "evidence": [],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
+      "source_count": 0,
+      "story_clusters": 0,
+      "companies": [],
+      "connections": [],
+      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-23T07:10:00.590830+00:00"
+  ]
 }
