@@ -1,53 +1,10 @@
 {
-  "updated_utc": "2026-12-22T23:08:42.838193+00:00",
+  "updated_utc": "2026-12-23T06:02:38.380171+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTklqMkNYZnd3dTRaZElnaG9EWFdQMURCY2RxMXFaSWNub2pURDRrSVJ4ejBnNk5pUUNEaklYdXRMVm85T1A0eUlIdzY2NmpqcjdFS1NlX08wNWJ0OURuQUs2dWxvZFNuR2ZyVzUxbFNKSFlWYTNoZkV5UC16ME03YnUzMW1BaDhLWWNBUlJaMWk5Zw?oc=5",
-      "published": "Tue, 22 Dec 2026 01:20:58 GMT",
-      "source": "digitimes",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 23.1
-    },
-    {
-      "title": "Banks Face ₹6.65 Lakh Crore CD Refinancing Pressure as Liquidity Tightens; RBI’s Next Move in Focus - Moneylife",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMG1JU2ZNZTVCQVB3V2s5d3JQODNLZ2NXWHYwa2RhLUZpcmYzOE5vMUtUOW1CdzVIak1pN1VETU9iVkhYb2NVcU5rWVduVEsxeHYwQy1TeFFzNkpRQXhNR01kXzAxbmh1c3ZLcmRGeUhOcVl5NkctUXE5OGlTcGpvbFh6UVA2QzBxSXRkVEhmWEZDc0dNdExva2xsdFpBdWNWQy0zYUdvM2JwZTZrdzIzcVIwd3NpNDBUQi1KSnh6MW5CVS1qMmpVMWhzUURvUEFSajJaSkZ3?oc=5",
-      "published": "Tue, 22 Dec 2026 08:41:47 GMT",
-      "source": "Moneylife",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 15.7
-    },
-    {
-      "title": "Lupin Receives U.S. FDA Approval for Vortioxetine Tablets in the United State - www.healthcareexecutive.in",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtUER4aFluQU5Rc0Z4NkVEMTdtM3RFSTFiRXplcWMyV3J1QTNFX2JfeWd3dlhpcV9RZ1I2M3I5OU5VZnZfSU5RS0NDX0RxeDhOdzN5dGVB?oc=5",
-      "published": "Tue, 22 Dec 2026 05:03:55 GMT",
-      "source": "www.healthcareexecutive.in",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 19.4
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -125,8 +82,8 @@
     {
       "industry": "Sugar & Ethanol",
       "score": 66,
-      "article_count": 10,
-      "trigger_count": 17,
+      "article_count": 11,
+      "trigger_count": 20,
       "triggers": [
         "POLICY",
         "PRICING",
@@ -137,6 +94,17 @@
           "title": "Sugar prices may ease after India allows duty-free raw sugar imports: Ind-Ra - ChiniMandi",
           "source": "ChiniMandi",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWNUd3ZCVHIxWmxiYTVqZkg2QVZNZTkycXVObXFldGxtMDNjZnZXb3I2RUdhUnZ3ckhZMDVlUTBTMU1wMWdXZWFyQnEtZkhwaWU1Y2F2d2Nua2VqNkpkVjNOeV9yUjJuMmcwX1ZTRE9lLUpPNldzY2JKUUJwczZGVWN0NW93ZmhvT29pUVhfeHNlTW1KOWlwb01OVkFNMjRCRWJVUzdR?oc=5",
+          "triggers": [
+            "POLICY",
+            "TRADE",
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India’s sugar imports started after a bad surplus call | Policy Circle - Policy Circle",
+          "source": "Policy Circle",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51ckRsLWhHLWJFNTRjQU8xbjVSUk9Pd1oyLW52ZVlzc29MT2YzX2RKbmlTWWI5MVRSa3BrZzFZWGQ0eldZckRoenY1bE1hb1pxZGxqM1h2eE13Y21iSFBJLTZSQ3hHcEVPSmM0dHVxVVfSAXZBVV95cUxQMGRkOHdyZHByZW84S2ZfZjZyOGZsQXNwVXRzQ1RHY1hDRjViVFZVdERVX0ZMOEFfYUtYbGJ0c2hYd3RnRlhpVlRqZGpNN21jTWg5dFVWeVV0SW5oRHV6NEY3YmJyR0h3WDlTU1htRWs5c2hJNTNB?oc=5",
           "triggers": [
             "POLICY",
             "TRADE",
@@ -173,24 +141,13 @@
             "TRADE"
           ],
           "companies": []
-        },
-        {
-          "title": "India may import 1 million tonnes of raw sugar duty-free as domestic prices surge - ChiniMandi",
-          "source": "ChiniMandi",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZk9LR3Jnc3pnMWZtMHhqWmdTSm9rNWdvT0pydU13UThRMVl6ajJWN2dDUjNSa19sQThmakZUdDNZWjkyamJSbjdPVGVyVERkTGxhbkVtUHRzSldxQlFYaGlqd0E5Y2o5cGpxOUduNTRIRExOenMzQVgzRmdYZ2lPVnNXVVRDMXU5MEhGRmxXMTdpaUtDdEgyVzJyYXdNYzlFQzRXakZOWEw0Q3JRb2c?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE",
-            "PRICING"
-          ],
-          "companies": []
         }
       ],
       "confidence": "high",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING, TRADE; 10 distinct story clusters; 7 independent sources; mixed positive/negative evidence.",
-      "source_count": 7,
-      "story_clusters": 10,
+      "reason": "Cross-signal POLICY, PRICING, TRADE; 11 distinct story clusters; 8 independent sources; mixed positive/negative evidence.",
+      "source_count": 8,
+      "story_clusters": 11,
       "companies": [],
       "connections": [
         "Policy + trade can change domestic supply, import/export flows and realisations.",
@@ -251,29 +208,30 @@
     },
     {
       "industry": "Power & Grid",
-      "score": 48,
+      "score": 49,
       "article_count": 3,
-      "trigger_count": 3,
+      "trigger_count": 4,
       "triggers": [
         "CAPEX",
         "PRICING"
       ],
       "evidence": [
         {
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide - Fidelity Investments",
+          "source": "Fidelity Investments",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMklXUkh1elFUZVVibGwtdGttVk9kODN6M1RRS2pWaXB1QzAxOTJ6bVFqbE5nMWJubUpkM2ZZWTdXRXNaN0cyaFdYdG5PUmZVU05qdV9lTnN4dFZoNFI5RUNLV2pnRlBVdEo0ZEZHOTFWblhndUY1eVdnZGxWZTJ2aHN3WUZlOS1oZHc?oc=5",
+          "triggers": [
+            "CAPEX",
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
           "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
           "source": "The Financial Express",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
           "triggers": [
             "CAPEX"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
-          "source": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
-          "triggers": [
-            "PRICING"
           ],
           "companies": []
         },
@@ -436,6 +394,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-23T00:25:11.547515+00:00"
+  ]
 }
