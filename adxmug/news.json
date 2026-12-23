@@ -1,53 +1,10 @@
 {
-  "updated_utc": "2026-12-23T13:51:15.957177+00:00",
+  "updated_utc": "2026-12-23T22:58:07.217407+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Denmark Orders Additional SAMP/T NG Air Defense Systems and Aster Missiles from Eurosam - Overt Defense -",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXlwaG5EOU1hZXhnVEtkQldGS2pGOGNmVFJ2WjNKMVNoM3RuYmhabkZZT0Utd1pveEZmR0FERWYtSEdoQm43RG91by04c21EbFdjSnNSM0dwY1Q0U05VM1hjUTFIbGdCZjlNOGhmVlhvblJ1UFVvU2k4YXZMVnpFVmpQSUdXajNwNm1fMUFLdGFOMU1feFExTzlVU01rMy1uLXRrUVc3aGNsYkVMTDZ0TnRhYWQxQ3dsaG0zN0Y5TVJjbFB0SFVn?oc=5",
-      "published": "Wed, 23 Dec 2026 13:00:35 GMT",
-      "source": "Overt Defense -",
-      "sector": "Defence & Aerospace",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
-      "freshness_hours": 8.3
-    },
-    {
-      "title": "NFL approves Rs. 10,382 crore Nangal plant expansion to add 12.7 LMT urea capacity - Indian Chemical News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnVLMnhkNlQxNkl2YmRvQmlRajV3T0I1MnFSclg2SnFybmpiOUE3MDZzd1d5SEVkZ29wRVhwakNxRS1nb0c0OXRBYl9uN3dtTE9Lbi1XdkFyb1YwQmhEenZrRkMzQXJnVG5MZ2twT3RwcTd3TGoxajVCLV9hUlBIdjZIOEtMZlZLaXYtakpTVlNYZVhQQW9RYkZrU09yVFhqMVdKNGZBTEdaMDNMSnpyQnBXUzllVnBRWUtod2VVQVRuWUJ1S1NPTDhWZ9IB0gFBVV95cUxNOVNOc1JnUVlWdDlvWWtxQmNCOEpTZm1qUmt5bktxdlk2VVRxZUR0MzdBVVZIM0xHU3FaZVpGYjdBNWhGLTJCckFVN2M3QlpHcmROUlNqd09Sb3pRSUZaLWpITDBDMGZ1bEtjQXFmUEVUWVYxT3lJVmMyRjFxRlRIdC1sXzQzSEFCbGZZRkc5Vi1xZXZEd2UwMDJTVFVFNkVHSzMyQkhpQ1ZfTW9VVVFkQ3dFRVY1OXBsVWp2Y3QwUVlaWEVXcXZpbXZhYVEtTGNENVE?oc=5",
-      "published": "Wed, 23 Dec 2026 10:43:35 GMT",
-      "source": "Indian Chemical News",
-      "sector": "Chemicals & Materials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 10.5
-    },
-    {
-      "title": "RBI Overhauls Regime On Foreign Investment In Indian Corporate Debt Securities: Domestic Bond Market More Accessible To Global Investors - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNZ1czc2dwZTRydnB1QXlVYm45X0lwYmJQOFdIblpSN1lCLW1BTmNiMGdIR2V0Qnp6R0dfaU1KVXhzam9qR3JHaklmc1k4LXF5MmNoRkM0bHRHVjNOWVFLcERVMVV0Tm5kQkt4RUpDYjdrSzJqNTBRWmlEamhqNHFPMXV6TGFWMFFzcmpUdlEzRmpacHlGR0h4cDJIRFBJeU5ocTYtWVh6MXJCQlVJTEtTTDFtdlR1NS1ianIzNmVhTzVOS2Z5T2lZejExLTh0dEJmaVVWZjJzajZRbmJBaGdVWDVmVkI5azd4UDZLT2NfcDBxbHg3TFZBa1V4cGkydUFfSUcycW4wNlIyVGJNbV9OdkYwS2FxUlJsbVIwVVlYZzhQcnJiWXZYSkdNTVU?oc=5",
-      "published": "Wed, 23 Dec 2026 19:23:30 GMT",
-      "source": "Legal 500",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 1.9
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -321,6 +278,36 @@
       "fresh_count": 0
     },
     {
+      "industry": "Electronics & Semiconductors",
+      "score": 18,
+      "article_count": 1,
+      "trigger_count": 1,
+      "triggers": [
+        "CAPEX"
+      ],
+      "evidence": [
+        {
+          "title": "5 stocks set to gain from India’s semiconductor expansion - The Financial Express",
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckJRcm96RzcyWkFJUU5ONVVVZ2V1UWVQMkk0RVZwWnB1UmFQSFVTVkhlOWlERWJtaVBZd0pSaHd0Y3RFV3pKc0tUV1lmU01IdzFGeElkX0EtUmN4RkRhZmRWREZ1Q3ZUQndBOUlCRlhpZ3VuSXlxdnJEOVdOTlZBQWo2X01hM0dmU3E2QzFhLUV0TFdNbjQ1bkI3OEI5aHpTN1JTaEZWeWxiX0VWUGdVbnlhdWVxWEI5aVQzMNIBwwFBVV95cUxOVWFNbExVdkpzc2Y3dmUwQVg0T2tGdF9JUmI0SEFkdWZIWElENDhSNG9ITGVmV3NqeWZsS0lDajZVSWdMZmlxNFZsWXcwWjgxWjNlLV95c0VHN09jME05U1NBbU9rRnBzYmlVM0E3b2FNMHVRUzFUYU15U2hmTGxPWHBRdHdjZVJoR0kwYmp5dUtGRFJCWmxzSFMwSzVfNWRvTTBaMXdMS1hWUlJIRHZMMnZxOU4zZjhrZ3Z1NzJNOEdhVTA?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
+      "source_count": 1,
+      "story_clusters": 1,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
       "industry": "Auto & Components",
       "score": 18,
       "article_count": 1,
@@ -351,6 +338,36 @@
       "fresh_count": 0
     },
     {
+      "industry": "Pharma & Healthcare",
+      "score": 18,
+      "article_count": 1,
+      "trigger_count": 1,
+      "triggers": [
+        "CAPEX"
+      ],
+      "evidence": [
+        {
+          "title": "Foreign Investment Prospects in India's Pharmaceutical Industry - India Briefing",
+          "source": "India Briefing",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5LNm05WUlWaGNZU1lRZDF6UG4xR1Vsb0hsZFphdUFYelBIZTkzRF84MFVDQV9rZE1VWFN4YmJsUjZ0YWoxaFBidXBtSTJmMHZMdUEwR1BjbElrQkhxZ21rcy1WTmI2eWJETHVUN0pLWEtCZEp5N05zeWFTNllGaGgzU3ZrVlJKN1Z5c0lfUjNnQWF4ckxoSzF0VVJPaE5GbGdrRzA1LS1MVzMzUXZF?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
+      "source_count": 1,
+      "story_clusters": 1,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
       "industry": "Defence & Aerospace",
       "score": 0,
       "article_count": 0,
@@ -365,39 +382,6 @@
       "companies": [],
       "connections": [],
       "fresh_count": 0
-    },
-    {
-      "industry": "Electronics & Semiconductors",
-      "score": 0,
-      "article_count": 0,
-      "trigger_count": 0,
-      "triggers": [],
-      "evidence": [],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
-      "source_count": 0,
-      "story_clusters": 0,
-      "companies": [],
-      "connections": [],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Pharma & Healthcare",
-      "score": 0,
-      "article_count": 0,
-      "trigger_count": 0,
-      "triggers": [],
-      "evidence": [],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
-      "source_count": 0,
-      "story_clusters": 0,
-      "companies": [],
-      "connections": [],
-      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-23T21:16:23.962628+00:00"
+  ]
 }
