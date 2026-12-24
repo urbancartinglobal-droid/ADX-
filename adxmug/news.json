@@ -1,51 +1,32 @@
 {
-  "updated_utc": "2026-12-23T22:58:07.217407+00:00",
+  "updated_utc": "2026-12-24T06:07:43.960409+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Denmark Orders Additional SAMP/T NG Air Defense Systems and Aster Missiles from Eurosam - Overt Defense -",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXlwaG5EOU1hZXhnVEtkQldGS2pGOGNmVFJ2WjNKMVNoM3RuYmhabkZZT0Utd1pveEZmR0FERWYtSEdoQm43RG91by04c21EbFdjSnNSM0dwY1Q0U05VM1hjUTFIbGdCZjlNOGhmVlhvblJ1UFVvU2k4YXZMVnpFVmpQSUdXajNwNm1fMUFLdGFOMU1feFExTzlVU01rMy1uLXRrUVc3aGNsYkVMTDZ0TnRhYWQxQ3dsaG0zN0Y5TVJjbFB0SFVn?oc=5",
-      "published": "Wed, 23 Dec 2026 13:00:35 GMT",
-      "source": "Overt Defense -",
-      "sector": "Defence & Aerospace",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
-      "freshness_hours": 13.5
-    },
-    {
-      "title": "NFL approves Rs. 10,382 crore Nangal plant expansion to add 12.7 LMT urea capacity - Indian Chemical News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnVLMnhkNlQxNkl2YmRvQmlRajV3T0I1MnFSclg2SnFybmpiOUE3MDZzd1d5SEVkZ29wRVhwakNxRS1nb0c0OXRBYl9uN3dtTE9Lbi1XdkFyb1YwQmhEenZrRkMzQXJnVG5MZ2twT3RwcTd3TGoxajVCLV9hUlBIdjZIOEtMZlZLaXYtakpTVlNYZVhQQW9RYkZrU09yVFhqMVdKNGZBTEdaMDNMSnpyQnBXUzllVnBRWUtod2VVQVRuWUJ1S1NPTDhWZ9IB0gFBVV95cUxNOVNOc1JnUVlWdDlvWWtxQmNCOEpTZm1qUmt5bktxdlk2VVRxZUR0MzdBVVZIM0xHU3FaZVpGYjdBNWhGLTJCckFVN2M3QlpHcmROUlNqd09Sb3pRSUZaLWpITDBDMGZ1bEtjQXFmUEVUWVYxT3lJVmMyRjFxRlRIdC1sXzQzSEFCbGZZRkc5Vi1xZXZEd2UwMDJTVFVFNkVHSzMyQkhpQ1ZfTW9VVVFkQ3dFRVY1OXBsVWp2Y3QwUVlaWEVXcXZpbXZhYVEtTGNENVE?oc=5",
-      "published": "Wed, 23 Dec 2026 10:43:35 GMT",
-      "source": "Indian Chemical News",
-      "sector": "Chemicals & Materials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 15.8
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
       "score": 70,
-      "article_count": 5,
-      "trigger_count": 8,
+      "article_count": 6,
+      "trigger_count": 10,
       "triggers": [
         "POLICY",
         "PRICING",
         "TRADE"
       ],
       "evidence": [
+        {
+          "title": "RBI sees liquidity surplus peaking in September before normal absorption - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS054LW1PeFZuSERSaVdIeHBMSjBhWHdyV2tFWkk4akEzLUcxdno3VlhFVW9ILUZheElNMXhQVnRNblFpTVVFQndlN0VuWW84emgwbV9iMlRzUkxfWkY5SUhaUm5IejBnRGxETFR6REIxV01FTkJvYlZSa2lydm1fanZHNUp1cDZXQm14Z1phb0I5b2JFTGgzejdmUzNBYVJNOXBOWHd4SFJlV0p3T00wa2NKbW1zajdUYlhOTlpXeW9YMjV2c1F0T2VUdGMwNkFOLW8tU0N30gHbAUFVX3lxTFBmZ3dfekcxWXNrbWU2emRqNzIydUlZYnF6YUFCUktPRHotdVBwMFVneU55alJCRXZQcFNPS3ZZbWY5T2NXUl9wZXIyTDVlY3VGb3Jsb0RSNV9ieFFVUWZ0MFIzeTAtQVN5d193VnJTWFpadHBrWmNIOVpQNVBuSnk3VVk2Vm9hYVpMNW1jUXpnc3U4OHhWUXh4dDA4dW10ZU9ZVUlONkU5eEo2YW9ZdjVkM1RBMXZ3cFZiYzRMREUtZXhwbmw3X1ZNVXJWUGpZQ3RPVWJNdTRwZElCYw?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
+        },
         {
           "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
           "source": "bfsi.economictimes.indiatimes.com",
@@ -83,23 +64,13 @@
             "PRICING"
           ],
           "companies": []
-        },
-        {
-          "title": "RBI Releases FEMA 2026 Export-Import Trade Regulations: What Businesses Need To Know - Legal 500",
-          "source": "Legal 500",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXVnWVZLVW4yaXhQOTY2Mm5mdHpGSzVJSFpGN0p6TDk3NFU3VldTU3h6UUQzS0JkMGhka2RuUTNMX0s2azM5NVdHTS00ZVJ1YlM4aEFHZm5oWUFIaF9uY0lMeG5rNnctdFlOcDZZQmFtb2Fja1ZVOHMxX1prM2hFZ1hHUjYtSk9MeFdUYWFyOW44TENqMVk1eTV3U1l0TTVJaXppbi1JVW5CM0dOMHVOS3hOZ0lubjJ4TjJSR2dIa012U3lGbTlvT2Q0bEcxSUEtOGFnTVNNWE1xa3M0UFE?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE"
-          ],
-          "companies": []
         }
       ],
       "confidence": "high",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING, TRADE; 5 distinct story clusters; 4 independent sources.",
+      "reason": "Cross-signal POLICY, PRICING, TRADE; 6 distinct story clusters; 4 independent sources.",
       "source_count": 4,
-      "story_clusters": 5,
+      "story_clusters": 6,
       "companies": [],
       "connections": [
         "Policy + trade can change domestic supply, import/export flows and realisations.",
@@ -275,6 +246,38 @@
       "fresh_count": 0
     },
     {
+      "industry": "Defence & Aerospace",
+      "score": 25,
+      "article_count": 1,
+      "trigger_count": 2,
+      "triggers": [
+        "CAPEX",
+        "POLICY"
+      ],
+      "evidence": [
+        {
+          "title": "AMCA: Government approves project for indigenous 5th-generation fighter jet - India Sentinels",
+          "source": "India Sentinels",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkhkMGU3ZC1RV25QQ0YtdTN6ZzVGUy1yaGxDY1ZNZjBYRmtTX0U1V1huOE52blVNMVV1TTBTb3Zzc1llYmRqaHl4WlhKMG1XMWZJbmhoRG1iM0NiVFY2eFkxWWllbWJfM3R2NlZhTGpvbXlSYW80elJncWVCa0dnazRTeW5JbG5mQS1jMEdxOFdGS2dUdDFKR2kwOFNHZE9lOTR2Tm5hYmJQMWdZcDRva2pEQ0otRGM5X3FJMjJudDNqbVpiT2ZoSHdHejg?oc=5",
+          "triggers": [
+            "POLICY",
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX, POLICY; 1 distinct story clusters.",
+      "source_count": 1,
+      "story_clusters": 1,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
       "industry": "Rail & Infrastructure",
       "score": 25,
       "article_count": 1,
@@ -316,9 +319,9 @@
       ],
       "evidence": [
         {
-          "title": "5 stocks set to gain from India’s semiconductor expansion - The Financial Express",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckJRcm96RzcyWkFJUU5ONVVVZ2V1UWVQMkk0RVZwWnB1UmFQSFVTVkhlOWlERWJtaVBZd0pSaHd0Y3RFV3pKc0tUV1lmU01IdzFGeElkX0EtUmN4RkRhZmRWREZ1Q3ZUQndBOUlCRlhpZ3VuSXlxdnJEOVdOTlZBQWo2X01hM0dmU3E2QzFhLUV0TFdNbjQ1bkI3OEI5aHpTN1JTaEZWeWxiX0VWUGdVbnlhdWVxWEI5aVQzMNIBwwFBVV95cUxOVWFNbExVdkpzc2Y3dmUwQVg0T2tGdF9JUmI0SEFkdWZIWElENDhSNG9ITGVmV3NqeWZsS0lDajZVSWdMZmlxNFZsWXcwWjgxWjNlLV95c0VHN09jME05U1NBbU9rRnBzYmlVM0E3b2FNMHVRUzFUYU15U2hmTGxPWHBRdHdjZVJoR0kwYmp5dUtGRFJCWmxzSFMwSzVfNWRvTTBaMXdMS1hWUlJIRHZMMnZxOU4zZjhrZ3Z1NzJNOEdhVTA?oc=5",
+          "title": "Cabinet Approves Over INR 3,900 Crore Semiconductor Units, Boosts Mini/Micro LED Manufacturing - Energetica India Magazine",
+          "source": "Energetica India Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc2hQU0VvanJUWGVUbXJiSy1YWFh2dWFJc0gtdGxKaWJVTUFDalViVm5qUkhMeWo2UmNRbWw3bldTTnJNQlBBN2VpV3lEazBTaWg0amtYQ3pGb2pfbks5TXF4T3pmSFpmQXlsV2VBczlmR0hlbnVpOUF4aVNhcjlnUktMc2RhbjFxUlFjOHV2Y1lrbzg0YWdBcXdSOWJvOXNXenNTNUxkSVNLcGNIRjVQTzhCc1MzWFJBb2NUTmFzWDBuUHl5VFlucA?oc=5",
           "triggers": [
             "CAPEX"
           ],
@@ -395,23 +398,6 @@
         "Repeated sector-specific change evidence warrants company-level verification."
       ],
       "fresh_count": 0
-    },
-    {
-      "industry": "Defence & Aerospace",
-      "score": 0,
-      "article_count": 0,
-      "trigger_count": 0,
-      "triggers": [],
-      "evidence": [],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
-      "source_count": 0,
-      "story_clusters": 0,
-      "companies": [],
-      "connections": [],
-      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-24T02:29:51.193008+00:00"
+  ]
 }
