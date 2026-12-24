@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Banking system liquidity's roller-coaster year: From RBI's OMO injections to Rs 11 lakh crore surplus and back to deficit - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUFBka3BGTGo3UnRqU2E1U2FTSVpsSTc3Z2gya2wzeGR2X3g4SkJSQUhzRm8xSmxMdVgzU1UwMnhpOWVBbk03VkNNN25oMnhKazFRUXVjZnI0TTYtZlZGSlRoS3FmLVp5R0l6cjdVS2xaZXEyb0RDdGJ2R1JueDJuNjR1eHNoVFV6elJrV0JmOUFad3V6T0dVYlB1ZnJKNVo4QUhuSlN2REVBNkZnaFlDUktBemNuTnBxWkY5d2syR0U1VHQxR3BURm9jVU5kNlFxdkw5eFhFdDZaSXRUVWE5dVJfSXNtVnFHWENYaDVJX2R5TG40YmJqcUVWUVpMdHAxbTNNdm1yTXlGal9Zd3BpTA?oc=5",
+      "published": "Thu, 24 Dec 2026 05:32:00 GMT",
+      "source": "TradingView",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 4.6
+    },
+    {
+      "title": "After 29 Years of Service, Italy Has Retired Its Tornado ECR Aircraft, Designed for Air Defense Suppression - Мілітарний",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZUpIbHF3WXM4cG5oXzNDdE8tZ3hjWFktQlpoQUpmV3I2TWlqRmdZcm1nc005SEdnRGZuZ2MzSHdCRmlaS0xHUEJZLTFVZW9fWWNtdUlSREJLSHkyVkJfZXhESFRYRHdySGlncE5tMVpfcnRIeEVUVk1IRUtDc3IwMFhDQUtVWVBndVZSRkRPazg4NEVvcHFScTdMdFJBZTJDUXFVRXctaE9mdGlSQzh3N04zSVhEOWoxdzMtQVMtMVlkaXBRQnBaZmFqYnlPbmFrS2sw?oc=5",
+      "published": "Thu, 24 Dec 2026 09:25:46 GMT",
+      "source": "Мілітарний",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 0.7
+    },
+    {
+      "title": "US-China Trade Truce Extended: What It Means For AI Chips, Rare Earths And Tariffs, And Why Tensions Persist - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVB0MTItalBRMzlUMDJ1X0pCNVloalpyQjZMSHlncUh6aWRTXy1qd2VXXzFpS2FjQmNKbnFQcHhmU2trWWF0V3czcFQyeUZZSUVqcHUwY2ZrMENVbFhlU1lBSTBsWmZxcFpLT3p3OVVpdmNiel9RZnJUNDFBeUJJem83Y0htYzlhMnc4bDNwdU1GWGt0NG1GblBxLW5vc1A1SkwzYmdpelFrX1R2TjBWX1FGbkFIVUpfbXEyajZCTW01eTRLT0RjWTJR0gHXAUFVX3lxTE1MZHktSzk2U2FSaFNLZWRzS3A4OHpyTkJPcnA0MW5LdnYyQTA1anYxc2dUUXZmU0tWYTl0T0tyQ2J4RlNwVHNYSi1XZi04LUtxeEJUbWxaZVAxdW9IV0k3SVlKaU9kbjJfcGk4ZUR1Rlc5Z3o5WTFRTFNKSUYtRFdKY1luR0pad0wzMEtYRHh3LWNEd243Z05sUGNmaXFvUmV0VnliZUdIVUlCT0RiUWd2V01nNXpabGptcWZXdGU5YlZvRHd2ZU1iS0EyOGxfNnJuWlJQdDNv?oc=5",
+      "published": "Thu, 24 Dec 2026 06:38:06 GMT",
+      "source": "Outlook India",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 3.5
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -399,5 +442,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-24T10:09:52.859066+00:00"
 }
