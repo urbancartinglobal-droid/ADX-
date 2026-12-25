@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Polyimide Varnish Coating Market Demand to Accelerate by 2035 as Semiconductor Fabrication Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2cwUlBrQmVJVEV0b2N1aElQNFNWYllVUlRYUHAza1ZpVjhqUzZUQjJ3ZFNBSTJRSDFxUS1YNEozdkNvRC00dGxRUXBId3pSblg3ZkF6MEt2aFVRSEpjSlR6N0NsQWJtWC0zdXRBaWxBS2FRUGo4VUVpbmJ3RGJIVlVUYlZBN3JJam9IQWRTdktKT0xGUkp5ekJTMEdOUTNRZDVrcGRFQXB2UjV0cFRGZlBPNDBWTWpDWDRDN1QwX3NzQ0toTDFN?oc=5",
+      "published": "Fri, 25 Dec 2026 03:16:17 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 7.0
+    },
+    {
+      "title": "How This Smallcap Pharma Stock Is Building a Bigger US Business with 64 Approved ANDAs, USFDA Clearance and US Govt Supply Opportunity - Trade Brains",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRkhySklSWUw4b3dDT2dVSHllaDljTkIwWVN0TWt6WXBhTWgwaklmTWFsUzhsUmpXSzZpa2JyM2QxUFdHUmFiVHRjWmxQQ0ExSnllY3F0RlFRZC1fQlYwWVFNeGhsQWJ0bkRuMWRKWnVGQVBvVGZXVlZ2bDZjSTg1MmVCMGdGbEZDTW9zMV9qaEhETHVmckVvSE9qczJrdXNhc2NlNnAwandBNFI3bFlqRWNEQTdZRlBqZG1lZ1I5Y3J5dEJmRElXcjYyUVVtQTRLWVRiUVVDOVhoWG02OGNrTktjOFVpdmt6TU12cXlOTjBEdEowTEFxc1F0TmFwSDdKdGNN?oc=5",
+      "published": "Thu, 24 Dec 2026 10:30:37 GMT",
+      "source": "Trade Brains",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 23.8
+    },
+    {
+      "title": "India's High-Speed Rail Future:Building a Standardised Path for Expansion - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNEprWlVKLWhfWjlaMDRsNkdiZ09maFRyNjB4TFBfRFhVT2ZJd2tzNHJIWUNKSC01Vkc2aFdheHFzOEhNa3FraktyaGJLWDZTakZqby1LcG1YT05ydXdGeFF6d29ETTJvaWYxdkdKVnpRTDRYZzcxWEtDbw?oc=5",
+      "published": "Fri, 25 Dec 2026 01:42:24 GMT",
+      "source": "Press Information Bureau",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 8.6
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -418,5 +461,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-25T10:18:37.895896+00:00"
 }
