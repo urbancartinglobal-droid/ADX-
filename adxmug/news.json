@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Polyimide Varnish Coating Market Demand to Accelerate by 2035 as Semiconductor Fabrication Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2cwUlBrQmVJVEV0b2N1aElQNFNWYllVUlRYUHAza1ZpVjhqUzZUQjJ3ZFNBSTJRSDFxUS1YNEozdkNvRC00dGxRUXBId3pSblg3ZkF6MEt2aFVRSEpjSlR6N0NsQWJtWC0zdXRBaWxBS2FRUGo4VUVpbmJ3RGJIVlVUYlZBN3JJam9IQWRTdktKT0xGUkp5ekJTMEdOUTNRZDVrcGRFQXB2UjV0cFRGZlBPNDBWTWpDWDRDN1QwX3NzQ0toTDFN?oc=5",
+      "published": "Fri, 25 Dec 2026 03:16:17 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 14.4
+    },
+    {
+      "title": "Gold price fall raises risks for NBFCs with exposure to gold loans - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc002YmN1UkdhZ1BQTVhIbFB3U3VrQ1ZYVUhQOFUxbEZQUGR5T0luNkt4UDU3Qnp6OXVqcmVYNkJxcU5nUkFMZ3NYQmNHcE9zS0VzNDFUSnRIWW5EQjBDWWlWQko3Z3JmMTF6aGhFVEgzYXQ2TmFtbGxhTEFQVERSRnAxTUJOQldaelRWR1R6NWdyOEd5ckhBNzZVa09JQnZEYUp4TEppZFBNcF9QYVV5WTF1bXNoR0FTZG9HcHdZTnhPMk90c01Eakt3MTItUdIB0wFBVV95cUxPSHhEYkg1VWtiejBHVEE3XzVDU0wwOHFxU1pVcldCM1lILTJyN1htWnRGckVkSmZYUzk4ajVheDdIbHk3UVY4YjdZWUktcHFhUHZQRTVINE9XRnB6NTdUU2VFS3QxcUpJLXVRbW1BVWh2LXFoN085R0xsT09qaE0yWERScUY5a0EwTHFGcVJ4ck93Y0dvRWYzNnBMMFhadDhPdnlNUVNiUUpzMjVXTHZSZ0hmSlV6T2hwSllfaVZsMVVpcmxqdlg5a0Nab0RQREtqUVpV?oc=5",
+      "published": "Fri, 25 Dec 2026 12:33:39 GMT",
+      "source": "Business Standard",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 5.1
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -428,5 +457,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-25T17:40:22.168388+00:00"
 }
