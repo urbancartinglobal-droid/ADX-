@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Banking system liquidity's roller-coaster year: From RBI's OMO injections to Rs 11 lakh crore surplus and back to deficit - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUFBka3BGTGo3UnRqU2E1U2FTSVpsSTc3Z2gya2wzeGR2X3g4SkJSQUhzRm8xSmxMdVgzU1UwMnhpOWVBbk03VkNNN25oMnhKazFRUXVjZnI0TTYtZlZGSlRoS3FmLVp5R0l6cjdVS2xaZXEyb0RDdGJ2R1JueDJuNjR1eHNoVFV6elJrV0JmOUFad3V6T0dVYlB1ZnJKNVo4QUhuSlN2REVBNkZnaFlDUktBemNuTnBxWkY5d2syR0U1VHQxR3BURm9jVU5kNlFxdkw5eFhFdDZaSXRUVWE5dVJfSXNtVnFHWENYaDVJX2R5TG40YmJqcUVWUVpMdHAxbTNNdm1yTXlGal9Zd3BpTA?oc=5",
+      "published": "Thu, 24 Dec 2026 05:32:00 GMT",
+      "source": "TradingView",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 21.5
+    },
+    {
+      "title": "Defence Ministry signs Rs 858 crore deals for air defence systems and naval aircraft maintenance - DD News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0RVWlEwVHo3VTRkV2pLcWZWcU5nLVRtOGgwSFFkUnVFXzJVUWlUYjUzd05nTzlkWHo4NERkSGFxUnlvckc0a3dtRVBQVm1sWExrOGNPdmd6a09TT0VIQlhHN29MdV9sZ2NoSGd0eWxIOFVaamNOUkNIb2pvQ2syaXdWWnY3cHVUQ3o1YVk0cjdzU1MtTXEzYmhLeVZaQ3ZyMWo5QWFNVVI5bzZnRlN0Mm5rWHd5SHdJcWl0QVVRTQ?oc=5",
+      "published": "Thu, 24 Dec 2026 10:53:51 GMT",
+      "source": "DD News",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 16.1
+    },
+    {
+      "title": "How This Smallcap Pharma Stock Is Building a Bigger US Business with 64 Approved ANDAs, USFDA Clearance and US Govt Supply Opportunity - Trade Brains",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRkhySklSWUw4b3dDT2dVSHllaDljTkIwWVN0TWt6WXBhTWgwaklmTWFsUzhsUmpXSzZpa2JyM2QxUFdHUmFiVHRjWmxQQ0ExSnllY3F0RlFRZC1fQlYwWVFNeGhsQWJ0bkRuMWRKWnVGQVBvVGZXVlZ2bDZjSTg1MmVCMGdGbEZDTW9zMV9qaEhETHVmckVvSE9qczJrdXNhc2NlNnAwandBNFI3bFlqRWNEQTdZRlBqZG1lZ1I5Y3J5dEJmRElXcjYyUVVtQTRLWVRiUVVDOVhoWG02OGNrTktjOFVpdmt6TU12cXlOTjBEdEowTEFxc1F0TmFwSDdKdGNN?oc=5",
+      "published": "Thu, 24 Dec 2026 10:30:37 GMT",
+      "source": "Trade Brains",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 16.5
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -394,5 +437,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-25T03:01:29.676248+00:00"
 }
