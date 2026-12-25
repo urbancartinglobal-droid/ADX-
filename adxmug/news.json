@@ -1,53 +1,10 @@
 {
-  "updated_utc": "2026-12-25T13:49:32.763691+00:00",
+  "updated_utc": "2026-12-25T22:57:12.929394+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Unannounced inspections of Indian pharma plants by US FDA hit 87% - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVlISk5leG53dGNwcW5Rb2RoM25DcVRSbmFvMzhucWt1YVZLbGZlTi1wbzFjZTFfWmNoSlBHVnJFaFhkZWJKNlhpZ3Q1b2NWemVzakFrZFJHc1N0dm9NcFpGY01YTUdpdjRpU29QbjJGSTBtLWtRSEF5ODBoeHlWbmVCSnE5TDdrQ2RzcTZuR2tLUlc5WVhMWUVSRFFiY3ZESWV5a0RBMU5pNnFsV3BqVEEydHhDWWVrRHJGUXhCWVFFOXk2Yk9jbFVoTmnSAdIBQVVfeXFMTjlwbTFjcENKaldUQnA3WVRMdml2X2dmcFRtLXJJdEhCcVVxWFFhZjFPSUtRWndsOUEwWTNuNDZGcWNPRU1sQUFaU09MdFdrT3NQM1lBeTdBTXhrMi1pMXlhMXg0b0J5WGhDNzNLYTF1MHNmeGFVOEh5di1iZTJYLTZZSldQS3BHU3otN0NDZWVNaXZfY0x1YVdMRjhCYWtoNm5HaHMwcGZkX2todjRvT3o3eGh5cDZ3YWk4UUNoWnZBZHBPNjhxMV9NSnVoTlhaVGJB?oc=5",
-      "published": "Fri, 25 Dec 2026 18:36:46 GMT",
-      "source": "Business Standard",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 4.2
-    },
-    {
-      "title": "Polyimide Varnish Coating Market Demand to Accelerate by 2035 as Semiconductor Fabrication Expands - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2cwUlBrQmVJVEV0b2N1aElQNFNWYllVUlRYUHAza1ZpVjhqUzZUQjJ3ZFNBSTJRSDFxUS1YNEozdkNvRC00dGxRUXBId3pSblg3ZkF6MEt2aFVRSEpjSlR6N0NsQWJtWC0zdXRBaWxBS2FRUGo4VUVpbmJ3RGJIVlVUYlZBN3JJam9IQWRTdktKT0xGUkp5ekJTMEdOUTNRZDVrcGRFQXB2UjV0cFRGZlBPNDBWTWpDWDRDN1QwX3NzQ0toTDFN?oc=5",
-      "published": "Fri, 25 Dec 2026 03:16:17 GMT",
-      "source": "IndexBox",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 19.5
-    },
-    {
-      "title": "Gold price fall raises risks for NBFCs with exposure to gold loans - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc002YmN1UkdhZ1BQTVhIbFB3U3VrQ1ZYVUhQOFUxbEZQUGR5T0luNkt4UDU3Qnp6OXVqcmVYNkJxcU5nUkFMZ3NYQmNHcE9zS0VzNDFUSnRIWW5EQjBDWWlWQko3Z3JmMTF6aGhFVEgzYXQ2TmFtbGxhTEFQVERSRnAxTUJOQldaelRWR1R6NWdyOEd5ckhBNzZVa09JQnZEYUp4TEppZFBNcF9QYVV5WTF1bXNoR0FTZG9HcHdZTnhPMk90c01Eakt3MTItUdIB0wFBVV95cUxPSHhEYkg1VWtiejBHVEE3XzVDU0wwOHFxU1pVcldCM1lILTJyN1htWnRGckVkSmZYUzk4ajVheDdIbHk3UVY4YjdZWUktcHFhUHZQRTVINE9XRnB6NTdUU2VFS3QxcUpJLXVRbW1BVWh2LXFoN085R0xsT09qaE0yWERScUY5a0EwTHFGcVJ4ck93Y0dvRWYzNnBMMFhadDhPdnlNUVNiUUpzMjVXTHZSZ0hmSlV6T2hwSllfaVZsMVVpcmxqdlg5a0Nab0RQREtqUVpV?oc=5",
-      "published": "Fri, 25 Dec 2026 12:33:39 GMT",
-      "source": "Business Standard",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 10.2
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -200,56 +157,6 @@
       "fresh_count": 0
     },
     {
-      "industry": "Electronics & Semiconductors",
-      "score": 49,
-      "article_count": 3,
-      "trigger_count": 4,
-      "triggers": [
-        "CAPEX",
-        "TRADE"
-      ],
-      "evidence": [
-        {
-          "title": "Outlook 2026: India’s semiconductor push clears capacity hurdle; next phase must ensure buyers and supply chains - YourStory.com",
-          "source": "YourStory.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSF9rX2NMZjRTSWxSNzZrZ25MSVlKbEd1V1lXX0hsWlQ0ZURTZFVrc0QtYmRfeGhma0w4S0tRYURsMDlMV29PSGhvTF9GMlh6dGdkaFVMemFNRVlvN1VwM2E0d0pyYVR5MEtVM0dMdlc1MmIwUXY3algzNGkwYVNDYnVxdXBIN0RnZWNHS2pON01Jdw?oc=5",
-          "triggers": [
-            "CAPEX",
-            "TRADE"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Rising FDI investments expediting the Semiconductor industry in India - IBEF",
-          "source": "IBEF",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2FSZGJoVUlMajhKMEN3MDJOdVhlTFBYN3h1UXpLd2loN0pSZGF0WmJROU5vY0lmSDNmQ3pYdHMteFlwWVBxVGdiM20xV0xlOVZOSHFxWk1QMS13dHBXNUFnQUhkcWdqMGhCTnpfTnpJQ1hLTDRtUnB3d3FRSjVNYTdnVk9IbEFmazQ0Q3AxTEdaWTlwLTFCWGhyOV8?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India's Semiconductor Sector: Three New Plants Get Approved - India Briefing",
-          "source": "India Briefing",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG5UU21TV3dYeFYyaG5rcG5XWjB4RXlaV1ZrRjBwTHhQNlZPMGd5cTRsWWRsemYwQVE4dUw0Z2tHcHNXc29wZktnZG14b2h4cGwtaTc1WGgyRHZveFk1bkt4NzRUbnpqcndEWV80aERrNGZsOTdFU2d6MjhJbVViR3UzN3VkcG8zVkg0WG1MaWF5NkNWWDZsSFBKNWpyaEtYUV9hVmdwNGlzc3k1Yk9pVmlYNVU?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX, TRADE; 3 distinct story clusters; 3 independent sources.",
-      "source_count": 3,
-      "story_clusters": 3,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Power & Grid",
       "score": 48,
       "article_count": 3,
@@ -260,20 +167,20 @@
       ],
       "evidence": [
         {
-          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        },
-        {
           "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
           "source": "PR Newswire",
           "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
           "triggers": [
             "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
+          "triggers": [
+            "CAPEX"
           ],
           "companies": []
         },
@@ -331,6 +238,46 @@
       "confidence": "medium",
       "watch": "MONITOR",
       "reason": "Cross-signal CAPEX, POLICY; 2 distinct story clusters; 2 independent sources.",
+      "source_count": 2,
+      "story_clusters": 2,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Pharma & Healthcare",
+      "score": 36,
+      "article_count": 2,
+      "trigger_count": 2,
+      "triggers": [
+        "CAPEX",
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "USFDA Seeks Indian Pharma Help For Cancer Drug Shortage - Kotak Neo",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSVR6bWowUjNWZWI5S0tmZmNoUnpzaV83VHZDSXdyQmM1LUJ2djRCUmFzOXRoZ0lpenlhb3N6WXREOEtTcU9RZ3VjaW4xUkV0SGVIUWVEME9KRUlvMGNwbmktMi1aNGFMWlVvV3hMQlBZUFhKWnNTY2V5X3Q4RlRvMEtXWC10VHJNYnJYc2FEZVRWbGNzSkpVbmhtMGVZcWc?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Foreign Investment Prospects in India's Pharmaceutical Industry - India Briefing",
+          "source": "India Briefing",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5LNm05WUlWaGNZU1lRZDF6UG4xR1Vsb0hsZFphdUFYelBIZTkzRF84MFVDQV9rZE1VWFN4YmJsUjZ0YWoxaFBidXBtSTJmMHZMdUEwR1BjbElrQkhxZ21rcy1WTmI2eWJETHVUN0pLWEtCZEp5N05zeWFTNllGaGgzU3ZrVlJKN1Z5c0lfUjNnQWF4ckxoSzF0VVJPaE5GbGdrRzA1LS1MVzMzUXZF?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "medium",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX, PRICING; 2 distinct story clusters; 2 independent sources.",
       "source_count": 2,
       "story_clusters": 2,
       "companies": [],
@@ -412,6 +359,36 @@
       "fresh_count": 0
     },
     {
+      "industry": "Electronics & Semiconductors",
+      "score": 18,
+      "article_count": 1,
+      "trigger_count": 1,
+      "triggers": [
+        "CAPEX"
+      ],
+      "evidence": [
+        {
+          "title": "Cabinet Approves Over INR 3,900 Crore Semiconductor Units, Boosts Mini/Micro LED Manufacturing - Energetica India Magazine",
+          "source": "Energetica India Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc2hQU0VvanJUWGVUbXJiSy1YWFh2dWFJc0gtdGxKaWJVTUFDalViVm5qUkhMeWo2UmNRbWw3bldTTnJNQlBBN2VpV3lEazBTaWg0amtYQ3pGb2pfbks5TXF4T3pmSFpmQXlsV2VBczlmR0hlbnVpOUF4aVNhcjlnUktMc2RhbjFxUlFjOHV2Y1lrbzg0YWdBcXdSOWJvOXNXenNTNUxkSVNLcGNIRjVQTzhCc1MzWFJBb2NUTmFzWDBuUHl5VFlucA?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
+      "source_count": 1,
+      "story_clusters": 1,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 0
+    },
+    {
       "industry": "Auto & Components",
       "score": 18,
       "article_count": 1,
@@ -440,37 +417,6 @@
         "Repeated sector-specific change evidence warrants company-level verification."
       ],
       "fresh_count": 0
-    },
-    {
-      "industry": "Pharma & Healthcare",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
-      "triggers": [
-        "CAPEX"
-      ],
-      "evidence": [
-        {
-          "title": "Foreign Investment Prospects in India's Pharmaceutical Industry - India Briefing",
-          "source": "India Briefing",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5LNm05WUlWaGNZU1lRZDF6UG4xR1Vsb0hsZFphdUFYelBIZTkzRF84MFVDQV9rZE1VWFN4YmJsUjZ0YWoxaFBidXBtSTJmMHZMdUEwR1BjbElrQkhxZ21rcy1WTmI2eWJETHVUN0pLWEtCZEp5N05zeWFTNllGaGgzU3ZrVlJKN1Z5c0lfUjNnQWF4ckxoSzF0VVJPaE5GbGdrRzA1LS1MVzMzUXZF?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX; 1 distinct story clusters.",
-      "source_count": 1,
-      "story_clusters": 1,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-25T22:46:38.208999+00:00"
+  ]
 }
