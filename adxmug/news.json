@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI opens door for foreign litigation funders in banks’ overseas debt recovery - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdTFXenFnb1RFWUFLUXBUR0JZenpFdGRYc0NEZTF2clZFZThGUFZyQlJNdmp3WnJ4OHJLdlJxbzRHZ1ZDVW4xTGZMdUU2c29Bd25CR1J5RG9zMTNjZkdFTWsxM181SXVlY3gyNXA5SFpVREVkZkJUNTMtRWNxd3drS0VHNXd0Mi1uMXc2czVJYWFVNUdyVHNvY1Nac2MwbXdhdV9xU3E3SjlqeUREa0ZQM1VvT2RNS2o5dW45Y1pSY2dIR1hTQWNnZkpLajRiRHFzZkR5eHZ5Z1gwRldxX3dvUGpERnhjOWdfcXpWTmdSeFEwcWRZdUZj0gH8AUFVX3lxTE1CVUFwT1h1ajFSdTdGaHdBWUhwak9TQlEtTVcyX2VwQ1QydlN2a2dCOThnc0V0T2lZMFJVQWJ6OFlLNENud21qSzRjUjJsN2U2Z0wwbm1jaVZhVEc2OFF3VmNETl8ybnFMSVZ0cnhUV1g1Y2gycWtkR1REUG5Jd1dEZExHYy1HSjlwN2hKb1ZoNEtlNnJJTm1VVHVScnBIMWJCaTJnQkdBSTZaaTlXMlcwcFhqN1didW9jLU1lMEJVbnBxYmZpc1FzcDRFdDNlUE93dVJVVmgzR2hQYlM3U0tfRWRnT0VESlBuQ3JBQVI2Vkpnd1J0UjdISVhFQw?oc=5",
+      "published": "Sat, 26 Dec 2026 00:00:00 GMT",
+      "source": "The Economic Times",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 2.9
+    },
+    {
+      "title": "Polyimide Varnish Coating Market Demand to Accelerate by 2035 as Semiconductor Fabrication Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2cwUlBrQmVJVEV0b2N1aElQNFNWYllVUlRYUHAza1ZpVjhqUzZUQjJ3ZFNBSTJRSDFxUS1YNEozdkNvRC00dGxRUXBId3pSblg3ZkF6MEt2aFVRSEpjSlR6N0NsQWJtWC0zdXRBaWxBS2FRUGo4VUVpbmJ3RGJIVlVUYlZBN3JJam9IQWRTdktKT0xGUkp5ekJTMEdOUTNRZDVrcGRFQXB2UjV0cFRGZlBPNDBWTWpDWDRDN1QwX3NzQ0toTDFN?oc=5",
+      "published": "Fri, 25 Dec 2026 03:16:17 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 23.7
+    },
+    {
+      "title": "Unannounced inspections of Indian pharma plants by US FDA hit 87% - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVlISk5leG53dGNwcW5Rb2RoM25DcVRSbmFvMzhucWt1YVZLbGZlTi1wbzFjZTFfWmNoSlBHVnJFaFhkZWJKNlhpZ3Q1b2NWemVzakFrZFJHc1N0dm9NcFpGY01YTUdpdjRpU29QbjJGSTBtLWtRSEF5ODBoeHlWbmVCSnE5TDdrQ2RzcTZuR2tLUlc5WVhMWUVSRFFiY3ZESWV5a0RBMU5pNnFsV3BqVEEydHhDWWVrRHJGUXhCWVFFOXk2Yk9jbFVoTmnSAdIBQVVfeXFMTjlwbTFjcENKaldUQnA3WVRMdml2X2dmcFRtLXJJdEhCcVVxWFFhZjFPSUtRWndsOUEwWTNuNDZGcWNPRU1sQUFaU09MdFdrT3NQM1lBeTdBTXhrMi1pMXlhMXg0b0J5WGhDNzNLYTF1MHNmeGFVOEh5di1iZTJYLTZZSldQS3BHU3otN0NDZWVNaXZfY0x1YVdMRjhCYWtoNm5HaHMwcGZkX2todjRvT3o3eGh5cDZ3YWk4UUNoWnZBZHBPNjhxMV9NSnVoTlhaVGJB?oc=5",
+      "published": "Fri, 25 Dec 2026 18:36:46 GMT",
+      "source": "Business Standard",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 8.3
+    }
+  ],
   "opportunities": [
     {
       "industry": "Banking & Financials",
@@ -418,5 +461,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-26T02:55:39.885729+00:00"
 }
