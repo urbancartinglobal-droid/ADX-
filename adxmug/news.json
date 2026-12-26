@@ -6,9 +6,23 @@
   "articles": [],
   "landed": [
     {
+      "title": "Indian Railways Ran Safer, Faster Trains Powered By Rs 2.93L Cr Investment In 2026 - The Financial World",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHZjdjJyOTJ0Sm4xb1h3Q29TOHl4UkktU2dnZmdhME8xeEpqbHVJNUlBZTFMWC12VEs0NkdVMjN4Y2RsN1Z6TWRUbEJPVTB5OU9RR0Rnc1FoTk1GRDNtRDdBLVM4VUJLbk9CS19iaWhRQXRnYnRkLUc2VlNMYnRuYVRzWGRTV0owQ29IeU5YTmtzWldsTGdfc0FFbThOU3FQOHBZZ0NmRElLYkhBaXhpN2pDNG9zcjA?oc=5",
+      "published": "Sat, 26 Dec 2026 17:15:11 GMT",
+      "source": "The Financial World",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 3.6
+    },
+    {
       "title": "US FDA Unannounced Inspections of Indian Pharma Plants Surge to 87% Amid Rising Share of Official Action Classifications - drugscontrol.org",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xM21uQTZVaXpMeE1Ea2ZLWVBYcndBeEVjRmNKMFd4ZGdxb29qdW1KN1dPeDlDcXVuNTFfUTJVSXhrbTNha1k3b2lSNnNRdU5iT1NkTmVrRlpDZDBNNjVZSThnWQ?oc=5",
-      "published": "Sat, 26 Dec 2026 12:08:53 GMT",
+      "published": "Sat, 26 Dec 2026 12:08:24 GMT",
       "source": "drugscontrol.org",
       "sector": "Pharma & Healthcare",
       "triggers": [
@@ -17,21 +31,7 @@
       "label": "GLOBAL",
       "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 4.1
-    },
-    {
-      "title": "RBI opens door for foreign litigation funders in banks’ overseas debt recovery - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdTFXenFnb1RFWUFLUXBUR0JZenpFdGRYc0NEZTF2clZFZThGUFZyQlJNdmp3WnJ4OHJLdlJxbzRHZ1ZDVW4xTGZMdUU2c29Bd25CR1J5RG9zMTNjZkdFTWsxM181SXVlY3gyNXA5SFpVREVkZkJUNTMtRWNxd3drS0VHNXd0Mi1uMXc2czVJYWFVNUdyVHNvY1Nac2MwbXdhdV9xU3E3SjlqeUREa0ZQM1VvT2RNS2o5dW45Y1pSY2dIR1hTQWNnZkpLajRiRHFzZkR5eHZ5Z1gwRldxX3dvUGpERnhjOWdfcXpWTmdSeFEwcWRZdUZj0gH8AUFVX3lxTE1CVUFwT1h1ajFSdTdGaHdBWUhwak9TQlEtTVcyX2VwQ1QydlN2a2dCOThnc0V0T2lZMFJVQWJ6OFlLNENud21qSzRjUjJsN2U2Z0wwbm1jaVZhVEc2OFF3VmNETl8ybnFMSVZ0cnhUV1g1Y2gycWtkR1REUG5Jd1dEZExHYy1HSjlwN2hKb1ZoNEtlNnJJTm1VVHVScnBIMWJCaTJnQkdBSTZaaTlXMlcwcFhqN1didW9jLU1lMEJVbnBxYmZpc1FzcDRFdDNlUE93dVJVVmgzR2hQYlM3U0tfRWRnT0VESlBuQ3JBQVI2Vkpnd1J0UjdISVhFQw?oc=5",
-      "published": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "source": "The Economic Times",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 16.3
+      "freshness_hours": 8.7
     }
   ],
   "opportunities": [
@@ -448,5 +448,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-26T16:16:53.861987+00:00"
+  "landed_updated_utc": "2026-12-26T20:48:51.876925+00:00"
 }
