@@ -1,39 +1,10 @@
 {
-  "updated_utc": "2026-12-27T13:20:23.738795+00:00",
+  "updated_utc": "2026-12-27T22:17:47.973637+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Silicon Tetrachloride Compound Market Demand to Advance by 2035 as Semiconductor and Solar Capacity Expands - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGJfR2dpNF9VcWk0TG0zQnBsZTZFcUxpazBHVGtkUjVVbkpiVUhiRzd2VHZSM0VWRDg1a3JVdXYxbHBlVms5Q0pnSDYxTHpETHpCWnpaTFBJZ2RmMGlLaksxazNFSEUtWEFYOEp2UkRBMGVNajVuTllCdmlzSGZVNEhsMVp4TU5OZzlZTXhVNjRwbTVtR2Y1dGtQeHBoRm5uRFpsWkdjakM1MDAyaGpSOFl1bC1kWHVvUW9MeWtmM1BYQkRHNG5Ua0FmZ19oRDBaMVJJ?oc=5",
-      "published": "Sun, 27 Dec 2026 15:06:20 GMT",
-      "source": "IndexBox",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 4.6
-    },
-    {
-      "title": "Vande Bharat Sleeper expands Indian Railways in 2026 - Urban Acres",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50QUs4ckdIdUo5X3c1OVhRVFN2V3dPWHFqWWNQNXNIWFl3QUJGLTctc1FSZ3ZCRm9qNUNlZ01JUTBUQXJMSlFEYk1BSnhEYmpodDFSeEdkX2VxWGxacHU2V2lKYTk0ci1EZVlzaGtrZFp2Q185X20tNGJn?oc=5",
-      "published": "Sun, 27 Dec 2026 14:51:34 GMT",
-      "source": "Urban Acres",
-      "sector": "Rail & Infrastructure",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
-      "freshness_hours": 4.8
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -187,20 +158,20 @@
       ],
       "evidence": [
         {
-          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        },
-        {
           "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
           "source": "PR Newswire",
           "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
           "triggers": [
             "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
+          "triggers": [
+            "CAPEX"
           ],
           "companies": []
         },
@@ -369,36 +340,6 @@
       "fresh_count": 0
     },
     {
-      "industry": "Auto & Components",
-      "score": 18,
-      "article_count": 1,
-      "trigger_count": 1,
-      "triggers": [
-        "POLICY"
-      ],
-      "evidence": [
-        {
-          "title": "Full List of Approvals Released: PLI Scheme for Automobile and Auto Components Industry - India Briefing",
-          "source": "India Briefing",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEZqRXlMSEtSSTMwbWpIRjcxMEJ3cW11XzFlZ1R1c0FUVTVHRi1YalpCQlFiMVVQOU5XcDRoT2pINmdfSnJybTZUZHE2MDJIY2wzY1VQaGU3TjNXMDJXbWM4RmQxRG1tZ0xJZFJFcDM5MGo4X2xRTkpBa1VmcVNOOTZMbEp0bTM5OG81cmVLdm9rLWl1ZDVSWXdNOV9EcVlIb0FsdTJMT1QyWXNFVl9XUk12WWlrenpGOXdNTmctMHJJaGRuOXFReVhGNWNTeVN0Y0t6T09Ecw?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "low",
-      "watch": "MONITOR",
-      "reason": "Cross-signal POLICY; 1 distinct story clusters.",
-      "source_count": 1,
-      "story_clusters": 1,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Pharma & Healthcare",
       "score": 18,
       "article_count": 1,
@@ -427,7 +368,22 @@
         "Repeated sector-specific change evidence warrants company-level verification."
       ],
       "fresh_count": 0
+    },
+    {
+      "industry": "Auto & Components",
+      "score": 0,
+      "article_count": 0,
+      "trigger_count": 0,
+      "triggers": [],
+      "evidence": [],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
+      "source_count": 0,
+      "story_clusters": 0,
+      "companies": [],
+      "connections": [],
+      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-27T19:40:09.249346+00:00"
+  ]
 }
