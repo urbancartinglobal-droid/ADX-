@@ -4,7 +4,50 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Titanium Targets Market Demand Rises Toward 2035 as Semiconductor Fabrication Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUlhUVpJLXRqd0d2cUNuYm9tMEJCdGVuVkstZC1YZFJ4U0Y0ME1NQnBxeEdDSmV1alY0b29icWtrdWowa2Frd3BvRW0wM0lSa3Y4ZGk3VHdORjhGMW5TVkFDVF9HZXRIOXcyMnduYTUzWlphSlVCeWhfejh5QnIxY0pEZ3VhU2U0UjJYU2xqZ21ObWo5c0x0emlJWU1mb0k1aGhSN3VzTkpOMkxQT2N6bTRud0JrUQ?oc=5",
+      "published": "Sat, 26 Dec 2026 20:41:27 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 3.9
+    },
+    {
+      "title": "Indian Railways Ran Safer, Faster Trains Powered By Rs 2.93L Cr Investment In 2026 - The Financial World",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHZjdjJyOTJ0Sm4xb1h3Q29TOHl4UkktU2dnZmdhME8xeEpqbHVJNUlBZTFMWC12VEs0NkdVMjN4Y2RsN1Z6TWRUbEJPVTB5OU9RR0Rnc1FoTk1GRDNtRDdBLVM4VUJLbk9CS19iaWhRQXRnYnRkLUc2VlNMYnRuYVRzWGRTV0owQ29IeU5YTmtzWldsTGdfc0FFbThOU3FQOHBZZ0NmRElLYkhBaXhpN2pDNG9zcjA?oc=5",
+      "published": "Sat, 26 Dec 2026 17:15:11 GMT",
+      "source": "The Financial World",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 7.4
+    },
+    {
+      "title": "US FDA Unannounced Inspections of Indian Pharma Plants Surge to 87% Amid Rising Share of Official Action Classifications - drugscontrol.org",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xM21uQTZVaXpMeE1Ea2ZLWVBYcndBeEVjRmNKMFd4ZGdxb29qdW1KN1dPeDlDcXVuNTFfUTJVSXhrbTNha1k3b2lSNnNRdU5iT1NkTmVrRlpDZDBNNjVZSThnWQ?oc=5",
+      "published": "Sat, 26 Dec 2026 12:08:24 GMT",
+      "source": "drugscontrol.org",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 12.5
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -409,5 +452,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-27T00:38:16.386489+00:00"
 }
