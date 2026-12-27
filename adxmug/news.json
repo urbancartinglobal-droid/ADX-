@@ -6,23 +6,9 @@
   "articles": [],
   "landed": [
     {
-      "title": "RBI mandates Rs 100 daily compensation for delayed digital payment reversals - News Karnataka",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVc4bXZoSkxQVlJLUEpIUnY0bDl3elE4QVl3LWdfa3l6LXJ3VFVaanRfNHlhWG9XTTJFVVNsNkpqVWZPeTdBVE1zSUlRcWEtRXZBTTdPdEN4RWprMjRFcGNKY3NEMXhhaW5PZjJHRFFzZ3lXR2E5TThySVNHaEk0bjhiQS1OV3VORmZ0aVVrM0xQd3hWTVIwX0FzeWxGbHlDbldyU1FqdnZpSGtFdEhzRFpqUk90LTlLdTVTTQ?oc=5",
-      "published": "Sun, 27 Dec 2026 10:38:32 GMT",
-      "source": "News Karnataka",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 3.9
-    },
-    {
-      "title": "Titanium Targets Market Demand Rises Toward 2035 as Semiconductor Fabrication Expands - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUlhUVpJLXRqd0d2cUNuYm9tMEJCdGVuVkstZC1YZFJ4U0Y0ME1NQnBxeEdDSmV1alY0b29icWtrdWowa2Frd3BvRW0wM0lSa3Y4ZGk3VHdORjhGMW5TVkFDVF9HZXRIOXcyMnduYTUzWlphSlVCeWhfejh5QnIxY0pEZ3VhU2U0UjJYU2xqZ21ObWo5c0x0emlJWU1mb0k1aGhSN3VzTkpOMkxQT2N6bTRud0JrUQ?oc=5",
-      "published": "Sat, 26 Dec 2026 20:41:27 GMT",
+      "title": "Silicon Tetrachloride Compound Market Demand to Advance by 2035 as Semiconductor and Solar Capacity Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGJfR2dpNF9VcWk0TG0zQnBsZTZFcUxpazBHVGtkUjVVbkpiVUhiRzd2VHZSM0VWRDg1a3JVdXYxbHBlVms5Q0pnSDYxTHpETHpCWnpaTFBJZ2RmMGlLaksxazNFSEUtWEFYOEp2UkRBMGVNajVuTllCdmlzSGZVNEhsMVp4TU5OZzlZTXhVNjRwbTVtR2Y1dGtQeHBoRm5uRFpsWkdjakM1MDAyaGpSOFl1bC1kWHVvUW9MeWtmM1BYQkRHNG5Ua0FmZ19oRDBaMVJJ?oc=5",
+      "published": "Sun, 27 Dec 2026 15:06:20 GMT",
       "source": "IndexBox",
       "sector": "Electronics & Semiconductors",
       "triggers": [
@@ -31,7 +17,21 @@
       "label": "GIGA+",
       "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 17.8
+      "freshness_hours": 4.6
+    },
+    {
+      "title": "Vande Bharat Sleeper expands Indian Railways in 2026 - Urban Acres",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50QUs4ckdIdUo5X3c1OVhRVFN2V3dPWHFqWWNQNXNIWFl3QUJGLTctc1FSZ3ZCRm9qNUNlZ01JUTBUQXJMSlFEYk1BSnhEYmpodDFSeEdkX2VxWGxacHU2V2lKYTk0ci1EZVlzaGtrZFp2Q185X20tNGJn?oc=5",
+      "published": "Sun, 27 Dec 2026 14:51:34 GMT",
+      "source": "Urban Acres",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 4.8
     }
   ],
   "opportunities": [
@@ -429,5 +429,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-27T14:30:00.158133+00:00"
+  "landed_updated_utc": "2026-12-27T19:40:09.249346+00:00"
 }
