@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI mandates Rs 100 daily compensation for delayed digital payment reversals - News Karnataka",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVc4bXZoSkxQVlJLUEpIUnY0bDl3elE4QVl3LWdfa3l6LXJ3VFVaanRfNHlhWG9XTTJFVVNsNkpqVWZPeTdBVE1zSUlRcWEtRXZBTTdPdEN4RWprMjRFcGNKY3NEMXhhaW5PZjJHRFFzZ3lXR2E5TThySVNHaEk0bjhiQS1OV3VORmZ0aVVrM0xQd3hWTVIwX0FzeWxGbHlDbldyU1FqdnZpSGtFdEhzRFpqUk90LTlLdTVTTQ?oc=5",
+      "published": "Sun, 27 Dec 2026 10:38:32 GMT",
+      "source": "News Karnataka",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 3.9
+    },
+    {
+      "title": "Titanium Targets Market Demand Rises Toward 2035 as Semiconductor Fabrication Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUlhUVpJLXRqd0d2cUNuYm9tMEJCdGVuVkstZC1YZFJ4U0Y0ME1NQnBxeEdDSmV1alY0b29icWtrdWowa2Frd3BvRW0wM0lSa3Y4ZGk3VHdORjhGMW5TVkFDVF9HZXRIOXcyMnduYTUzWlphSlVCeWhfejh5QnIxY0pEZ3VhU2U0UjJYU2xqZ21ObWo5c0x0emlJWU1mb0k1aGhSN3VzTkpOMkxQT2N6bTRud0JrUQ?oc=5",
+      "published": "Sat, 26 Dec 2026 20:41:27 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 17.8
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -399,5 +428,6 @@
       ],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-27T14:30:00.158133+00:00"
 }
