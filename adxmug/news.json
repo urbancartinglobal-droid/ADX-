@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "India’s semiconductor push opens opportunities for specialty chemical and advanced polymer manufacturers - ET Chemicals",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOS3JEUmU2X3A3NU5pTVk5VnpwbUpSZ0hRYVV1ZEtmYXRyaGJUTkZTbGIwcDBKcnpFSVpzcDB3UU04X1h4S2gxQlNZWi13Wkl1c0JxR3MzZDBFVGRybEdtR2lJVDB6NDE4SnRONV9WMWczWDdhU1RpZHl2LTJWNDdFNHUwZ3VGaDBFaEdUWngxd1hXWmkwNVFEVjhTRFRFUzBrOEN2SmJaaUphdzJMT2ZRV204M1BnVlR5NEtQRlJpOFplbExiUGVUUUlyX3pWTmwyUkxnNlprRWluc2RRTHlMOWNVSzZIejM1NTk1U251QzgxVVdIUVV5V1JMemdaWDhNc0NXbXdvV1U1Ykx4eWVQNW1rSW5qeU1K0gGYAkFVX3lxTE5LckRSZTZfcDc1TmlNWTlWenBtSlJnSFFhVXVkS2ZhdHJoYlRORlNsYjBwMEpyekVJWnNwMHdRTThfWHhLaDFCU1laLXdaSXVzQnFHczNkMEVUZHJsR21HaUlUMHo0MThKdE41X1YxZzNYN2FTVGlkeXYtMlY0N0U0dTBndUZoMEVoR1RaeDF3WFdaaTA1UURWOFNEVEVTMGs4Q3ZKYlppSmF3MkxPZlFXbTgzUGdWVHk0S1BGUmk4WmVsTGJQZVRRSXJfelZObDJSTGc2WmtFaW5zZFFMeUw5Y1VLNkh6MzU1OTVTbnVDODFVV0hRVXlXUkx6Z1pYOE1zQ1dtd29XVTViTHh5ZVA1bWtJbmp5TUo?oc=5",
+      "published": "Sun, 27 Dec 2026 17:43:39 GMT",
+      "source": "ET Chemicals",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 6.0
+    },
+    {
+      "title": "Indian Railways expands services and safety systems in 2026 - Urban Acres",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50QUs4ckdIdUo5X3c1OVhRVFN2V3dPWHFqWWNQNXNIWFl3QUJGLTctc1FSZ3ZCRm9qNUNlZ01JUTBUQXJMSlFEYk1BSnhEYmpodDFSeEdkX2VxWGxacHU2V2lKYTk0ci1EZVlzaGtrZFp2Q185X20tNGJn?oc=5",
+      "published": "Sun, 27 Dec 2026 14:51:34 GMT",
+      "source": "Urban Acres",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 8.9
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -385,5 +414,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-27T23:44:55.924054+00:00"
 }
