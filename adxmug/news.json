@@ -4,7 +4,36 @@
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [],
+  "landed": [
+    {
+      "title": "PM Modi launches HCL-Foxconn semiconductor unit in UP, says India moving towards chip self-reliance - DD News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHZTOHFWak11cXBub0lwX0k2azVXbFhwa1NBOFhFR1ZJTVU4Qm1kTlhWT01FalRNZk1PWFFHUV9rSjRPOTViNnBCbkU4SHVWbWZHRFRnNFJwWnhQdWdTVEd6VXJUTkhFNVMwTmRwclEtYlktNW9jcllfUXREUGVORnp4TFE5T0VsRW03cWZEZlltTF9TX2wySFJHQkhRT0RlWU5vZVFrTFZLb3hvUkU2bGxETzdCUkJ6SjFnU1JVYjBIUQ?oc=5",
+      "published": "Mon, 28 Dec 2026 14:05:05 GMT",
+      "source": "DD News",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 3.6
+    },
+    {
+      "title": "Olam Agri invests US$75 Million in new ethanol distillery and sugar production expansion in Maharashtra - FoodTechBiz",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZGQtc0htZ3pLZG13eldoaFM4NmJoVkF4b3Z1TnAxeDcyR1JudWZJVFladElfcGNHWldLZVBZM1EtWS1Uemg4T25leWFhejB3bzVrZjhZbE9PUWlJdlkxRnJsSTdJeUwwVGNjQTBQV0hXSUhockF6blU0MTNTd2lULWNuTDlIMnBFaXd0REZLS2gxRF82RWVtRWRLX1pPc2RCSGc5R2RSYUtDLWpzOE5ZWEhBMXJ0amVTOVNFZEk1TTRqNVBUaXhtM0VBTnBuTi1kRDU2NWZqOGl0NU9BRnplVdIB7gFBVV95cUxPQ1JyT0ozVWRPWEhnWTB5M2VDcTJrS21yOWM2NUpfckxWd2NKa3hlQVg4eFB0UEd2dnhvZXd4M09OX3V6UWhYZnpnOUw1Um0wZXBiTmJ3cXl1Z3IyUm5WOENkaXR4dUswZEhaV2hsMzJxZjBtbjdoRExua05yb3BPWXlFb21GcFhwLVYzQ0poZVNpNVZLRDdIQ1FJMkRqOXUyR0p2TTFDTnhacU5GVlVCdWw0WXpVV09FazhTU2tIbzJPY0kzT3YxVzBQSk45SGtSS01ROHhBeURCaTJaUzBjbmVtcnRGcmNTRDBSOXpB?oc=5",
+      "published": "Mon, 28 Dec 2026 05:26:37 GMT",
+      "source": "FoodTechBiz",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 12.2
+    }
+  ],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -385,5 +414,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-28T17:40:38.882590+00:00"
 }
