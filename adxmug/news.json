@@ -6,18 +6,18 @@
   "articles": [],
   "landed": [
     {
-      "title": "India’s semiconductor push opens opportunities for specialty chemical and advanced polymer manufacturers - ET Chemicals",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOS3JEUmU2X3A3NU5pTVk5VnpwbUpSZ0hRYVV1ZEtmYXRyaGJUTkZTbGIwcDBKcnpFSVpzcDB3UU04X1h4S2gxQlNZWi13Wkl1c0JxR3MzZDBFVGRybEdtR2lJVDB6NDE4SnRONV9WMWczWDdhU1RpZHl2LTJWNDdFNHUwZ3VGaDBFaEdUWngxd1hXWmkwNVFEVjhTRFRFUzBrOEN2SmJaaUphdzJMT2ZRV204M1BnVlR5NEtQRlJpOFplbExiUGVUUUlyX3pWTmwyUkxnNlprRWluc2RRTHlMOWNVSzZIejM1NTk1U251QzgxVVdIUVV5V1JMemdaWDhNc0NXbXdvV1U1Ykx4eWVQNW1rSW5qeU1K0gGYAkFVX3lxTE5LckRSZTZfcDc1TmlNWTlWenBtSlJnSFFhVXVkS2ZhdHJoYlRORlNsYjBwMEpyekVJWnNwMHdRTThfWHhLaDFCU1laLXdaSXVzQnFHczNkMEVUZHJsR21HaUlUMHo0MThKdE41X1YxZzNYN2FTVGlkeXYtMlY0N0U0dTBndUZoMEVoR1RaeDF3WFdaaTA1UURWOFNEVEVTMGs4Q3ZKYlppSmF3MkxPZlFXbTgzUGdWVHk0S1BGUmk4WmVsTGJQZVRRSXJfelZObDJSTGc2WmtFaW5zZFFMeUw5Y1VLNkh6MzU1OTVTbnVDODFVV0hRVXlXUkx6Z1pYOE1zQ1dtd29XVTViTHh5ZVA1bWtJbmp5TUo?oc=5",
-      "published": "Sun, 27 Dec 2026 17:43:39 GMT",
-      "source": "ET Chemicals",
-      "sector": "Chemicals & Materials",
+      "title": "Singapore Semiconductor Industry Gains Momentum as New Investments Strengthen Global Chip Supply Chains - businessnewsthisweek.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0lVdlg4OGxYTXA0VFliekg5bTNobEpIRHVLaG1FUm56WWhSNEluODQzSFpoczJ1bHVFSFpydy1iWTB5dlRLM3k4aGVNX2dRQ2NfMW1rVkd1Mi0weEd1d09OM2FvQWFhbXN1X2daeGtkV20tRVR5b0tBQ2xvbXNrb2EwUTVRQktyeTl6Z0J0UTB3ZVItTWdidjNGN0xvU1NTRm1JbEg0TkNSTHFOU1duS2F5N3owT0JEN3NtTERTSllTZUpvZHlxdHFla2NFUmxXZE4yUTJDOXl3YjEtbnpn?oc=5",
+      "published": "Mon, 28 Dec 2026 06:05:20 GMT",
+      "source": "businessnewsthisweek.com",
+      "sector": "Electronics & Semiconductors",
       "triggers": [
         "MATERIAL CHANGE"
       ],
       "label": "GIGA+",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 6.0
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 0.0
     },
     {
       "title": "Indian Railways expands services and safety systems in 2026 - Urban Acres",
@@ -31,7 +31,7 @@
       "label": "MACRO",
       "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
-      "freshness_hours": 8.9
+      "freshness_hours": 15.3
     }
   ],
   "opportunities": [
@@ -415,5 +415,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-27T23:44:55.924054+00:00"
+  "landed_updated_utc": "2026-12-28T06:07:41.875345+00:00"
 }
