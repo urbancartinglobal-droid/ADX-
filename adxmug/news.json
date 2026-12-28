@@ -1,39 +1,10 @@
 {
-  "updated_utc": "2026-12-27T22:17:47.973637+00:00",
+  "updated_utc": "2026-12-28T06:38:55.808367+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
   "articles": [],
-  "landed": [
-    {
-      "title": "Singapore Semiconductor Industry Gains Momentum as New Investments Strengthen Global Chip Supply Chains - businessnewsthisweek.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0lVdlg4OGxYTXA0VFliekg5bTNobEpIRHVLaG1FUm56WWhSNEluODQzSFpoczJ1bHVFSFpydy1iWTB5dlRLM3k4aGVNX2dRQ2NfMW1rVkd1Mi0weEd1d09OM2FvQWFhbXN1X2daeGtkV20tRVR5b0tBQ2xvbXNrb2EwUTVRQktyeTl6Z0J0UTB3ZVItTWdidjNGN0xvU1NTRm1JbEg0TkNSTHFOU1duS2F5N3owT0JEN3NtTERTSllTZUpvZHlxdHFla2NFUmxXZE4yUTJDOXl3YjEtbnpn?oc=5",
-      "published": "Mon, 28 Dec 2026 06:05:20 GMT",
-      "source": "businessnewsthisweek.com",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 0.0
-    },
-    {
-      "title": "Indian Railways expands services and safety systems in 2026 - Urban Acres",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50QUs4ckdIdUo5X3c1OVhRVFN2V3dPWHFqWWNQNXNIWFl3QUJGLTctc1FSZ3ZCRm9qNUNlZ01JUTBUQXJMSlFEYk1BSnhEYmpodDFSeEdkX2VxWGxacHU2V2lKYTk0ci1EZVlzaGtrZFp2Q185X20tNGJn?oc=5",
-      "published": "Sun, 27 Dec 2026 14:51:34 GMT",
-      "source": "Urban Acres",
-      "sector": "Rail & Infrastructure",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
-      "freshness_hours": 15.3
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Sugar & Ethanol",
@@ -414,6 +385,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-28T06:07:41.875345+00:00"
+  ]
 }
