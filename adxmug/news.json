@@ -6,6 +6,20 @@
   "articles": [],
   "landed": [
     {
+      "title": "Sugarcane byproduct spillage raises road safety concerns near mills - ChiniMandi",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2lGN3g1Y2hpamdqcjBVTWNOYnJLdV9MTmMyZW1pcE5KNnVwS21BUjBQcC1OOXJFc25LTnBuYjdobk9PdmJYWm9XVWQ4SXNCekNuNEt3c3NYN0c5SjNYLXM3ZzZob3pWNzFHYjBxQWJNLWtVX0tLY01WMlZfZmNNSHpJdzBBTU5MeThsOU16M0FBY0Q2WExlT0cwaw?oc=5",
+      "published": "Tue, 29 Dec 2026 07:18:17 GMT",
+      "source": "ChiniMandi",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 10.6
+    },
+    {
       "title": "Delta Electronics Secures $400 Million Approval for Thailand Expansion, Strengthening AI and Data Centre Manufacturing Ecosystem. - CXO Digitalpulse",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSEVqRGFDSXZmQy1rbFJtUlQzdWtKSllxZWhCRkhIbnlJeGVKaU01bFZYUHFkbGdyd0pOcXc3U1FDa1EtdlhkMWg0WHM3UjNxN2JienR5ZUFVcGEwOTl6WlByZGN3NV9jajNfb1lETDhQMnBoY2ZIdVZmZVUwVk5SdEthVnRES3ZpMFBhX2xjd0NQVjk3aVFNcGd4NzBnOTJsWVkzanFIT25UVzAzMTJkWEItRHQxTlBlR1l5ZGJyWm9ZNGdyV0ZTWHBXaTEzY2lsMnFxODIteVM3Y3hiTWh2ZE9vNHRPWV80TnktMWpHUjk?oc=5",
       "published": "Tue, 29 Dec 2026 07:19:24 GMT",
@@ -17,21 +31,7 @@
       "label": "GIGA+",
       "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
-      "freshness_hours": 2.1
-    },
-    {
-      "title": "U.S. to Continue Preferential Tariff-Free Access for India's Generic Drugs and Pharmaceutical Ingredients - Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZWlrM3ZaekxSaFVzaHpaOHhHeUVLejdUNVZrVHN2V3JERWJpN2FJTWtPcmppU3pTT3EtZllqd0dVbmUzLXFPcmc4RzJYRTk1QnBaV183QmRoU3ZvamdTcVFCakwwck1Xa0RWa3hnZ0lfaVV5ZHZ3U2htVjU?oc=5",
-      "published": "Mon, 28 Dec 2026 17:08:00 GMT",
-      "source": "Press Information Bureau",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 16.3
+      "freshness_hours": 10.6
     }
   ],
   "opportunities": [
@@ -424,5 +424,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-29T09:25:17.768661+00:00"
+  "landed_updated_utc": "2026-12-29T17:55:06.631150+00:00"
 }
