@@ -20,18 +20,32 @@
   ],
   "landed": [
     {
-      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
-      "published": "Tue, 29 Dec 2026 16:33:42 GMT",
-      "source": "ET EnergyWorld",
+      "title": "Sugarcane byproduct spillage raises road safety concerns near mills - ChiniMandi",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2lGN3g1Y2hpamdqcjBVTWNOYnJLdV9MTmMyZW1pcE5KNnVwS21BUjBQcC1OOXJFc25LTnBuYjdobk9PdmJYWm9XVWQ4SXNCekNuNEt3c3NYN0c5SjNYLXM3ZzZob3pWNzFHYjBxQWJNLWtVX0tLY01WMlZfZmNNSHpJdzBBTU5MeThsOU16M0FBY0Q2WExlT0cwaw?oc=5",
+      "published": "Tue, 29 Dec 2026 07:18:17 GMT",
+      "source": "ChiniMandi",
+      "sector": "Sugar & Ethanol",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
+      "freshness_hours": 16.2
+    },
+    {
+      "title": "Delta Electronics Secures $400 Million Approval for Thailand Expansion, Strengthening AI and Data Centre Manufacturing Ecosystem. - CXO Digitalpulse",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSEVqRGFDSXZmQy1rbFJtUlQzdWtKSllxZWhCRkhIbnlJeGVKaU01bFZYUHFkbGdyd0pOcXc3U1FDa1EtdlhkMWg0WHM3UjNxN2JienR5ZUFVcGEwOTl6WlByZGN3NV9jajNfb1lETDhQMnBoY2ZIdVZmZVUwVk5SdEthVnRES3ZpMFBhX2xjd0NQVjk3aVFNcGd4NzBnOTJsWVkzanFIT25UVzAzMTJkWEItRHQxTlBlR1l5ZGJyWm9ZNGdyV0ZTWHBXaTEzY2lsMnFxODIteVM3Y3hiTWh2ZE9vNHRPWV80TnktMWpHUjk?oc=5",
+      "published": "Tue, 29 Dec 2026 07:19:24 GMT",
+      "source": "CXO Digitalpulse",
       "sector": "Power & Grid",
       "triggers": [
-        "CAPEX"
+        "MATERIAL CHANGE"
       ],
       "label": "GIGA+",
-      "why": "Fresh sector-specific change signal with an identifiable trigger; promoted for investigation, not because of a predicted price move.",
-      "impact": "Hidden connection: Repeated sector-specific change evidence warrants company-level verification.",
-      "freshness_hours": 3.4
+      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
+      "freshness_hours": 16.2
     }
   ],
   "opportunities": [
@@ -427,5 +441,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-29T23:28:45.176393+00:00"
 }
