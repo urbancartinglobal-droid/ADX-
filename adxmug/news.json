@@ -1,40 +1,107 @@
 {
-  "updated_utc": "2026-12-29T07:10:25.542590+00:00",
+  "updated_utc": "2026-12-29T19:58:46.116652+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
-  "articles": [],
-  "landed": [
+  "articles": [
     {
-      "title": "Sugarcane byproduct spillage raises road safety concerns near mills - ChiniMandi",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2lGN3g1Y2hpamdqcjBVTWNOYnJLdV9MTmMyZW1pcE5KNnVwS21BUjBQcC1OOXJFc25LTnBuYjdobk9PdmJYWm9XVWQ4SXNCekNuNEt3c3NYN0c5SjNYLXM3ZzZob3pWNzFHYjBxQWJNLWtVX0tLY01WMlZfZmNNSHpJdzBBTU5MeThsOU16M0FBY0Q2WExlT0cwaw?oc=5",
-      "published": "Tue, 29 Dec 2026 07:18:17 GMT",
-      "source": "ChiniMandi",
-      "sector": "Sugar & Ethanol",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 10.6
-    },
-    {
-      "title": "Delta Electronics Secures $400 Million Approval for Thailand Expansion, Strengthening AI and Data Centre Manufacturing Ecosystem. - CXO Digitalpulse",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSEVqRGFDSXZmQy1rbFJtUlQzdWtKSllxZWhCRkhIbnlJeGVKaU01bFZYUHFkbGdyd0pOcXc3U1FDa1EtdlhkMWg0WHM3UjNxN2JienR5ZUFVcGEwOTl6WlByZGN3NV9jajNfb1lETDhQMnBoY2ZIdVZmZVUwVk5SdEthVnRES3ZpMFBhX2xjd0NQVjk3aVFNcGd4NzBnOTJsWVkzanFIT25UVzAzMTJkWEItRHQxTlBlR1l5ZGJyWm9ZNGdyV0ZTWHBXaTEzY2lsMnFxODIteVM3Y3hiTWh2ZE9vNHRPWV80TnktMWpHUjk?oc=5",
-      "published": "Tue, 29 Dec 2026 07:19:24 GMT",
-      "source": "CXO Digitalpulse",
+      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
+      "published": "Tue, 29 Dec 2026 16:33:42 GMT",
+      "source": "ET EnergyWorld",
+      "feed": "Power & Grid",
+      "description": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA ET EnergyWorld",
       "sector": "Power & Grid",
       "triggers": [
-        "MATERIAL CHANGE"
+        "CAPEX"
+      ],
+      "signal_score": 22.0
+    }
+  ],
+  "landed": [
+    {
+      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
+      "published": "Tue, 29 Dec 2026 16:33:42 GMT",
+      "source": "ET EnergyWorld",
+      "sector": "Power & Grid",
+      "triggers": [
+        "CAPEX"
       ],
       "label": "GIGA+",
-      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
-      "freshness_hours": 10.6
+      "why": "Fresh sector-specific change signal with an identifiable trigger; promoted for investigation, not because of a predicted price move.",
+      "impact": "Hidden connection: Repeated sector-specific change evidence warrants company-level verification.",
+      "freshness_hours": 3.4
     }
   ],
   "opportunities": [
+    {
+      "industry": "Power & Grid",
+      "score": 73,
+      "article_count": 5,
+      "trigger_count": 5,
+      "triggers": [
+        "CAPEX",
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
+          "source": "ET EnergyWorld",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Interview with N. Venu: “India’s energy demand is scaling at a pace that requires aggressive expansion of transmission infrastructure” - Powerline Magazine",
+          "source": "Powerline Magazine",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRHJoY2xpXzNWSW9PdkJkM2xIRGNOVXhVMThzTTh1OFRQVThkaG1scDFtaHgwbHFFa1VOeThkaFUwaFE4dXI1MmppRlc3andmbnRRUFphd3JFMmRnUFR3cXJpSS10Tmlpdy1VU0hLTmowNm1ycUhOTjJ1d2s1cGhYNElnRnJsZVN6TVlLTlRwbW54ZXgxdzhHeVZZYW9sNGt0Mjk0Ty10aEFWSGRYT3QzVXNtRGtjQmN4SDRUN2t3S3JpbkhwSnVTS2lUN1dZSERmQWxwVGdfWllKWXNVLUp3N1lwQnotTkhNNlBkN2ZRdXNoWWZRbkJyZU0wazV0QQ?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Transformers in 2026: Shortage, Scramble, or Self-Inflicted Crisis? - POWER Magazine",
+          "source": "POWER Magazine",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm55Rl8xTUZKenlHTl95c191TzBMTVhOdHAtZTFaYWctTDdfQ1F4WVA3aUdvWURlcFJMSEZXVlVVdFpLNHhQXzN3T2c3U3hPS0ZHN2VmQUlWTXZhamNBSDF4VDVlS3NiampHaVFYdFlicVBtQTdCZHNyRWRUcFJvN0N4dUlPck1ZQ0xNMFl5SEVrelU?oc=5",
+          "triggers": [
+            "PRICING"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "high",
+      "watch": "WATCH",
+      "reason": "Cross-signal CAPEX, PRICING; 5 distinct story clusters; 5 independent sources; 1 fresh evidence items.",
+      "source_count": 5,
+      "story_clusters": 5,
+      "companies": [],
+      "connections": [
+        "Repeated sector-specific change evidence warrants company-level verification."
+      ],
+      "fresh_count": 1
+    },
     {
       "industry": "Sugar & Ethanol",
       "score": 66,
@@ -113,74 +180,26 @@
       "fresh_count": 0
     },
     {
-      "industry": "Power & Grid",
-      "score": 60,
-      "article_count": 4,
-      "trigger_count": 4,
-      "triggers": [
-        "CAPEX",
-        "PRICING"
-      ],
-      "evidence": [
-        {
-          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
-          "source": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
-          "triggers": [
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Interview with N. Venu: “India’s energy demand is scaling at a pace that requires aggressive expansion of transmission infrastructure” - Powerline Magazine",
-          "source": "Powerline Magazine",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRHJoY2xpXzNWSW9PdkJkM2xIRGNOVXhVMThzTTh1OFRQVThkaG1scDFtaHgwbHFFa1VOeThkaFUwaFE4dXI1MmppRlc3andmbnRRUFphd3JFMmRnUFR3cXJpSS10Tmlpdy1VU0hLTmowNm1ycUhOTjJ1d2s1cGhYNElnRnJsZVN6TVlLTlRwbW54ZXgxdzhHeVZZYW9sNGt0Mjk0Ty10aEFWSGRYT3QzVXNtRGtjQmN4SDRUN2t3S3JpbkhwSnVTS2lUN1dZSERmQWxwVGdfWllKWXNVLUp3N1lwQnotTkhNNlBkN2ZRdXNoWWZRbkJyZU0wazV0QQ?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Transformers in 2026: Shortage, Scramble, or Self-Inflicted Crisis? - POWER Magazine",
-          "source": "POWER Magazine",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm55Rl8xTUZKenlHTl95c191TzBMTVhOdHAtZTFaYWctTDdfQ1F4WVA3aUdvWURlcFJMSEZXVlVVdFpLNHhQXzN3T2c3U3hPS0ZHN2VmQUlWTXZhamNBSDF4VDVlS3NiampHaVFYdFlicVBtQTdCZHNyRWRUcFJvN0N4dUlPck1ZQ0xNMFl5SEVrelU?oc=5",
-          "triggers": [
-            "PRICING"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "high",
-      "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX, PRICING; 4 distinct story clusters; 4 independent sources.",
-      "source_count": 4,
-      "story_clusters": 4,
-      "companies": [],
-      "connections": [
-        "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
       "industry": "Banking & Financials",
-      "score": 50,
-      "article_count": 4,
-      "trigger_count": 7,
+      "score": 54,
+      "article_count": 5,
+      "trigger_count": 9,
       "triggers": [
         "POLICY",
         "PRICING",
         "TRADE"
       ],
       "evidence": [
+        {
+          "title": "RBI sees liquidity surplus peaking in September before normal absorption - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS054LW1PeFZuSERSaVdIeHBMSjBhWHdyV2tFWkk4akEzLUcxdno3VlhFVW9ILUZheElNMXhQVnRNblFpTVVFQndlN0VuWW84emgwbV9iMlRzUkxfWkY5SUhaUm5IejBnRGxETFR6REIxV01FTkJvYlZSa2lydm1fanZHNUp1cDZXQm14Z1phb0I5b2JFTGgzejdmUzNBYVJNOXBOWHd4SFJlV0p3T00wa2NKbW1zajdUYlhOTlpXeW9YMjV2c1F0T2VUdGMwNkFOLW8tU0N30gHbAUFVX3lxTFBmZ3dfekcxWXNrbWU2emRqNzIydUlZYnF6YUFCUktPRHotdVBwMFVneU55alJCRXZQcFNPS3ZZbWY5T2NXUl9wZXIyTDVlY3VGb3Jsb0RSNV9ieFFVUWZ0MFIzeTAtQVN5d193VnJTWFpadHBrWmNIOVpQNVBuSnk3VVk2Vm9hYVpMNW1jUXpnc3U4OHhWUXh4dDA4dW10ZU9ZVUlONkU5eEo2YW9ZdjVkM1RBMXZ3cFZiYzRMREUtZXhwbmw3X1ZNVXJWUGpZQ3RPVWJNdTRwZElCYw?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
+        },
         {
           "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
           "source": "bfsi.economictimes.indiatimes.com",
@@ -223,9 +242,9 @@
       ],
       "confidence": "medium",
       "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING, TRADE; 4 distinct story clusters; 3 independent sources; mixed positive/negative evidence.",
+      "reason": "Cross-signal POLICY, PRICING, TRADE; 5 distinct story clusters; 3 independent sources; mixed positive/negative evidence.",
       "source_count": 3,
-      "story_clusters": 4,
+      "story_clusters": 5,
       "companies": [],
       "connections": [
         "Policy + trade can change domestic supply, import/export flows and realisations.",
@@ -236,9 +255,9 @@
     },
     {
       "industry": "Defence & Aerospace",
-      "score": 37,
-      "article_count": 2,
-      "trigger_count": 3,
+      "score": 49,
+      "article_count": 3,
+      "trigger_count": 4,
       "triggers": [
         "CAPEX",
         "POLICY"
@@ -255,6 +274,15 @@
           "companies": []
         },
         {
+          "title": "India Expands Defence Push In Asia! Tejas Jets, Akash Missiles On Philippines' Radar With the UPI Expansion - Indian Masterminds",
+          "source": "Indian Masterminds",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnFOOFZlUTdTT015LW91MzJ4em9jaWYyZkxha2x6WC05ODVKQklTM2VHamVGeFQ1bXFtQm9zaFFKcmx0YUxPUGJrWWNHeWJLQVFQRVZjc0Vnc3k0aWRqOVlOSThycE1leWhYMExld3ZJbTNwS3NIeVpQVVlZcVVaTllwb0xscFVRaTV0VG9lS1d3b2V4cDFHMENoMFBJTTRZY2U0RU1EOTl6LV9N?oc=5",
+          "triggers": [
+            "CAPEX"
+          ],
+          "companies": []
+        },
+        {
           "title": "India clears project to develop AMCA 5th generation stealth fighter aircraft - The Economic Times",
           "source": "The Economic Times",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVjFJa3NyOGE1bi00LTNZM1F5eDVQOHJ4ZUlWbWZOUm12QUZWUzRIaVE1QkMyaXc3dGhCd0UtZ1NDbEx2dEZnNEMtV2pMaTF4Z2FfWGR2bDQ0S1VlcW9HTWxTLWJSa3ZCTVhmSGpacDVkX3pzSElIZXlwZmVVQ0hDdlFLYTZxREwzRVRUOU1JMzR3Y2VuUUNJSFRYUHhyQV84eEhLYlZiZ0RjM3YwRHZlbFl4cEVnc3NhRFl5Yi0wY3hHWHNDX2VSRzlfTkRwS3JKWUZrQUg3RWc4anfSAeABQVVfeXFMTklXbUNCckc4V1RsTmVlcjVxSHR0N09KZE1xeWc4b3h3SnV2QU1OYi1TVTZjQUl6cURETl9pa1hKb21Rb0hMT2NiMnV2MVk0NXVTS1d3VjhBNWZwME1jTk0wS3RmWHVzeUk3cnVGVnNxZjFES1YwendUS3VNXzZDSEl3VG1hRjJKMTBjLTVnUXNwTjFqT254VUhGdVVnTVhTVWYyZUgwVjI1X2xydUl4S3oxTEpJeXQ3VWdmN0hMYVdwT2sweHVvRGRMZ0xxeVhrTERuWGhDOGpTa1VWTDctRGk?oc=5",
@@ -266,52 +294,12 @@
       ],
       "confidence": "medium",
       "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX, POLICY; 2 distinct story clusters; 2 independent sources.",
-      "source_count": 2,
-      "story_clusters": 2,
+      "reason": "Cross-signal CAPEX, POLICY; 3 distinct story clusters; 3 independent sources.",
+      "source_count": 3,
+      "story_clusters": 3,
       "companies": [],
       "connections": [
         "Repeated sector-specific change evidence warrants company-level verification."
-      ],
-      "fresh_count": 0
-    },
-    {
-      "industry": "Chemicals & Materials",
-      "score": 36,
-      "article_count": 2,
-      "trigger_count": 2,
-      "triggers": [
-        "PRICING",
-        "TRADE"
-      ],
-      "evidence": [
-        {
-          "title": "National Fertilizers Invests ₹5.72 Billion in Assam Valley Fertilizer for New Ammonia-Urea Facility - scanx.trade",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSEh4VXFnYTFuMDZPdk9tRk8zWTAtdEpHaVVRM3FvTzZWc2J2SVFyczh4dXcweTFzQ2xqcVRPMXRKZjdYTFBtaXY0cW01Yk9BWTZ2T2ZVS0lfSzlOcmMtaE5PLWFjczZZckZYZHEwbmVFLWY2QUo2OTdJb2ZhVkdmTC1CM2ZFWVI2QXBfOEVTSXZpT1c4TVQ1TmpKTnRNNnlqanBCd1JjRDR2bjF3MU1BZks5WXRXTEFOdW1NWFByQ0U1ZDZJWkpmNGx5eC1ieG81SjhmMmlXQm5aTVIwZHdKQjRMcVJiZEItTmh5aEdySHRuYUYwS0E?oc=5",
-          "triggers": [
-            "TRADE"
-          ],
-          "companies": []
-        },
-        {
-          "title": "IFFCO Paradip grapples with potential ammonia shortage, threatening fertiliser output - ET Chemicals",
-          "source": "ET Chemicals",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT1RIRHdCYnZRQ3Q2QjdscTVOaGQtTUE1Smh4SjlpT0lGN3YtU1dlM1NFME5KSE55dWtVMVVjLWZaOFZlOUJGQWNuQ3NUajBJUXM5Sm12U01McGo1LUprc3hkUi1PNzBDUkd0b3JJRDNpV2lZMVpoY3pqX3kzZUpsYnJESjFHcUZoZlFQUmp6eHlhMWR0NzA2eFJjMnF5a2xlRGpjbnNLdUVmRDNZZERZS2RrYXNUaGVOTmRNSUdLLTlJZUJaV1h2QVNvQlpUcG9BcklXVGhfOFBVaUh3UEZCVE1wOHlrZnB0Qzk5Q3RqRGhVMlRteDM0QTlR0gH_AUFVX3lxTE9SVHh4MS0xSUZITElKTFR0OW9NbzVnMHdqWi1kZ1IyNWNlRHg3ZE5sS1ZFZjA2bTZia3hEVnZLdndYMmdMeWZmdkpZV0lUWXVqVGtMbXJfNTVHbzNRd1BaN3FHai1HUDRKcjFYM0J4NHVNQWVyeXhIVTVaalZjeUdsdkQwdXdLd0xsQmliSFBONU5JNXNmMFlWc2dreDlaVjRTQWJxbEw0TjVZdWNzc2MyWlBub1hTazd0Y0hESkxZOWRKX1FpZDhiN1UtbHoyemJSdkZvWnNoZHN0c212WFNWb3VMN3N5UWdIaUxJWWtTand3dk1pa2Z3RWFrcEppQQ?oc=5",
-          "triggers": [
-            "PRICING"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "medium",
-      "watch": "MONITOR",
-      "reason": "Cross-signal PRICING, TRADE; 2 distinct story clusters; 2 independent sources.",
-      "source_count": 2,
-      "story_clusters": 2,
-      "companies": [],
-      "connections": [
-        "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
       ],
       "fresh_count": 0
     },
@@ -422,7 +410,22 @@
       "companies": [],
       "connections": [],
       "fresh_count": 0
+    },
+    {
+      "industry": "Chemicals & Materials",
+      "score": 0,
+      "article_count": 0,
+      "trigger_count": 0,
+      "triggers": [],
+      "evidence": [],
+      "confidence": "low",
+      "watch": "MONITOR",
+      "reason": "No sufficiently relevant sector-changing evidence in the monitored feeds.",
+      "source_count": 0,
+      "story_clusters": 0,
+      "companies": [],
+      "connections": [],
+      "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-29T17:55:06.631150+00:00"
+  ]
 }
