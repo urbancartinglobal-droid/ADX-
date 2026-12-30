@@ -20,18 +20,46 @@
   ],
   "landed": [
     {
-      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
-      "published": "Tue, 29 Dec 2026 16:33:42 GMT",
-      "source": "ET EnergyWorld",
-      "sector": "Power & Grid",
+      "title": "GSFC signs five-year MoUs with Gujarat government to explore expansion in chemicals, fertilisers and green ammonia - Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV25oNmgxZFc0S01QYWJERjROSEQyT0UwYXlacmhZQUh3SUNxRmRidFdHMVo3a3BSTF9sRHc2SjVneldOazRQTTNaV3VJZDdLbkxwMWRsVDhiT3BvSWlRUXM4OWh3M3VIdGVGTVRMbkJISGhhVEt3Sm54ZWRWNjA4MWxPNFZZNUlaa3lsSTFtMEdIa0ZoY1dFRm5IOEtzZVI4Y1lpYk9Pd01XMnNYSWZ6RlY4eE43bWFjVzBBUG95NlFXU3B4cW4zbDAzQVRCWWp5QWtPZWRkTWlQN2NIZnRMZHNoZDBYYTA?oc=5",
+      "published": "Wed, 30 Dec 2026 11:29:02 GMT",
+      "source": "Business Upturn",
+      "sector": "Chemicals & Materials",
       "triggers": [
-        "CAPEX"
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 2.8
+    },
+    {
+      "title": "India’s Semiconductor Investment Map Expands Beyond Established Hubs - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNKN0NxVk1tSHZTSFpmVzFnQ1pFS1MtbTEwYk9fT1hPTWVkSU1fSDVlSUNYTWo0cnhGRGZYOXQtUkdTbGhWS1oxN2F1R3p4ekQzTlhyTzVSc1lscjVnTU9MdEhsZlczV1ViMUVBa3UtTkt0c2VyYmxfQ2pvaGdiRXZzbWlNZDlWa0FCaHZvLXpwMlpubUMtZkFOMDdtN1FwRmdsOW9HOVFnaGlwc3k5MDJB?oc=5",
+      "published": "Wed, 30 Dec 2026 10:55:08 GMT",
+      "source": "BW Businessworld",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
       ],
       "label": "GIGA+",
-      "why": "Fresh sector-specific change signal with an identifiable trigger; promoted for investigation, not because of a predicted price move.",
-      "impact": "Hidden connection: Repeated sector-specific change evidence warrants company-level verification.",
-      "freshness_hours": 14.0
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 3.3
+    },
+    {
+      "title": "Cabinet Clears Rs. 112.2 bn Rail Projects in Odisha - Construction World",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOTZ6czh1a0hoY05kcndwWDhSWm1wdWl3TTNFbzNPc2RkYXVPUXFmbVFoTDRnZXFIRnEzT0xkMElTM1RTWkFRQk1UX2RURG9TRUtPSEt0MW5XSXFITndVNFN2QU9aQmI4cUJGSmEwX21PdkFUVDJmdW5CZjNpajg1azBDSzF4UWVFazNpVDdyYm13MFV0ZFVEX2tUSlppb2VMVnFNLWgtWTkxWjJBSTY1clRDdDFvOUo0MGFIbWF4Y1lIakJBVWlaeUNfY3RnM3pONlRFbS1OZ0JKcUUxY0g2WlpkWnFLUzNNUmxJ?oc=5",
+      "published": "Wed, 30 Dec 2026 06:59:36 GMT",
+      "source": "Construction World",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 7.3
     }
   ],
   "opportunities": [
@@ -428,5 +456,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-30T14:15:01.605431+00:00"
 }
