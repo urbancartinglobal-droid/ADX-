@@ -20,32 +20,46 @@
   ],
   "landed": [
     {
-      "title": "Sugarcane byproduct spillage raises road safety concerns near mills - ChiniMandi",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2lGN3g1Y2hpamdqcjBVTWNOYnJLdV9MTmMyZW1pcE5KNnVwS21BUjBQcC1OOXJFc25LTnBuYjdobk9PdmJYWm9XVWQ4SXNCekNuNEt3c3NYN0c5SjNYLXM3ZzZob3pWNzFHYjBxQWJNLWtVX0tLY01WMlZfZmNNSHpJdzBBTU5MeThsOU16M0FBY0Q2WExlT0cwaw?oc=5",
-      "published": "Tue, 29 Dec 2026 07:18:17 GMT",
-      "source": "ChiniMandi",
-      "sector": "Sugar & Ethanol",
+      "title": "Cabinet Clears Rs. 112.2 bn Rail Projects in Odisha - Construction World",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOTZ6czh1a0hoY05kcndwWDhSWm1wdWl3TTNFbzNPc2RkYXVPUXFmbVFoTDRnZXFIRnEzT0xkMElTM1RTWkFRQk1UX2RURG9TRUtPSEt0MW5XSXFITndVNFN2QU9aQmI4cUJGSmEwX21PdkFUVDJmdW5CZjNpajg1azBDSzF4UWVFazNpVDdyYm13MFV0ZFVEX2tUSlppb2VMVnFNLWgtWTkxWjJBSTY1clRDdDFvOUo0MGFIbWF4Y1lIakJBVWlaeUNfY3RnM3pONlRFbS1OZ0JKcUUxY0g2WlpkWnFLUzNNUmxJ?oc=5",
+      "published": "Wed, 30 Dec 2026 05:56:46 GMT",
+      "source": "Construction World",
+      "sector": "Rail & Infrastructure",
       "triggers": [
         "MATERIAL CHANGE"
       ],
       "label": "MACRO",
-      "why": "Fresh Sugar & Ethanol signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Sugar & Ethanol operating conditions → company-level research candidate.",
-      "freshness_hours": 16.2
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 0.2
     },
     {
-      "title": "Delta Electronics Secures $400 Million Approval for Thailand Expansion, Strengthening AI and Data Centre Manufacturing Ecosystem. - CXO Digitalpulse",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSEVqRGFDSXZmQy1rbFJtUlQzdWtKSllxZWhCRkhIbnlJeGVKaU01bFZYUHFkbGdyd0pOcXc3U1FDa1EtdlhkMWg0WHM3UjNxN2JienR5ZUFVcGEwOTl6WlByZGN3NV9jajNfb1lETDhQMnBoY2ZIdVZmZVUwVk5SdEthVnRES3ZpMFBhX2xjd0NQVjk3aVFNcGd4NzBnOTJsWVkzanFIT25UVzAzMTJkWEItRHQxTlBlR1l5ZGJyWm9ZNGdyV0ZTWHBXaTEzY2lsMnFxODIteVM3Y3hiTWh2ZE9vNHRPWV80TnktMWpHUjk?oc=5",
-      "published": "Tue, 29 Dec 2026 07:19:24 GMT",
-      "source": "CXO Digitalpulse",
-      "sector": "Power & Grid",
+      "title": "India’s Semiconductor Investment Map Expands Beyond Established Hubs - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNKN0NxVk1tSHZTSFpmVzFnQ1pFS1MtbTEwYk9fT1hPTWVkSU1fSDVlSUNYTWo0cnhGRGZYOXQtUkdTbGhWS1oxN2F1R3p4ekQzTlhyTzVSc1lscjVnTU9MdEhsZlczV1ViMUVBa3UtTkt0c2VyYmxfQ2pvaGdiRXZzbWlNZDlWa0FCaHZvLXpwMlpubUMtZkFOMDdtN1FwRmdsOW9HOVFnaGlwc3k5MDJB?oc=5",
+      "published": "Wed, 30 Dec 2026 03:33:26 GMT",
+      "source": "BW Businessworld",
+      "sector": "Electronics & Semiconductors",
       "triggers": [
         "MATERIAL CHANGE"
       ],
       "label": "GIGA+",
-      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
-      "freshness_hours": 16.2
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 2.5
+    },
+    {
+      "title": "Karnataka FDA Warns Pharmacy Software Firms of Criminal Action Over Manipulation of Billing Records - Medical Dialogues",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV0NxXzluRzd0c0JMYnNHcFE1R0NCemtkZXNRZ2pPYlZ0b001aW5TZmpNMG9QdUxwLVlKZWw2aDhnSV9QMHloQkRYZ3huZ1l4SmxfQ0RQcFZTT3BVcXVFNXRPVjF4a09rNTZaQm9NU1FpbHEydW1LN29ORFZkakZfXzVVTkdtNVU3TV9FbmNqOFgzT2V3TWlucGpVQy1MOGgtVmVGRjQ3V1FZTERBZUEzXzJPbEt6TVQ2OVhNYjZzdU1HUzJyc2RGbEZ6WlBFN3Jfeml5cW9TQVBCRDZlY3Z3cl9vaHB4TThMSlJB0gHwAUFVX3lxTFBsRTJCejZZUFpzR3ptYWR1dTlRR0o1cTZ0SUwtRWJ3ZHNjN3QxaVpoX2JKQ0gzcmRicHBSNVYxU3dPOHg0c0I3TEZGSFVZT3R1ajZ5bW5rWGhLclJDcUZTdFZYYXdmOU45VGFyY2l4TW1UQXRzX3JCMWRiZzZmRnhnZ1V4SWtWVWh0eWxMWEZZSzByd29KX2ZHNkdDNGgtN3RTcWFIZU9yMnNwWGFGZk9yNkJ5N0pHTndBOENGRFl4eDByZ1NrOFloYmMtSW9QNURBcU0tQ2hheE51UmFCR3R1RzFodTRYSkxrN2ZFemdGYg?oc=5",
+      "published": "Tue, 29 Dec 2026 16:09:37 GMT",
+      "source": "Medical Dialogues",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 13.9
     }
   ],
   "opportunities": [
@@ -442,5 +456,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-29T23:28:45.176393+00:00"
+  "landed_updated_utc": "2026-12-30T06:06:10.713284+00:00"
 }
