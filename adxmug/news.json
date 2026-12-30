@@ -20,18 +20,46 @@
   ],
   "landed": [
     {
-      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
-      "published": "Tue, 29 Dec 2026 16:33:42 GMT",
-      "source": "ET EnergyWorld",
+      "title": "Alembic Pharmaceuticals Ltd announces USFDA Final Approval for Labetalol Hydrochloride Injection USP, 20 mg/4 mL (5 mg/mL) Single-Dose Prefilled Syringes - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsV2Z0MmR4V1dMMjZqR0JEckVFNkFMV0E5UDFqVzFXb1dtX3p4a2FSQ0VaSlBXNDRkYTVJ?oc=5",
+      "published": "Wed, 30 Dec 2026 15:42:30 GMT",
+      "source": "Howl.Link",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 5.6
+    },
+    {
+      "title": "Mutual funds' growing role in bank funding raises rollover risks: RBI - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0Zna2tsRXFNZ1doTXpZRjNxODZpWEROZnN5OHIzTnB1dmdSLXBNd1d4TEVvSDRWaldvWnFzWlBXbElnVGotRnBNZGJpXzJUemRrTVZ3NGV2eU1SX1pINVNac2R1ckRiY2o0WFBYVGY1QzZKUVRjaFR3M3BUeVVoZ3NRLVJoT3lIU2ZtWTh1c01RWTJ4N2E4SDVsSmNEOF8tb3JGam5PU09KYmpKRGxZb3FFUXBHbEllTWZEYmwyaE1tRXJFT251SjFJM0tPYjTSAdQBQVVfeXFMTXdjaGhOenplZFhkNU8wUEt1WHU3WkhtSFkyZkhBYlVRU29POU9HV1dEVUd4N0RnVjdjZ2g5R2RPVUxpVTVfUldJemhwZXVTY1VRbHhnSGgwUFJoT1B4aWlOanZiU2RLcWRMc0E5djNBbE1PclpxVFp3UVVycDQ5UmNEYXRGZkJDeGstbHMxU3kzeXNsZmQySnRGWXBrYl82OTdidjZaUFgyWjFiT0FPbUc4NGZnSXZWSnBIYW1fT3ZQV0pFU1NBTEFzaDVyTDJOclFzVXE?oc=5",
+      "published": "Wed, 30 Dec 2026 15:04:16 GMT",
+      "source": "Business Standard",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 6.2
+    },
+    {
+      "title": "Montenegro opens tender for 400/110 kV substation construction - EBRD - SeeNews",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGpDazRTdGtaZjRlVnZ0Ukd3WnBJSUhna0NzR1VRZFVYdjBoSk85NnBHMkFZRmQ2WUw2andhQVZZbmpXX1ZsTTMxQUU4QWJkTGJKUlFpRk1sRTFUNFRCV0YwdGdRVlVxT0JHRm9yOFB6N3J5aFZ1UnJfWk9Ba1F4Z2tRVkMzZXJNUjBEM2Q4X0hzdG9HTnpoaGNhTE1NS2Vq?oc=5",
+      "published": "Wed, 30 Dec 2026 13:37:38 GMT",
+      "source": "SeeNews",
       "sector": "Power & Grid",
       "triggers": [
-        "CAPEX"
+        "MATERIAL CHANGE"
       ],
       "label": "GIGA+",
-      "why": "Fresh sector-specific change signal with an identifiable trigger; promoted for investigation, not because of a predicted price move.",
-      "impact": "Hidden connection: Repeated sector-specific change evidence warrants company-level verification.",
-      "freshness_hours": 27.0
+      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
+      "freshness_hours": 7.6
     }
   ],
   "opportunities": [
@@ -419,5 +447,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-30T21:16:06.253334+00:00"
 }
