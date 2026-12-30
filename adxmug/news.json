@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T06:31:59.462250+00:00",
+  "updated_utc": "2026-12-30T19:33:53.943865+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
@@ -20,46 +20,18 @@
   ],
   "landed": [
     {
-      "title": "GSFC signs five-year MoUs with Gujarat government to explore expansion in chemicals, fertilisers and green ammonia - Business Upturn",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV25oNmgxZFc0S01QYWJERjROSEQyT0UwYXlacmhZQUh3SUNxRmRidFdHMVo3a3BSTF9sRHc2SjVneldOazRQTTNaV3VJZDdLbkxwMWRsVDhiT3BvSWlRUXM4OWh3M3VIdGVGTVRMbkJISGhhVEt3Sm54ZWRWNjA4MWxPNFZZNUlaa3lsSTFtMEdIa0ZoY1dFRm5IOEtzZVI4Y1lpYk9Pd01XMnNYSWZ6RlY4eE43bWFjVzBBUG95NlFXU3B4cW4zbDAzQVRCWWp5QWtPZWRkTWlQN2NIZnRMZHNoZDBYYTA?oc=5",
-      "published": "Wed, 30 Dec 2026 11:29:02 GMT",
-      "source": "Business Upturn",
-      "sector": "Chemicals & Materials",
+      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA - ET EnergyWorld",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5",
+      "published": "Tue, 29 Dec 2026 16:33:42 GMT",
+      "source": "ET EnergyWorld",
+      "sector": "Power & Grid",
       "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
-      "freshness_hours": 2.8
-    },
-    {
-      "title": "India’s Semiconductor Investment Map Expands Beyond Established Hubs - BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNKN0NxVk1tSHZTSFpmVzFnQ1pFS1MtbTEwYk9fT1hPTWVkSU1fSDVlSUNYTWo0cnhGRGZYOXQtUkdTbGhWS1oxN2F1R3p4ekQzTlhyTzVSc1lscjVnTU9MdEhsZlczV1ViMUVBa3UtTkt0c2VyYmxfQ2pvaGdiRXZzbWlNZDlWa0FCaHZvLXpwMlpubUMtZkFOMDdtN1FwRmdsOW9HOVFnaGlwc3k5MDJB?oc=5",
-      "published": "Wed, 30 Dec 2026 10:55:08 GMT",
-      "source": "BW Businessworld",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
+        "CAPEX"
       ],
       "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 3.3
-    },
-    {
-      "title": "Cabinet Clears Rs. 112.2 bn Rail Projects in Odisha - Construction World",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOTZ6czh1a0hoY05kcndwWDhSWm1wdWl3TTNFbzNPc2RkYXVPUXFmbVFoTDRnZXFIRnEzT0xkMElTM1RTWkFRQk1UX2RURG9TRUtPSEt0MW5XSXFITndVNFN2QU9aQmI4cUJGSmEwX21PdkFUVDJmdW5CZjNpajg1azBDSzF4UWVFazNpVDdyYm13MFV0ZFVEX2tUSlppb2VMVnFNLWgtWTkxWjJBSTY1clRDdDFvOUo0MGFIbWF4Y1lIakJBVWlaeUNfY3RnM3pONlRFbS1OZ0JKcUUxY0g2WlpkWnFLUzNNUmxJ?oc=5",
-      "published": "Wed, 30 Dec 2026 06:59:36 GMT",
-      "source": "Construction World",
-      "sector": "Rail & Infrastructure",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
-      "freshness_hours": 7.3
+      "why": "Fresh sector-specific change signal with an identifiable trigger; promoted for investigation, not because of a predicted price move.",
+      "impact": "Hidden connection: Repeated sector-specific change evidence warrants company-level verification.",
+      "freshness_hours": 27.0
     }
   ],
   "opportunities": [
@@ -83,11 +55,11 @@
           "companies": []
         },
         {
-          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
+          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
           "triggers": [
-            "CAPEX"
+            "PRICING"
           ],
           "companies": []
         },
@@ -101,11 +73,11 @@
           "companies": []
         },
         {
-          "title": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
-          "source": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "title": "Rs 7.9 lakh crore power boom: Why India’s power transmission sector is a massive investment opportunity - The Financial Express",
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUs2VS1kQzQ3cElNNFBUa0tJOUZRRlVnaXZqLTRGSnE5MWNxRzh4OGgtVE1oOFktQ3RsUEVlRFNLXzBSaGROekc3S256NlE0RmVOa1o5M0lkTmRVQVBnWjRDZ0pEYXdYS2R3ZkFUU2JoaGRpTXBRemhJYmMtMGhKLTNJci1kMno3ZDNsTGpWQzNsdzE0QjBXZXhJdHNlS1B2Tnc2c0VfMkprR2xqUlRCcW5PeG03QnFTSVZ6QkJTb0NsT3p5SW1qX0RkdlNqLXE5QmNfTHJnWlVGQXpSNW4tUnotRzdtR1hkR1RNWUZESU94ZWPSAfoBQVVfeXFMT1diNFRLbHRiOHh4TWNlYWdueDQtcDBuamdsRnZ2QVJsSEhPNlBtRThEcFNmemZfV1ROd3ZtYkljdlh0cWFPdm4zNVBabTZoM2hSTlUwczR2S2hia1dveFJWWE10ZzRNR3pxajNia1Y4eUw3cklySEM1NWIza0pQamRhWk1YYkdkX3Z6ZXdjNG5ZMW9wbExKWUxFd294R3cwdkMtdlJsQUtUc3RnYzFwbGRJY0tSNnEyRlRVU3VmXzFEYzBVTmo1dWhVd1o1VjBkV1NHSUtjenNPRkZGQ0YydGQ0Q0ppOGJKaEhyMk40WHI5bUR1ZHJHTlhNdw?oc=5",
           "triggers": [
-            "PRICING"
+            "CAPEX"
           ],
           "companies": []
         },
@@ -284,9 +256,9 @@
     },
     {
       "industry": "Defence & Aerospace",
-      "score": 49,
-      "article_count": 3,
-      "trigger_count": 4,
+      "score": 37,
+      "article_count": 2,
+      "trigger_count": 3,
       "triggers": [
         "CAPEX",
         "POLICY"
@@ -310,22 +282,13 @@
             "CAPEX"
           ],
           "companies": []
-        },
-        {
-          "title": "India clears project to develop AMCA 5th generation stealth fighter aircraft - The Economic Times",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVjFJa3NyOGE1bi00LTNZM1F5eDVQOHJ4ZUlWbWZOUm12QUZWUzRIaVE1QkMyaXc3dGhCd0UtZ1NDbEx2dEZnNEMtV2pMaTF4Z2FfWGR2bDQ0S1VlcW9HTWxTLWJSa3ZCTVhmSGpacDVkX3pzSElIZXlwZmVVQ0hDdlFLYTZxREwzRVRUOU1JMzR3Y2VuUUNJSFRYUHhyQV84eEhLYlZiZ0RjM3YwRHZlbFl4cEVnc3NhRFl5Yi0wY3hHWHNDX2VSRzlfTkRwS3JKWUZrQUg3RWc4anfSAeABQVVfeXFMTklXbUNCckc4V1RsTmVlcjVxSHR0N09KZE1xeWc4b3h3SnV2QU1OYi1TVTZjQUl6cURETl9pa1hKb21Rb0hMT2NiMnV2MVk0NXVTS1d3VjhBNWZwME1jTk0wS3RmWHVzeUk3cnVGVnNxZjFES1YwendUS3VNXzZDSEl3VG1hRjJKMTBjLTVnUXNwTjFqT254VUhGdVVnTVhTVWYyZUgwVjI1X2xydUl4S3oxTEpJeXQ3VWdmN0hMYVdwT2sweHVvRGRMZ0xxeVhrTERuWGhDOGpTa1VWTDctRGk?oc=5",
-          "triggers": [
-            "CAPEX"
-          ],
-          "companies": []
         }
       ],
       "confidence": "medium",
       "watch": "MONITOR",
-      "reason": "Cross-signal CAPEX, POLICY; 3 distinct story clusters; 3 independent sources.",
-      "source_count": 3,
-      "story_clusters": 3,
+      "reason": "Cross-signal CAPEX, POLICY; 2 distinct story clusters; 2 independent sources.",
+      "source_count": 2,
+      "story_clusters": 2,
       "companies": [],
       "connections": [
         "Repeated sector-specific change evidence warrants company-level verification."
@@ -456,6 +419,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-30T14:15:01.605431+00:00"
+  ]
 }
