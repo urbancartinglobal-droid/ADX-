@@ -18,7 +18,50 @@
       "signal_score": 22.0
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "RBI digitises over 18 years of legacy FDI records, enables online retrieval from January 1 - India's News.Net",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnNLQ3NRcFB1al9GcGF5MURkZnhrbWFNUnB6a1ZkakZKX0pjLUIyNi1NdGNzTGdsM1UzeDVpVEx3anVSeDNNQUZEX2pmeDN0OXUwc1k5eDZtRVJkeEdhSWU0czlIOE1LZ3BTS0VBTUk1MDBfTTh6M2pLbzJuMkNMR1ZFY1ZsRnQ0Qm5XYndxd2xscjdITHRQU1B3cTlMWTNickFCU2tBVGViVEVBU0dhcy0xeXhLQ1Z3MXR3VjNkQzVTSmNWYm4wa1dYVQ?oc=5",
+      "published": "Thu, 31 Dec 2026 09:55:16 GMT",
+      "source": "India's News.Net",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 0.7
+    },
+    {
+      "title": "India’s Semiconductor Investment Map Expands Beyond Established Hubs - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNKN0NxVk1tSHZTSFpmVzFnQ1pFS1MtbTEwYk9fT1hPTWVkSU1fSDVlSUNYTWo0cnhGRGZYOXQtUkdTbGhWS1oxN2F1R3p4ekQzTlhyTzVSc1lscjVnTU9MdEhsZlczV1ViMUVBa3UtTkt0c2VyYmxfQ2pvaGdiRXZzbWlNZDlWa0FCaHZvLXpwMlpubUMtZkFOMDdtN1FwRmdsOW9HOVFnaGlwc3k5MDJB?oc=5",
+      "published": "Thu, 31 Dec 2026 04:32:33 GMT",
+      "source": "BW Businessworld",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 6.1
+    },
+    {
+      "title": "GSFC signs five-year MoUs with Gujarat government to explore expansion in chemicals, fertilisers and green ammonia - Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWFhSTdSb0F1b3BOLUFyRTEyeTl1d1FybUtXMlFxQmxIdFB1cENYZXdkaTBHdjMwa1YzWmN0aGlPZ05IRHVLRG9lWmQyWlBXZ1BhSkl4dy1TWFJaTVFxSHhNNkFyQ2tZVnZ6R2kzUl91dmVvYV9SY1RGMEVheFJib3Q2RjlJSDBOQk0zaWViUF81YWN2TUhZLVNLMHZKSmN0dTNPOVhYVUNCSEM0WGpOOGRyXzdjcXl5V3djd1hYWlRYbjlzWDhzbGNoLXhrU2Q5bGVETEFvY3pHSlVvZkk5QkR3?oc=5",
+      "published": "Wed, 30 Dec 2026 11:29:02 GMT",
+      "source": "Business Upturn",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 23.2
+    }
+  ],
   "opportunities": [
     {
       "industry": "Power & Grid",
@@ -394,5 +437,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2026-12-31T10:39:07.082982+00:00"
 }
