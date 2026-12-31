@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T06:24:43.528830+00:00",
+  "updated_utc": "2026-12-31T19:52:22.348580+00:00",
   "source": "Google News RSS · Business + Macro + Global + sector-focused discovery",
   "engine": "ADXmug Signal Engine v5 — freshness gate + entity relevance + semantic story clusters + hidden connections + source diversity + 7–10D research watch",
   "method": "Freshness → entity → sector → material change → story cluster → independent confirmation → hidden connection → company mapping → research watch",
@@ -15,53 +15,10 @@
       "triggers": [
         "CAPEX"
       ],
-      "signal_score": 22.0
+      "signal_score": 17.3
     }
   ],
-  "landed": [
-    {
-      "title": "RBI Warns Of Liquidity Stress As Banks Dependence On Mutual Funds For Short-Term Funding Increases - Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpQNzFza0lKWlNvTlZLbDR1NnRzZEZaRUFVZ2FvVlZRY0E5V1pzelduRGxCZHZPd2xWN0dyOHY5RHdPSlZhMHFhRHl6Y3NKRndyS2xkSUNoejRKMnlPZEgtUlJKSUp0MkctRzMzcmo3YW5Ka1NYZFlrbE9yVjVUSEo1OVc1T0VfbzUxcG1tYUdNa0htSHFvUkdDanV5c21lYUdjOUdwX055UDlSRGFsTzdWbjdic1RzeHI0RV9xelY5Mk5qNUVxdXAtdmd1eld0MThzaFhB0gHbAUFVX3lxTE1MejZISTJiT2ZWb3RJdlpocmEzT1dINWhEQkZqcWZ5TVNSby1wbkRjY2ZiR2d2UGJkcjRuZ2JtZDJsbWNUZU9SUlhBTy0xamItYUI0UWxXcGFMOThxQXozcGh4cEwzTVVYVWFMbjQ0eEZSNjFZTEF5UFg5MHFyTUtqU0xFUkxhbnhPUldNdWJnY05ZTnI1b05idmtCWXVTWkNOcE1heWxDMlFYbzVnaDhZY0ROc1RDZW9MVEN6MllDQmVMUVFGOGpvZXc1Vk9VNFBrS1llMWxzM3BwTQ?oc=5",
-      "published": "Thu, 31 Dec 2026 12:26:00 GMT",
-      "source": "Free Press Journal",
-      "sector": "Banking & Financials",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "MACRO",
-      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 6.2
-    },
-    {
-      "title": "Alembic Pharma Hits 251 USFDA Approvals, New Osteoporosis Drug Opens Doors To $487 Million Market - Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUm5uWGhaZVdpTmkxZXZFaTVva2YyeFYxRlNzeks4NENOd29ZTXI3T2EtVno5dkNrUktlbjNSTUZqWUJwOHZWQi1KSmhrM2JlUW1teG90VVFmX3VuMzg0RG9sbTF1SmlpdHcycE5xeHQ2QkJMV3hiN1N1UkpVa2VVTWVzTWpOWTFrdTlZOHo4RUVESmVlSklpektiVDM1X3ZCMmdoUFIwblQ2WnE2UmNTTnphWWpyQ09CQ3RLbGREMkMtRHBBeGNreGRPRTdqb21Hb2fSAdcBQVVfeXFMTzlnOV9iQUN1QmxPaDRZeC1zVEtncjc1MmxreHE0cU9ZVkJyM25UQ1hWLXZTUy1tQzJGMlVhaTJ1MjVmenk0dWxtWVhpWW5obEVkUUZSRkVyYjNNYWVGNlRtNE9Zd3RJNWFWQ1lqSDJOeWVqLXNkM3BJVWRzejVyVlNKVVRZalE2QVd2WWNPTUc5WlNZOUdsVGtvYVhoRXpmR1RkZGM3OHpSakF5MUVmQ0RPWmktaUlvemZFZ0p3MVBBb1poY0dsSmhrQk0wMTVGOFZkd0VzVWM?oc=5",
-      "published": "Thu, 31 Dec 2026 06:23:40 GMT",
-      "source": "Free Press Journal",
-      "sector": "Pharma & Healthcare",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GLOBAL",
-      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 12.3
-    },
-    {
-      "title": "India's semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027 - India's News.Net",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONm9vLTl4S253WWdYYW1pQ1JFOS1wS2p3dmpLdEF0MWRBTjR2UzJBTnJSdDJpS05BSjd5VEZuV3pZMXh5QVk3bi01LWNPWmw1Y3JZUm5VSWF5cUc1Xy1mSlFWR3JsWFhBVzV1LWFuX1R1bVdhak5SVmJTLTgzQlRtUGJhNm5DeDRIVnRlaDN1XzczOFF4eEc3eXprUXE0eXlxZU56cllndUxycjFqTzYzTzFfUlBDNHZRbUdWUk9qRnNPU195VUh4MkpQN3JnUzg?oc=5",
-      "published": "Thu, 31 Dec 2026 18:15:41 GMT",
-      "source": "India's News.Net",
-      "sector": "Electronics & Semiconductors",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
-      "freshness_hours": 0.4
-    }
-  ],
+  "landed": [],
   "opportunities": [
     {
       "industry": "Power & Grid",
@@ -129,79 +86,6 @@
         "Repeated sector-specific change evidence warrants company-level verification."
       ],
       "fresh_count": 1
-    },
-    {
-      "industry": "Banking & Financials",
-      "score": 70,
-      "article_count": 5,
-      "trigger_count": 8,
-      "triggers": [
-        "POLICY",
-        "PRICING",
-        "TRADE"
-      ],
-      "evidence": [
-        {
-          "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEg4ZklOUEswSWU5MVkyX3ZnSGdHb3h3VEF5WC1pZi1BWWR4Wl9Xa1JJN294QkRxcVRnOHBTZEQtQkpyZHprWnhVaHVTc2ZLc2xpQm5wM2lsSkh1NTZzOTQ1bUN6eVNDaGNPNDNYR09ULThUVXNqZTFMYVpPbFYzM3hMZHdmNjA1Y0RlV1RYNmU0OGs4TDB0YWFwSUgzZE4yR3ZfRGtqRDhvWXFJbC1EejVXQzBuSUtkMllENGh4anVJQVNmRjVzRjFUSjY2MUo5UkZUS9IB2gFBVV95cUxNRFE1OXN3RnhKSGdNQ2dPVFNEQ201Ui1GRzg1aExxTldxeUZLNnJVS1Z0YlBoZnJLcEh5eGU4bHpYV2hWUU5BUXpJNUxSV0ZsZE96YVo5TUpNZzV0R0gxT01wcXMwREpxMDlsbnNfbTJtenJobWt2bGxCb0dVYkZ3Zy1PeEdXdzBzM1c3TDl5eGJIVy1xWkRybXBxRHdVV1J0eDlUYzhpMVNCMmhtZ2k2LXhvRWQtWTQ2U1NjWmw0QnlILS1GNGZjMGpFYW1aN0J6OEd5S01NaXJmUQ?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": []
-        },
-        {
-          "title": "RBI Tightens Bank Liquidity Requirements - Bankersadda",
-          "source": "Bankersadda",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaV0RjTE5qNmpKUUk3dkVvTUdVWmEwTzk4dFdwbTRseEd4NTBXY2dlQ3JqNHJ5ajJnRkttRko5dUdFUG43LTB3ZGs1aVR3Y3RucmdJbHRBeFZ6MFBfd0FoWHdfcUprMFo2YkE5WkcwRnZDNXl1QzR4YQ?oc=5",
-          "triggers": [
-            "POLICY"
-          ],
-          "companies": []
-        },
-        {
-          "title": "Banking liquidity surplus stays over ₹5 trillion for fifth straight day - Business Standard",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamI2azJaaDAxZGc4UVJzWXRsZlV2VlVNQzAwN3MwOG0tVm13ZS1OUkpUdkhDLXZPSlJOQjE0SzhxeGlDSXl3QXpuNzRpV0FaRlJQYTFZVjFmSmNGNF9jTjdtVk9OaGNzeHBodlJKdkJKbnB0aVNvaDJjZkFfd0FJTkpBZUlsU1BrMFduM3l0OGx0SkU3WmRKa3I0dDFxcDUzRGRjck1WaVFobGljc2JIR1doUGItVmdGSWRTSmNwZUxnWmh2N0pfQzVYTUJaVmVlNHfSAdcBQVVfeXFMTjl5RjYyQ2t6RWY3eDBlRl81cVFZR2Nsc3ZmdmYzWWk2R2ltaHZ5QW1LUThsMUVnQmlPSWM0S3Bzc3NablNCTmpxb0lCRXE4X3MzRE9jOGZKeHdLeDA5aUFOVDVzLXJiM1BFRTBSZndENWJnRkNXTVdwWV9TTDFsb3NROUVaaldtTEdZRy1xTnZ3Vkg5cFZzN0EwVjdvSEVnQ1VuY2dpTFhPZ25rOHc0VG5jT0hSc09hMjFVR0txck55MU1qSHFKTzdqZ2wzbk4ySGVCR2Rld0k?oc=5",
-          "triggers": [
-            "POLICY",
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "India's liquidity surplus hides deeper funding stress in banking system - Business Standard",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGRVeXdLM0ZpNVBucWRJLXJKbldsZkxKV2xnQUI3NzNCMVIyQjU1cWZicnl0YTUzT0ZCUGpxeXVVWEJBZ3NBQUEzT2lTckNPbHctc3lzSVF3dkhQMXd5NW5UQWJrZTN6Q0NDRzNlRFlSYnVHUmRPYXFaZzJsYU9hZkpTcEpCZHd1Skk0NkcyR2tUdm15Q1NDbHZfcVhIZjJYcW9qSVZqZUdVeFk1VWlOcHRvWE1sMEgzSGZnaVVmc3FET19YczN3dE9NNjBOTnc5QmZhN0RkdTNhQdIB3wFBVV95cUxQandXSVlWelFaT0I0em1VbTlFamNZVXBuYlpxVzlIeFRiNkJPQmRIMjNwU0p5T0ZDeXVCWDl0ZHB6OG8zSUZrM2dvcGpYakFmMnd1Q2llaUgxdXA4bmtaUGo2UzBmZ0UwWGhqTUtXY25ha0R0X3kxVG0wV0hOV3RhYkk1Ync1V0hvZ3pWM1BhdUFucExnc1FaTVo2SndOZ0ZPTk5JX3puMExCOXM4Z1hPVnFCaUR1ZjlaQXNUVjZHQ0p4Vlk0WFFOYVduOGkwY0xTSVFWVWkxb1QzVV9tdVdn?oc=5",
-          "triggers": [
-            "POLICY",
-            "PRICING"
-          ],
-          "companies": []
-        },
-        {
-          "title": "RBI Releases FEMA 2026 Export-Import Trade Regulations: What Businesses Need To Know - Legal 500",
-          "source": "Legal 500",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXVnWVZLVW4yaXhQOTY2Mm5mdHpGSzVJSFpGN0p6TDk3NFU3VldTU3h6UUQzS0JkMGhka2RuUTNMX0s2azM5NVdHTS00ZVJ1YlM4aEFHZm5oWUFIaF9uY0lMeG5rNnctdFlOcDZZQmFtb2Fja1ZVOHMxX1prM2hFZ1hHUjYtSk9MeFdUYWFyOW44TENqMVk1eTV3U1l0TTVJaXppbi1JVW5CM0dOMHVOS3hOZ0lubjJ4TjJSR2dIa012U3lGbTlvT2Q0bEcxSUEtOGFnTVNNWE1xa3M0UFE?oc=5",
-          "triggers": [
-            "POLICY",
-            "TRADE"
-          ],
-          "companies": []
-        }
-      ],
-      "confidence": "high",
-      "watch": "MONITOR",
-      "reason": "Cross-signal POLICY, PRICING, TRADE; 5 distinct story clusters; 4 independent sources.",
-      "source_count": 4,
-      "story_clusters": 5,
-      "companies": [],
-      "connections": [
-        "Policy + trade can change domestic supply, import/export flows and realisations.",
-        "Policy + pricing can change inventory economics, margins or the supply-demand balance.",
-        "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
-      ],
-      "fresh_count": 0
     },
     {
       "industry": "Sugar & Ethanol",
@@ -278,6 +162,66 @@
         "Policy + trade can change domestic supply, import/export flows and realisations.",
         "Policy + pricing can change inventory economics, margins or the supply-demand balance.",
         "Trade flow + pricing pressure can expose a supply squeeze or easing cycle."
+      ],
+      "fresh_count": 0
+    },
+    {
+      "industry": "Banking & Financials",
+      "score": 56,
+      "article_count": 4,
+      "trigger_count": 6,
+      "triggers": [
+        "POLICY",
+        "PRICING"
+      ],
+      "evidence": [
+        {
+          "title": "Banks with faster loan growth face funding pressure as RBI tightens liquidity - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEg4ZklOUEswSWU5MVkyX3ZnSGdHb3h3VEF5WC1pZi1BWWR4Wl9Xa1JJN294QkRxcVRnOHBTZEQtQkpyZHprWnhVaHVTc2ZLc2xpQm5wM2lsSkh1NTZzOTQ1bUN6eVNDaGNPNDNYR09ULThUVXNqZTFMYVpPbFYzM3hMZHdmNjA1Y0RlV1RYNmU0OGs4TDB0YWFwSUgzZE4yR3ZfRGtqRDhvWXFJbC1EejVXQzBuSUtkMllENGh4anVJQVNmRjVzRjFUSjY2MUo5UkZUS9IB2gFBVV95cUxNRFE1OXN3RnhKSGdNQ2dPVFNEQ201Ui1GRzg1aExxTldxeUZLNnJVS1Z0YlBoZnJLcEh5eGU4bHpYV2hWUU5BUXpJNUxSV0ZsZE96YVo5TUpNZzV0R0gxT01wcXMwREpxMDlsbnNfbTJtenJobWt2bGxCb0dVYkZ3Zy1PeEdXdzBzM1c3TDl5eGJIVy1xWkRybXBxRHdVV1J0eDlUYzhpMVNCMmhtZ2k2LXhvRWQtWTQ2U1NjWmw0QnlILS1GNGZjMGpFYW1aN0J6OEd5S01NaXJmUQ?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": []
+        },
+        {
+          "title": "RBI Tightens Bank Liquidity Requirements - Bankersadda",
+          "source": "Bankersadda",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaV0RjTE5qNmpKUUk3dkVvTUdVWmEwTzk4dFdwbTRseEd4NTBXY2dlQ3JqNHJ5ajJnRkttRko5dUdFUG43LTB3ZGs1aVR3Y3RucmdJbHRBeFZ6MFBfd0FoWHdfcUprMFo2YkE5WkcwRnZDNXl1QzR4YQ?oc=5",
+          "triggers": [
+            "POLICY"
+          ],
+          "companies": []
+        },
+        {
+          "title": "Banking liquidity surplus stays over ₹5 trillion for fifth straight day - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamI2azJaaDAxZGc4UVJzWXRsZlV2VlVNQzAwN3MwOG0tVm13ZS1OUkpUdkhDLXZPSlJOQjE0SzhxeGlDSXl3QXpuNzRpV0FaRlJQYTFZVjFmSmNGNF9jTjdtVk9OaGNzeHBodlJKdkJKbnB0aVNvaDJjZkFfd0FJTkpBZUlsU1BrMFduM3l0OGx0SkU3WmRKa3I0dDFxcDUzRGRjck1WaVFobGljc2JIR1doUGItVmdGSWRTSmNwZUxnWmh2N0pfQzVYTUJaVmVlNHfSAdcBQVVfeXFMTjl5RjYyQ2t6RWY3eDBlRl81cVFZR2Nsc3ZmdmYzWWk2R2ltaHZ5QW1LUThsMUVnQmlPSWM0S3Bzc3NablNCTmpxb0lCRXE4X3MzRE9jOGZKeHdLeDA5aUFOVDVzLXJiM1BFRTBSZndENWJnRkNXTVdwWV9TTDFsb3NROUVaaldtTEdZRy1xTnZ3Vkg5cFZzN0EwVjdvSEVnQ1VuY2dpTFhPZ25rOHc0VG5jT0hSc09hMjFVR0txck55MU1qSHFKTzdqZ2wzbk4ySGVCR2Rld0k?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
+        },
+        {
+          "title": "India's liquidity surplus hides deeper funding stress in banking system - Business Standard",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGRVeXdLM0ZpNVBucWRJLXJKbldsZkxKV2xnQUI3NzNCMVIyQjU1cWZicnl0YTUzT0ZCUGpxeXVVWEJBZ3NBQUEzT2lTckNPbHctc3lzSVF3dkhQMXd5NW5UQWJrZTN6Q0NDRzNlRFlSYnVHUmRPYXFaZzJsYU9hZkpTcEpCZHd1Skk0NkcyR2tUdm15Q1NDbHZfcVhIZjJYcW9qSVZqZUdVeFk1VWlOcHRvWE1sMEgzSGZnaVVmc3FET19YczN3dE9NNjBOTnc5QmZhN0RkdTNhQdIB3wFBVV95cUxQandXSVlWelFaT0I0em1VbTlFamNZVXBuYlpxVzlIeFRiNkJPQmRIMjNwU0p5T0ZDeXVCWDl0ZHB6OG8zSUZrM2dvcGpYakFmMnd1Q2llaUgxdXA4bmtaUGo2UzBmZ0UwWGhqTUtXY25ha0R0X3kxVG0wV0hOV3RhYkk1Ync1V0hvZ3pWM1BhdUFucExnc1FaTVo2SndOZ0ZPTk5JX3puMExCOXM4Z1hPVnFCaUR1ZjlaQXNUVjZHQ0p4Vlk0WFFOYVduOGkwY0xTSVFWVWkxb1QzVV9tdVdn?oc=5",
+          "triggers": [
+            "POLICY",
+            "PRICING"
+          ],
+          "companies": []
+        }
+      ],
+      "confidence": "medium",
+      "watch": "MONITOR",
+      "reason": "Cross-signal POLICY, PRICING; 4 distinct story clusters; 3 independent sources.",
+      "source_count": 3,
+      "story_clusters": 4,
+      "companies": [],
+      "connections": [
+        "Policy + pricing can change inventory economics, margins or the supply-demand balance."
       ],
       "fresh_count": 0
     },
@@ -437,6 +381,5 @@
       "connections": [],
       "fresh_count": 0
     }
-  ],
-  "landed_updated_utc": "2026-12-31T18:38:55.148342+00:00"
+  ]
 }
