@@ -31,7 +31,21 @@
       "label": "GLOBAL",
       "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
-      "freshness_hours": 5.6
+      "freshness_hours": 10.8
+    },
+    {
+      "title": "India’s Semiconductor Investment Map Expands Beyond Established Hubs - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNKN0NxVk1tSHZTSFpmVzFnQ1pFS1MtbTEwYk9fT1hPTWVkSU1fSDVlSUNYTWo0cnhGRGZYOXQtUkdTbGhWS1oxN2F1R3p4ekQzTlhyTzVSc1lscjVnTU9MdEhsZlczV1ViMUVBa3UtTkt0c2VyYmxfQ2pvaGdiRXZzbWlNZDlWa0FCaHZvLXpwMlpubUMtZkFOMDdtN1FwRmdsOW9HOVFnaGlwc3k5MDJB?oc=5",
+      "published": "Thu, 31 Dec 2026 01:29:47 GMT",
+      "source": "BW Businessworld",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 1.1
     },
     {
       "title": "Mutual funds' growing role in bank funding raises rollover risks: RBI - Business Standard",
@@ -45,21 +59,7 @@
       "label": "MACRO",
       "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
       "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
-      "freshness_hours": 6.2
-    },
-    {
-      "title": "Montenegro opens tender for 400/110 kV substation construction - EBRD - SeeNews",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGpDazRTdGtaZjRlVnZ0Ukd3WnBJSUhna0NzR1VRZFVYdjBoSk85NnBHMkFZRmQ2WUw2andhQVZZbmpXX1ZsTTMxQUU4QWJkTGJKUlFpRk1sRTFUNFRCV0YwdGdRVlVxT0JHRm9yOFB6N3J5aFZ1UnJfWk9Ba1F4Z2tRVkMzZXJNUjBEM2Q4X0hzdG9HTnpoaGNhTE1NS2Vq?oc=5",
-      "published": "Wed, 30 Dec 2026 13:37:38 GMT",
-      "source": "SeeNews",
-      "sector": "Power & Grid",
-      "triggers": [
-        "MATERIAL CHANGE"
-      ],
-      "label": "GIGA+",
-      "why": "Fresh Power & Grid signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
-      "impact": "Hidden connection: fresh change → Power & Grid operating conditions → company-level research candidate.",
-      "freshness_hours": 7.6
+      "freshness_hours": 11.5
     }
   ],
   "opportunities": [
@@ -448,5 +448,5 @@
       "fresh_count": 0
     }
   ],
-  "landed_updated_utc": "2026-12-30T21:16:06.253334+00:00"
+  "landed_updated_utc": "2026-12-31T02:33:28.536118+00:00"
 }
