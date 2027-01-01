@@ -18,7 +18,50 @@
       "signal_score": 16.3
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "MoD Clears Mission Sudarshan Chakra Missile Shield Ahead of Critical AD-1 and Kusha Trials in 2027, Eyes Five More S-400 Systems - Defence.in",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRTQ0aXZDYVlocWM5aV9SX1NYdndMb3N6SjBLU0RIcXhqZGdGdHVyVUFXY3ZNRzBnNmtUcFE1eUJQaTJXYVBDTU1XVGcxUUNSeHhxMGZSQ09OUDBJa2hWYjhvQWR6c2RLTzY5cHE3WmxadFJPeFJ6d21QZXQ0cHhyN2FQajdvWXBmRnkyMnNWMFZzaG9uZEpIdVhuZ0g4M2NmcTBqVmwzQzhVMUg3cDN2TEtmajVvcm5MdUI4alY0NV96eTNYZ3JDTHRST3JMWDc0ejE0TzVlUzhmSHdYbi1POHVKQ2JXeWhqb2duMlQ3VVZCTXdCRjF1T3JiMms4VzRk?oc=5",
+      "published": "Fri, 01 Jan 2027 05:57:00 GMT",
+      "source": "Defence.in",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 2.2
+    },
+    {
+      "title": "ICAR studies show nano fertilisers can cut conventional urea use by 25% & DAP by 50% - Indian Chemical News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWRPU0hxWmZyLWtwSzhHa1VfSW1MbGU4QTFRZjlFc1dhd3FuVUFSaW15LUVEcE5RcnRYQ1pVb2c2a2lLZDkwNVRoYjVwSEJTVm5wZHZLN1Q4enVfcl9yVW5hSUNzOTRMaGNPcmJUZzBYVU1TTDU1VGJoVUZUX1c1aDd6ZmxBX2d6LVhqUEs5elVYQjk3cGQtWTYxcGV5ay1oQnJTMnZ3dnh6amE4YllEVTBRb3FMTWVOTHZFbmUwSlhoTWhVWW8yM2VoZmfSAdMBQVVfeXFMT3diNC11cV91SGtqTGtVOUhuMWV5Ujl6TU4tMkwxdXBfX1dqNzc5WC1qVFlmUWpxVzdyMDVoaERHOFlScWhqcWNkTHktOFE0b19QTEQ0M1pfSlRDNUNvZDhIUFNhTXowc2VVcm16V3lDZXRqbU04RG43dGQwWXVTNjQ1YjBJbklncm1hb0xEZTY3ZHFVNTRJMnBQRVpkVzNHY0ctVWhlcnVnR05qc0RtV3FMMWxNSFdFM3EtMHFMTjZvcnVHRmZCNDQ5VkZ6ZHJheS1law?oc=5",
+      "published": "Fri, 01 Jan 2027 04:32:05 GMT",
+      "source": "Indian Chemical News",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 3.6
+    },
+    {
+      "title": "Press Releases - Reserve Bank of India (RBI)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qRFMzQTJqa1d5ZTNDYWhQQVZZZEQtN1JpcVFRNGpnMjYzTmRYdXEzUlBiMkJ2UWhfMjB1NDBzVTNBNDRJOFp1a3hBWTIyQlZXQlNicV9xSXdyRC1icmRfVFhwbUZWVmtGZ3pXVGdxZW9JQkE?oc=5",
+      "published": "Thu, 31 Dec 2026 12:43:56 GMT",
+      "source": "Reserve Bank of India (RBI)",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 19.4
+    }
+  ],
   "opportunities": [
     {
       "industry": "Power & Grid",
@@ -395,5 +438,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2027-01-01T08:07:26.839723+00:00"
 }
