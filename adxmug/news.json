@@ -18,7 +18,50 @@
       "signal_score": 15.1
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Slurry Reactors Market Demand to Advance Toward 2035 as Advanced Chip Fabrication Expands - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3FybVZjUnhELUNFOGhkQmZTdWRsU3EyTDc2YVZjbWNTOWRud1NyRTNqZThCLThjUkRsLVlwRE40c1o2QlRwYmRlS0ZPUnVTNVF2TE1ZVkFVWXdjdFNaX2d6WnNVQ25wRWxyQlk4ZUNWQ2VwQS00TkdSWlBGdGw2MWRqZWJaRUFlT1B2Q3lRZ1VFQlMxZl9KaDVvY2Zzd0xiTUNmaHpXZHh3MklXRnhzYzR4YXlYUDVucUZj?oc=5",
+      "published": "Fri, 01 Jan 2027 21:51:19 GMT",
+      "source": "IndexBox",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 1.6
+    },
+    {
+      "title": "ICAR studies show nano fertilisers can cut conventional urea use by 25% & DAP by 50% - Indian Chemical News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWRPU0hxWmZyLWtwSzhHa1VfSW1MbGU4QTFRZjlFc1dhd3FuVUFSaW15LUVEcE5RcnRYQ1pVb2c2a2lLZDkwNVRoYjVwSEJTVm5wZHZLN1Q4enVfcl9yVW5hSUNzOTRMaGNPcmJUZzBYVU1TTDU1VGJoVUZUX1c1aDd6ZmxBX2d6LVhqUEs5elVYQjk3cGQtWTYxcGV5ay1oQnJTMnZ3dnh6amE4YllEVTBRb3FMTWVOTHZFbmUwSlhoTWhVWW8yM2VoZmfSAdMBQVVfeXFMT3diNC11cV91SGtqTGtVOUhuMWV5Ujl6TU4tMkwxdXBfX1dqNzc5WC1qVFlmUWpxVzdyMDVoaERHOFlScWhqcWNkTHktOFE0b19QTEQ0M1pfSlRDNUNvZDhIUFNhTXowc2VVcm16V3lDZXRqbU04RG43dGQwWXVTNjQ1YjBJbklncm1hb0xEZTY3ZHFVNTRJMnBQRVpkVzNHY0ctVWhlcnVnR05qc0RtV3FMMWxNSFdFM3EtMHFMTjZvcnVHRmZCNDQ5VkZ6ZHJheS1law?oc=5",
+      "published": "Fri, 01 Jan 2027 04:50:42 GMT",
+      "source": "Indian Chemical News",
+      "sector": "Chemicals & Materials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Chemicals & Materials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Chemicals & Materials operating conditions → company-level research candidate.",
+      "freshness_hours": 18.7
+    },
+    {
+      "title": "Who is Reeny Ajith? RBI appoints its new executive director - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFpWVUwxalZ6R21CNmJtZW9XWE9Da2c1MDJielotaDFGdmZoN1RZSXRrTWVtaS1BN0l3R29uTDhjcDV3aXpOZzNwMGJsRVhCcUhkeWRmM0RxNklpRklWb3lER1U2akJUaUdoSG9rVnRaVUtfbENNTl9OZDlwNF9jaTl2Qy1vX1Fhdjg2ekpISS1LRFlmZ2czRDJmdnp4bzdWUUdjcjhoWWdlcHBpUktVWEFpVFbSAbsBQVVfeXFMUE9iZHNjTUJ3SjhtQXA1SV9WdFFVWk1YZGpvTVVnY1N0dWdLX2REYTJKOHhWMGRmcUt2TXJrNGFsZHNDa2lkZnp4cG1GUXlFc09JZ3dvUkFCaUdUQUlWRXlubFNVNjRRYkE2WFZqcHltT3RlSjRtZGtCZGt1Z0JLQ1NtMkttbkpwZVFUX29XcHRuYnRDMlprTjhVa1FETW84SUp0dmg3cGNDTWtPNFFVeGY5MXJCWUJpTk9jUQ?oc=5",
+      "published": "Fri, 01 Jan 2027 14:06:05 GMT",
+      "source": "The Financial Express",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 9.4
+    }
+  ],
   "opportunities": [
     {
       "industry": "Power & Grid",
@@ -407,5 +450,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2027-01-01T23:29:43.171089+00:00"
 }
