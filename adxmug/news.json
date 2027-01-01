@@ -18,7 +18,50 @@
       "signal_score": 17.3
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "PM Modi launches HCL-Foxconn semiconductor unit in UP, says India moving towards chip self-reliance - DD News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHZTOHFWak11cXBub0lwX0k2azVXbFhwa1NBOFhFR1ZJTVU4Qm1kTlhWT01FalRNZk1PWFFHUV9rSjRPOTViNnBCbkU4SHVWbWZHRFRnNFJwWnhQdWdTVEd6VXJUTkhFNVMwTmRwclEtYlktNW9jcllfUXREUGVORnp4TFE5T0VsRW03cWZEZlltTF9TX2wySFJHQkhRT0RlWU5vZVFrTFZLb3hvUkU2bGxETzdCUkJ6SjFnU1JVYjBIUQ?oc=5",
+      "published": "Thu, 31 Dec 2026 17:04:41 GMT",
+      "source": "DD News",
+      "sector": "Electronics & Semiconductors",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Electronics & Semiconductors signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Electronics & Semiconductors operating conditions → company-level research candidate.",
+      "freshness_hours": 7.3
+    },
+    {
+      "title": "RBI Warns Of Liquidity Stress As Banks Dependence On Mutual Funds For Short-Term Funding Increases - Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpQNzFza0lKWlNvTlZLbDR1NnRzZEZaRUFVZ2FvVlZRY0E5V1pzelduRGxCZHZPd2xWN0dyOHY5RHdPSlZhMHFhRHl6Y3NKRndyS2xkSUNoejRKMnlPZEgtUlJKSUp0MkctRzMzcmo3YW5Ka1NYZFlrbE9yVjVUSEo1OVc1T0VfbzUxcG1tYUdNa0htSHFvUkdDanV5c21lYUdjOUdwX055UDlSRGFsTzdWbjdic1RzeHI0RV9xelY5Mk5qNUVxdXAtdmd1eld0MThzaFhB0gHbAUFVX3lxTE1MejZISTJiT2ZWb3RJdlpocmEzT1dINWhEQkZqcWZ5TVNSby1wbkRjY2ZiR2d2UGJkcjRuZ2JtZDJsbWNUZU9SUlhBTy0xamItYUI0UWxXcGFMOThxQXozcGh4cEwzTVVYVWFMbjQ0eEZSNjFZTEF5UFg5MHFyTUtqU0xFUkxhbnhPUldNdWJnY05ZTnI1b05idmtCWXVTWkNOcE1heWxDMlFYbzVnaDhZY0ROc1RDZW9MVEN6MllDQmVMUVFGOGpvZXc1Vk9VNFBrS1llMWxzM3BwTQ?oc=5",
+      "published": "Thu, 31 Dec 2026 12:26:00 GMT",
+      "source": "Free Press Journal",
+      "sector": "Banking & Financials",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Banking & Financials signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Banking & Financials operating conditions → company-level research candidate.",
+      "freshness_hours": 11.9
+    },
+    {
+      "title": "Alembic Pharma Hits 251 USFDA Approvals, New Osteoporosis Drug Opens Doors To $487 Million Market - Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUm5uWGhaZVdpTmkxZXZFaTVva2YyeFYxRlNzeks4NENOd29ZTXI3T2EtVno5dkNrUktlbjNSTUZqWUJwOHZWQi1KSmhrM2JlUW1teG90VVFmX3VuMzg0RG9sbTF1SmlpdHcycE5xeHQ2QkJMV3hiN1N1UkpVa2VVTWVzTWpOWTFrdTlZOHo4RUVESmVlSklpektiVDM1X3ZCMmdoUFIwblQ2WnE2UmNTTnphWWpyQ09CQ3RLbGREMkMtRHBBeGNreGRPRTdqb21Hb2fSAdcBQVVfeXFMTzlnOV9iQUN1QmxPaDRZeC1zVEtncjc1MmxreHE0cU9ZVkJyM25UQ1hWLXZTUy1tQzJGMlVhaTJ1MjVmenk0dWxtWVhpWW5obEVkUUZSRkVyYjNNYWVGNlRtNE9Zd3RJNWFWQ1lqSDJOeWVqLXNkM3BJVWRzejVyVlNKVVRZalE2QVd2WWNPTUc5WlNZOUdsVGtvYVhoRXpmR1RkZGM3OHpSakF5MUVmQ0RPWmktaUlvemZFZ0p3MVBBb1poY0dsSmhrQk0wMTVGOFZkd0VzVWM?oc=5",
+      "published": "Thu, 31 Dec 2026 06:23:40 GMT",
+      "source": "Free Press Journal",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 18.0
+    }
+  ],
   "opportunities": [
     {
       "industry": "Power & Grid",
@@ -381,5 +424,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2027-01-01T00:22:26.716876+00:00"
 }
