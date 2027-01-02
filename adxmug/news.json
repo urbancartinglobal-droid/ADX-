@@ -18,7 +18,50 @@
       "signal_score": 14.1
     }
   ],
-  "landed": [],
+  "landed": [
+    {
+      "title": "Dimapur-Kohima Rail Project Targeted For Commissioning By March 2027: Ashish Bansal - Hindusthan Samachar English",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1ZwYXpXZGJkczN6M0dfWmFCMmNqeDRFQ0JUNUtUZjVSWkhWWnlXQXM4d0J0ZWdCckozZEIxQ1pOT2tQUldSS0ZwaC1jdl9KUkFES1VLTE1zOTI2MW9BODNacEpTVS1xMUh5ODE5eVJGTWJVWUEyR3p0ZE1ZQ2pPdU41ZVRUcmxXLXBsSWVmZGw?oc=5",
+      "published": "Sat, 02 Jan 2027 12:57:08 GMT",
+      "source": "Hindusthan Samachar English",
+      "sector": "Rail & Infrastructure",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "MACRO",
+      "why": "Fresh Rail & Infrastructure signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Rail & Infrastructure operating conditions → company-level research candidate.",
+      "freshness_hours": 0.6
+    },
+    {
+      "title": "Israel launches large scale air strikes on Iran targeting missile sites and nuclear facilities - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaGRfOFNYZUdXMEVNMHNrcnVkT3laaWc4ZVVBRERkSG4wYXJsMi1FRnhJb0dXZnpBaC11X1VHcHYtY0VLMVNHOFVuSVpGcnZqdlVQNEc3THVxMk5DZ3JXTTVQejFaLXVfZlVqQlplZl9UV2M1VnlIb05PQUlPVHYtRndQUkZVbHZSRWxYTkpheFZfR0xQd0FrYU9UeFpSckVKbTF6Nkxwd1pnaGVkNjc2LUJtT3JLbVdWTm1yNFlvQ2xvUlZHX0toNGtBNGE4Z9IB0wFBVV95cUxNS3pvbzZBOXpCZl9hWVZQTWo0T1ZOajRtUDN6blhMSGUtem1kV3h3MFJHOGxqOVJXTjBVMVdqTVM2QkM0X1FVbDZ2eWtyRFMxTnEyVGIxdUhPWUZFLUJqMkRRT1pLZ3dUM3h6LS04NVdWTjl4ZGZncW5NZTlPN1NFNHJSM2hFWnNQWGRUQjAyTUFNYXVQNFN6V0tKQmsyemc5SF9JMUlhTGp4WDdJQWlvOUxnNGtTRlE5eVg2WF96bWtydmRxYV9Pd0VjeUFUb1dYZERj?oc=5",
+      "published": "Sat, 02 Jan 2027 12:03:23 GMT",
+      "source": "India Today",
+      "sector": "Defence & Aerospace",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GIGA+",
+      "why": "Fresh Defence & Aerospace signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Defence & Aerospace operating conditions → company-level research candidate.",
+      "freshness_hours": 1.5
+    },
+    {
+      "title": "Lupin launches Vortioxetine tablets US - Indian Pharma Post",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmVfU2Z2OVA1Nk1CVktlYjU3N2QwV2Y5VmFMQjgwaXFhMnFBdWNqaHp2R3BfZVE5RS1Pb3dWS2FDMDlDT2JKcXIxbDJTUzF2TlBObU01Y3M4U2pFblN6UUIydFZCNnE0b0Mta3NCQXhUMXVMMURXSzhTeUFicHJobS04aU1MWFBwU0HSAZABQVVfeXFMT2JhV1ZxVmJGUG9rZG1WYnc1WFhXanlJdWljcGxuaXppdjNTNVRBN3lETEFsXzh0bV83bU43S0xMN3Jna0lOT21qX3M0WmktQjV4dmI1YUFRckRuanI5Zk1ySWdMWHNKTzN4Z2dDNngtVUFtS1YyY00yalBfUE5FUzNHYTJ4bFlHWHExUHJQVzZv?oc=5",
+      "published": "Fri, 01 Jan 2027 15:36:26 GMT",
+      "source": "Indian Pharma Post",
+      "sector": "Pharma & Healthcare",
+      "triggers": [
+        "MATERIAL CHANGE"
+      ],
+      "label": "GLOBAL",
+      "why": "Fresh Pharma & Healthcare signal entered the intelligence layer today; ADXmug found a sector entity plus a material change.",
+      "impact": "Hidden connection: fresh change → Pharma & Healthcare operating conditions → company-level research candidate.",
+      "freshness_hours": 21.9
+    }
+  ],
   "opportunities": [
     {
       "industry": "Power & Grid",
@@ -417,5 +460,6 @@
       "connections": [],
       "fresh_count": 0
     }
-  ]
+  ],
+  "landed_updated_utc": "2027-01-02T13:30:42.499786+00:00"
 }
